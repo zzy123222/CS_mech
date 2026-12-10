@@ -1,0 +1,1 @@
+{"model": "Qwen/Qwen3-4B-Base", "adapter": null, "fmt": "raw", "layer": 24, "group": 7, "NH": 32, "NKV": 8, "HD": 128, "n_groups": 96, "data": "data/generated/p1_graph_4b_seed1.parquet", "parts": ["cond", "lens", "attn", "subsets", "reverse"], "dtype": "bfloat16"}

@@ -1,0 +1,29 @@
+{
+ "n_checkpoints_chat": 27,
+ "spearman_accRonly_vs_grp7_N": [
+  -0.529,
+  0.004558465133699153
+ ],
+ "spearman_accRonly_vs_block_N": [
+  -0.407,
+  0.03522991845331255
+ ],
+ "spearman_accRonly_vs_Ronly_rel_damage_grp7": [
+  0.662,
+  0.00016874787378793476
+ ],
+ "spearman_accRonly_vs_grp7_share": [
+  0.281,
+  0.15495485783273436
+ ],
+ "spearman_accRonly_vs_grp7_patch_frac_block": [
+  0.28,
+  0.157604423813186
+ ],
+ "competent_checkpoints": {
+  "n": 9,
+  "grp7_N_mean": 0.2915,
+  "Ronly_rel_damage_grp7_mean": 0.7408444444444444,
+  "grp7_share_mean": 0.8438888888888889
+ }
+}

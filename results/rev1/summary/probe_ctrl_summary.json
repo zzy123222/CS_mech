@@ -1,0 +1,1078 @@
+{
+ "inst": {
+  "n_pairs": 600,
+  "behavior_C_auc": {
+   "error_vs_clean": [
+    0.7543,
+    0.7267,
+    0.7812
+   ],
+   "error_vs_vmatch": [
+    0.5226,
+    0.5016,
+    0.5431
+   ],
+   "error_vs_clean_same_pairs": [
+    0.7543,
+    0.7317,
+    0.777
+   ],
+   "vmatch_vs_clean_both_correct": [
+    0.7022,
+    0.6773,
+    0.7283
+   ],
+   "mean_C": {
+    "error": 13.783,
+    "clean": 12.068,
+    "vmatch": 13.571
+   },
+   "error_vs_vmatch_offset": [
+    0.6163,
+    0.5819,
+    0.6515
+   ],
+   "error_vs_vmatch_sign": [
+    0.2764,
+    0.2424,
+    0.3131
+   ],
+   "error_vs_vmatch_carry": [
+    0.6219,
+    0.5858,
+    0.6576
+   ],
+   "error_vs_vmatch_inrange": [
+    0.5791,
+    0.5518,
+    0.6103
+   ],
+   "error_vs_clean_same_pairs_inrange": [
+    0.5758,
+    0.5391,
+    0.6135
+   ],
+   "vmatch_vs_clean_both_correct_inrange": [
+    0.4973,
+    0.4603,
+    0.5305
+   ],
+   "mean_C_inrange": {
+    "error": 13.112,
+    "clean": 12.635,
+    "vmatch": 12.602
+   },
+   "error_vs_vmatch_inrange_offset": [
+    0.5281,
+    0.4973,
+    0.5593
+   ],
+   "error_vs_vmatch_inrange_carry": [
+    0.667,
+    0.6065,
+    0.727
+   ]
+  },
+  "n_vmatch": 597,
+  "n_vmatch_inrange": 168,
+  "L20": {
+   "orig_error_vs_clean": [
+    0.8608,
+    0.8397,
+    0.8801
+   ],
+   "by_type_offset": [
+    0.7722,
+    0.7259,
+    0.8163
+   ],
+   "by_type_sign": [
+    0.998,
+    0.9951,
+    0.9998
+   ],
+   "by_type_carry": [
+    0.8228,
+    0.7825,
+    0.8605
+   ],
+   "by_errstep_2": [
+    0.8876,
+    0.8531,
+    0.9198
+   ],
+   "by_errstep_3": [
+    0.872,
+    0.8381,
+    0.902
+   ],
+   "by_errstep_4": [
+    0.8232,
+    0.7835,
+    0.8617
+   ],
+   "position_error_is_last_line": [
+    0.8534,
+    0.8319,
+    0.8731
+   ],
+   "transfer_error_vs_valuematched_clean": [
+    0.627,
+    0.5808,
+    0.6741
+   ],
+   "transfer_error_vs_valuematched_clean_allcases": [
+    0.596,
+    0.5769,
+    0.6145
+   ],
+   "valuematched_clean_vs_clean": [
+    0.5493,
+    0.4989,
+    0.6049
+   ],
+   "mean_score": {
+    "error": 0.201,
+    "clean": -0.962,
+    "vmatch_clean": -0.687
+   },
+   "template_transfer_T1": [
+    0.7299,
+    0.7114,
+    0.7484
+   ],
+   "template_transfer_T2": [
+    0.6919,
+    0.6756,
+    0.708
+   ],
+   "template_transfer_T3": [
+    0.6798,
+    0.6648,
+    0.6958
+   ],
+   "template_T2_error_vs_valuematched": [
+    0.5592,
+    0.5349,
+    0.5845
+   ],
+   "trained_error_vs_valuematched": [
+    0.6319,
+    0.5828,
+    0.6777
+   ],
+   "leave_one_type_out": {
+    "offset": [
+     0.7477,
+     0.7006,
+     0.7939
+    ],
+    "sign": [
+     0.9498,
+     0.93,
+     0.969
+    ],
+    "carry": [
+     0.7796,
+     0.7374,
+     0.8224
+    ]
+   },
+   "surface_residualized_auc": [
+    0.7467,
+    0.7206,
+    0.771
+   ]
+  },
+  "L22mlp": {
+   "orig_error_vs_clean": [
+    0.8701,
+    0.8511,
+    0.8885
+   ],
+   "by_type_offset": [
+    0.7697,
+    0.7236,
+    0.8129
+   ],
+   "by_type_sign": [
+    0.999,
+    0.9974,
+    1.0
+   ],
+   "by_type_carry": [
+    0.8542,
+    0.8207,
+    0.8867
+   ],
+   "by_errstep_2": [
+    0.8849,
+    0.8517,
+    0.915
+   ],
+   "by_errstep_3": [
+    0.8713,
+    0.8405,
+    0.9015
+   ],
+   "by_errstep_4": [
+    0.8554,
+    0.82,
+    0.8904
+   ],
+   "position_error_is_last_line": [
+    0.8653,
+    0.8448,
+    0.8838
+   ],
+   "transfer_error_vs_valuematched_clean": [
+    0.6639,
+    0.6204,
+    0.7076
+   ],
+   "transfer_error_vs_valuematched_clean_allcases": [
+    0.6306,
+    0.6111,
+    0.65
+   ],
+   "valuematched_clean_vs_clean": [
+    0.5581,
+    0.513,
+    0.6112
+   ],
+   "mean_score": {
+    "error": 0.58,
+    "clean": -1.083,
+    "vmatch_clean": -0.843
+   },
+   "template_transfer_T1": [
+    0.8178,
+    0.7985,
+    0.8374
+   ],
+   "template_transfer_T2": [
+    0.6639,
+    0.6482,
+    0.6798
+   ],
+   "template_transfer_T3": [
+    0.6723,
+    0.6586,
+    0.6883
+   ],
+   "template_T2_error_vs_valuematched": [
+    0.5544,
+    0.5312,
+    0.5781
+   ],
+   "trained_error_vs_valuematched": [
+    0.6319,
+    0.5924,
+    0.6745
+   ],
+   "leave_one_type_out": {
+    "offset": [
+     0.748,
+     0.703,
+     0.7899
+    ],
+    "sign": [
+     0.99,
+     0.9825,
+     0.9967
+    ],
+    "carry": [
+     0.8109,
+     0.7728,
+     0.8482
+    ]
+   },
+   "surface_residualized_auc": [
+    0.7848,
+    0.7616,
+    0.8088
+   ]
+  },
+  "L24attn": {
+   "orig_error_vs_clean": [
+    0.8732,
+    0.854,
+    0.892
+   ],
+   "by_type_offset": [
+    0.7798,
+    0.7359,
+    0.8191
+   ],
+   "by_type_sign": [
+    0.999,
+    0.9973,
+    0.9999
+   ],
+   "by_type_carry": [
+    0.8429,
+    0.8032,
+    0.8768
+   ],
+   "by_errstep_2": [
+    0.8985,
+    0.8684,
+    0.9263
+   ],
+   "by_errstep_3": [
+    0.8597,
+    0.8222,
+    0.8915
+   ],
+   "by_errstep_4": [
+    0.8636,
+    0.831,
+    0.8948
+   ],
+   "position_error_is_last_line": [
+    0.8727,
+    0.8538,
+    0.8908
+   ],
+   "transfer_error_vs_valuematched_clean": [
+    0.6689,
+    0.6261,
+    0.7112
+   ],
+   "transfer_error_vs_valuematched_clean_allcases": [
+    0.6618,
+    0.6425,
+    0.6804
+   ],
+   "valuematched_clean_vs_clean": [
+    0.5445,
+    0.4945,
+    0.5991
+   ],
+   "mean_score": {
+    "error": 0.491,
+    "clean": -0.972,
+    "vmatch_clean": -0.878
+   },
+   "template_transfer_T1": [
+    0.7733,
+    0.7555,
+    0.7923
+   ],
+   "template_transfer_T2": [
+    0.6215,
+    0.6024,
+    0.6378
+   ],
+   "template_transfer_T3": [
+    0.745,
+    0.726,
+    0.7642
+   ],
+   "template_T2_error_vs_valuematched": [
+    0.5543,
+    0.5239,
+    0.5882
+   ],
+   "trained_error_vs_valuematched": [
+    0.6677,
+    0.6255,
+    0.7104
+   ],
+   "leave_one_type_out": {
+    "offset": [
+     0.752,
+     0.708,
+     0.7939
+    ],
+    "sign": [
+     0.9863,
+     0.9763,
+     0.9947
+    ],
+    "carry": [
+     0.8163,
+     0.7759,
+     0.8514
+    ]
+   },
+   "surface_residualized_auc": [
+    0.7974,
+    0.7745,
+    0.8206
+   ]
+  },
+  "L25attn": {
+   "orig_error_vs_clean": [
+    0.8615,
+    0.841,
+    0.8809
+   ],
+   "by_type_offset": [
+    0.7579,
+    0.7144,
+    0.8041
+   ],
+   "by_type_sign": [
+    0.9978,
+    0.995,
+    0.9996
+   ],
+   "by_type_carry": [
+    0.8337,
+    0.7963,
+    0.8674
+   ],
+   "by_errstep_2": [
+    0.886,
+    0.8541,
+    0.9178
+   ],
+   "by_errstep_3": [
+    0.8509,
+    0.8155,
+    0.8818
+   ],
+   "by_errstep_4": [
+    0.8499,
+    0.8156,
+    0.8848
+   ],
+   "position_error_is_last_line": [
+    0.8663,
+    0.846,
+    0.8843
+   ],
+   "transfer_error_vs_valuematched_clean": [
+    0.667,
+    0.6267,
+    0.7106
+   ],
+   "transfer_error_vs_valuematched_clean_allcases": [
+    0.6708,
+    0.6517,
+    0.6896
+   ],
+   "valuematched_clean_vs_clean": [
+    0.5187,
+    0.4675,
+    0.5709
+   ],
+   "mean_score": {
+    "error": 0.396,
+    "clean": -0.94,
+    "vmatch_clean": -0.89
+   },
+   "template_transfer_T1": [
+    0.6884,
+    0.6743,
+    0.7034
+   ],
+   "template_transfer_T2": [
+    0.4237,
+    0.4118,
+    0.4365
+   ],
+   "template_transfer_T3": [
+    0.7819,
+    0.7621,
+    0.8013
+   ],
+   "template_T2_error_vs_valuematched": [
+    0.4587,
+    0.4406,
+    0.4767
+   ],
+   "trained_error_vs_valuematched": [
+    0.682,
+    0.6389,
+    0.7263
+   ],
+   "leave_one_type_out": {
+    "offset": [
+     0.7298,
+     0.6834,
+     0.7763
+    ],
+    "sign": [
+     0.9795,
+     0.9672,
+     0.9894
+    ],
+    "carry": [
+     0.8078,
+     0.7682,
+     0.8429
+    ]
+   },
+   "surface_residualized_auc": [
+    0.7848,
+    0.7602,
+    0.8074
+   ]
+  },
+  "surface_baseline_auc": [
+   0.6556,
+   0.6346,
+   0.6785
+  ],
+  "surface_baseline_auc_offset": [
+   0.4709,
+   0.4469,
+   0.4934
+  ],
+  "surface_baseline_auc_sign": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "surface_baseline_auc_carry": [
+   0.5216,
+   0.501,
+   0.544
+  ],
+  "surface_baseline_auc_error_vs_valuematched": [
+   0.5277,
+   0.4976,
+   0.5553
+  ]
+ },
+ "base": {
+  "n_pairs": 600,
+  "behavior_C_auc": {
+   "error_vs_clean": [
+    0.624,
+    0.5915,
+    0.6536
+   ],
+   "error_vs_vmatch": [
+    0.637,
+    0.6144,
+    0.6606
+   ],
+   "error_vs_clean_same_pairs": [
+    0.6247,
+    0.6053,
+    0.6428
+   ],
+   "vmatch_vs_clean_both_correct": [
+    0.4845,
+    0.461,
+    0.507
+   ],
+   "mean_C": {
+    "error": 1.062,
+    "clean": 0.984,
+    "vmatch": 0.973
+   },
+   "error_vs_vmatch_offset": [
+    0.5752,
+    0.5425,
+    0.6074
+   ],
+   "error_vs_vmatch_sign": [
+    0.7243,
+    0.6802,
+    0.7698
+   ],
+   "error_vs_vmatch_carry": [
+    0.6281,
+    0.5949,
+    0.6638
+   ],
+   "error_vs_vmatch_inrange": [
+    0.5399,
+    0.5092,
+    0.5704
+   ],
+   "error_vs_clean_same_pairs_inrange": [
+    0.5673,
+    0.5376,
+    0.5982
+   ],
+   "vmatch_vs_clean_both_correct_inrange": [
+    0.5265,
+    0.4928,
+    0.5602
+   ],
+   "mean_C_inrange": {
+    "error": 1.044,
+    "clean": 1.013,
+    "vmatch": 1.025
+   },
+   "error_vs_vmatch_inrange_offset": [
+    0.5178,
+    0.4763,
+    0.5594
+   ],
+   "error_vs_vmatch_inrange_carry": [
+    0.5735,
+    0.5297,
+    0.63
+   ]
+  },
+  "n_vmatch": 597,
+  "n_vmatch_inrange": 168,
+  "L20": {
+   "orig_error_vs_clean": [
+    0.8038,
+    0.7811,
+    0.8264
+   ],
+   "by_type_offset": [
+    0.6728,
+    0.6265,
+    0.7219
+   ],
+   "by_type_sign": [
+    0.9952,
+    0.9917,
+    0.9983
+   ],
+   "by_type_carry": [
+    0.744,
+    0.7036,
+    0.7839
+   ],
+   "by_errstep_2": [
+    0.8436,
+    0.8102,
+    0.8785
+   ],
+   "by_errstep_3": [
+    0.8011,
+    0.76,
+    0.8391
+   ],
+   "by_errstep_4": [
+    0.769,
+    0.7251,
+    0.8071
+   ],
+   "position_error_is_last_line": [
+    0.768,
+    0.7458,
+    0.7912
+   ],
+   "transfer_error_vs_valuematched_clean": [
+    0.6096,
+    0.5649,
+    0.652
+   ],
+   "transfer_error_vs_valuematched_clean_allcases": [
+    0.6204,
+    0.6026,
+    0.6392
+   ],
+   "valuematched_clean_vs_clean": [
+    0.4897,
+    0.4375,
+    0.5459
+   ],
+   "mean_score": {
+    "error": -0.25,
+    "clean": -0.659,
+    "vmatch_clean": -0.684
+   },
+   "template_transfer_T1": [
+    0.6974,
+    0.6811,
+    0.7132
+   ],
+   "template_transfer_T2": [
+    0.6006,
+    0.5907,
+    0.6119
+   ],
+   "template_transfer_T3": [
+    0.6439,
+    0.6304,
+    0.6584
+   ],
+   "template_T2_error_vs_valuematched": [
+    0.5156,
+    0.5039,
+    0.5291
+   ],
+   "trained_error_vs_valuematched": [
+    0.5379,
+    0.487,
+    0.5854
+   ],
+   "leave_one_type_out": {
+    "offset": [
+     0.664,
+     0.6205,
+     0.709
+    ],
+    "sign": [
+     0.807,
+     0.77,
+     0.845
+    ],
+    "carry": [
+     0.7078,
+     0.6695,
+     0.7471
+    ]
+   },
+   "surface_residualized_auc": [
+    0.689,
+    0.6638,
+    0.7166
+   ]
+  },
+  "L22mlp": {
+   "orig_error_vs_clean": [
+    0.8033,
+    0.7805,
+    0.825
+   ],
+   "by_type_offset": [
+    0.6652,
+    0.6202,
+    0.7141
+   ],
+   "by_type_sign": [
+    0.9935,
+    0.9862,
+    0.9982
+   ],
+   "by_type_carry": [
+    0.7402,
+    0.7007,
+    0.7805
+   ],
+   "by_errstep_2": [
+    0.8175,
+    0.7801,
+    0.8578
+   ],
+   "by_errstep_3": [
+    0.8039,
+    0.7656,
+    0.8436
+   ],
+   "by_errstep_4": [
+    0.7894,
+    0.7454,
+    0.8269
+   ],
+   "position_error_is_last_line": [
+    0.7836,
+    0.7631,
+    0.8037
+   ],
+   "transfer_error_vs_valuematched_clean": [
+    0.6089,
+    0.5651,
+    0.6544
+   ],
+   "transfer_error_vs_valuematched_clean_allcases": [
+    0.6615,
+    0.6405,
+    0.6812
+   ],
+   "valuematched_clean_vs_clean": [
+    0.4987,
+    0.4443,
+    0.5473
+   ],
+   "mean_score": {
+    "error": -0.137,
+    "clean": -0.733,
+    "vmatch_clean": -0.727
+   },
+   "template_transfer_T1": [
+    0.7191,
+    0.7017,
+    0.7375
+   ],
+   "template_transfer_T2": [
+    0.6184,
+    0.6052,
+    0.6319
+   ],
+   "template_transfer_T3": [
+    0.7151,
+    0.6964,
+    0.7331
+   ],
+   "template_T2_error_vs_valuematched": [
+    0.5312,
+    0.5128,
+    0.5522
+   ],
+   "trained_error_vs_valuematched": [
+    0.5544,
+    0.5054,
+    0.602
+   ],
+   "leave_one_type_out": {
+    "offset": [
+     0.6637,
+     0.618,
+     0.7048
+    ],
+    "sign": [
+     0.9175,
+     0.891,
+     0.9424
+    ],
+    "carry": [
+     0.7155,
+     0.6747,
+     0.7588
+    ]
+   },
+   "surface_residualized_auc": [
+    0.6852,
+    0.6594,
+    0.7113
+   ]
+  },
+  "L24attn": {
+   "orig_error_vs_clean": [
+    0.8141,
+    0.7914,
+    0.8362
+   ],
+   "by_type_offset": [
+    0.6935,
+    0.6425,
+    0.74
+   ],
+   "by_type_sign": [
+    0.9988,
+    0.9972,
+    0.9999
+   ],
+   "by_type_carry": [
+    0.7486,
+    0.7075,
+    0.7907
+   ],
+   "by_errstep_2": [
+    0.827,
+    0.7922,
+    0.8646
+   ],
+   "by_errstep_3": [
+    0.818,
+    0.7787,
+    0.855
+   ],
+   "by_errstep_4": [
+    0.7986,
+    0.7588,
+    0.8402
+   ],
+   "position_error_is_last_line": [
+    0.8102,
+    0.788,
+    0.8318
+   ],
+   "transfer_error_vs_valuematched_clean": [
+    0.6179,
+    0.5724,
+    0.6663
+   ],
+   "transfer_error_vs_valuematched_clean_allcases": [
+    0.6386,
+    0.6192,
+    0.6579
+   ],
+   "valuematched_clean_vs_clean": [
+    0.4784,
+    0.4293,
+    0.5284
+   ],
+   "mean_score": {
+    "error": -0.265,
+    "clean": -0.754,
+    "vmatch_clean": -0.821
+   },
+   "template_transfer_T1": [
+    0.6393,
+    0.6274,
+    0.6517
+   ],
+   "template_transfer_T2": [
+    0.562,
+    0.5555,
+    0.5691
+   ],
+   "template_transfer_T3": [
+    0.6208,
+    0.6102,
+    0.631
+   ],
+   "template_T2_error_vs_valuematched": [
+    0.511,
+    0.5014,
+    0.5215
+   ],
+   "trained_error_vs_valuematched": [
+    0.5632,
+    0.5169,
+    0.6101
+   ],
+   "leave_one_type_out": {
+    "offset": [
+     0.6847,
+     0.6373,
+     0.7302
+    ],
+    "sign": [
+     0.9501,
+     0.9313,
+     0.9677
+    ],
+    "carry": [
+     0.7084,
+     0.6654,
+     0.753
+    ]
+   },
+   "surface_residualized_auc": [
+    0.6976,
+    0.67,
+    0.7234
+   ]
+  },
+  "L25attn": {
+   "orig_error_vs_clean": [
+    0.8269,
+    0.8051,
+    0.8499
+   ],
+   "by_type_offset": [
+    0.719,
+    0.67,
+    0.7615
+   ],
+   "by_type_sign": [
+    0.999,
+    0.9976,
+    1.0
+   ],
+   "by_type_carry": [
+    0.7565,
+    0.7148,
+    0.7955
+   ],
+   "by_errstep_2": [
+    0.8442,
+    0.8049,
+    0.88
+   ],
+   "by_errstep_3": [
+    0.8344,
+    0.7953,
+    0.8694
+   ],
+   "by_errstep_4": [
+    0.8037,
+    0.7649,
+    0.8412
+   ],
+   "position_error_is_last_line": [
+    0.8013,
+    0.779,
+    0.8231
+   ],
+   "transfer_error_vs_valuematched_clean": [
+    0.6567,
+    0.6093,
+    0.6994
+   ],
+   "transfer_error_vs_valuematched_clean_allcases": [
+    0.6512,
+    0.6312,
+    0.6706
+   ],
+   "valuematched_clean_vs_clean": [
+    0.5198,
+    0.4751,
+    0.5676
+   ],
+   "mean_score": {
+    "error": 0.017,
+    "clean": -0.837,
+    "vmatch_clean": -0.766
+   },
+   "template_transfer_T1": [
+    0.6635,
+    0.6492,
+    0.6785
+   ],
+   "template_transfer_T2": [
+    0.5556,
+    0.5489,
+    0.5633
+   ],
+   "template_transfer_T3": [
+    0.6702,
+    0.6548,
+    0.6854
+   ],
+   "template_T2_error_vs_valuematched": [
+    0.4986,
+    0.4867,
+    0.5092
+   ],
+   "trained_error_vs_valuematched": [
+    0.5934,
+    0.5458,
+    0.6392
+   ],
+   "leave_one_type_out": {
+    "offset": [
+     0.6985,
+     0.6509,
+     0.7418
+    ],
+    "sign": [
+     0.9733,
+     0.9593,
+     0.9858
+    ],
+    "carry": [
+     0.7107,
+     0.6703,
+     0.7515
+    ]
+   },
+   "surface_residualized_auc": [
+    0.7182,
+    0.6935,
+    0.7442
+   ]
+  },
+  "surface_baseline_auc": [
+   0.6556,
+   0.6346,
+   0.6785
+  ],
+  "surface_baseline_auc_offset": [
+   0.4709,
+   0.4469,
+   0.4934
+  ],
+  "surface_baseline_auc_sign": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "surface_baseline_auc_carry": [
+   0.5216,
+   0.501,
+   0.544
+  ],
+  "surface_baseline_auc_error_vs_valuematched": [
+   0.5277,
+   0.4976,
+   0.5553
+  ]
+ }
+}

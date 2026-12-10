@@ -1,0 +1,1 @@
+{"model": "mistralai/Mistral-7B-Instruct-v0.3", "adapter": null, "fmt": "chat", "layer": 16, "group": 7, "NH": 32, "NKV": 8, "HD": 128, "n_groups": 96, "data": "data/generated/p1_graph_4b_seed1.parquet", "parts": ["core"], "dtype": "bfloat16"}

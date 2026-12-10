@@ -74,12 +74,31 @@ The analysis scripts write `results/p0/*_results.json` and `*_summary.json`; `ma
 
 Arbitration and post-training experiments use bfloat16; the verification interventions in Section 4.6 use float32.
 
+## Revision (tag `v2.0-revision`)
+
+The revision adds the analyses requested by the reviewers. The submitted version is tagged `v1.0-submission`. All new scripts are in `analysis/rev1/`; results are in `results/rev1/` (summaries in `results/rev1/summary/`, figures in `results/rev1/figures/` and `results/rev1/ms_figures/`).
+
+| Analysis | Command |
+|---|---|
+| Five-condition ablations, logit lens, group-7 attention, key-position interventions, head subsets, bidirectional patching | `python analysis/rev1/rev1_arb.py --model Qwen/Qwen3-4B --fmt chat --tag inst_chat_s1 --parts cond lens attn subsets reverse` |
+| Group/key-level replication in datasets 2 and 3 | `python analysis/rev1/rev1_arb.py ... --data data/generated/p1_graph_4b_seed2.parquet --retrieval_data data/generated/p3_task_battery_seed2.parquet --parts core cond subsets` |
+| Layer scans and head/KV-group analyses in Qwen3-8B and Mistral-7B | `python analysis/rev1/rev1_arb.py --model Qwen/Qwen3-8B --fmt chat --tag q8b_chat_s1 --parts scan` and `--layer 24 --parts core` |
+| Arbitration circuit across LoRA checkpoints | `python analysis/rev1/rev1_arb.py --model Qwen/Qwen3-4B-Base --adapter <checkpoint> --fmt chat --parts core` |
+| Probe controls (value-matched clean trajectories, surface features, new templates, error type/step) | `python analysis/rev1/rev1_probe_ctrl.py --model Qwen/Qwen3-4B --tag inst` |
+| Wrong-repair arm D | `python analysis/rev1/make_arm_d.py --seed N`; training with `analysis/rev1/train_lora.py --arm wrong_repair` |
+| Checkpoint re-scan (bfloat16 / float32, probes with CIs, scale-free E) | `python analysis/rev1/rev1_rescan.py --runs rev1:wrong_repair_seed1 --dtype bfloat16 --out ...` |
+| Summaries and figures (no GPU) | `an_arb.py`, `an_seeds.py`, `an_scan.py`, `an_match.py`, `an_probe.py`, `an_long.py`, `an_lora_arb.py`, `fig_rev1.py`, `make_figures_rev.py` in `analysis/rev1/` |
+
+`analysis/rev1/q_arb.txt` lists every GPU job of the revision; `run_queue.sh` executes it.
+
+All LoRA adapters of the controlled fine-tuning runs (arms A–D, six runs each, and the dose-response arms) are available at https://huggingface.co/zhangzhiyang123/lora-adapter-CS_mech.
+
 ## Notes
 
 * Every margin is computed from one batched forward pass with one row per answer option; all interventions modify every row of the batch.
 * In Qwen3-4B, query head *h* reads key-value head ⌊*h*/4⌋; query heads 28–31 form key-value group 7.
 * The probe AUCs reported in the paper come from `p0_3_probe_grouped.py`, which keeps the error and clean version of each trajectory in the same cross-validation fold and fits the scaler on training folds only. `p0_3_merge_probes.py` substitutes these values for the probe columns of `results/p0/p0_3_rescan.csv` and writes `results/p0/p0_3_rescan_v2.csv`, which is used by `p0_3_summary.py` and `make_figures.py`; `results/p0/p0_3_probe_comparison.csv` lists both cross-validation schemes.
-* Model checkpoints produced by the LoRA runs are not included because of their size; they can be regenerated with the commands above.
+* Model checkpoints produced by the LoRA runs are not included in this repository because of their size; they are available on Hugging Face (see above) and can be regenerated with the commands above.
 
 ## License
 

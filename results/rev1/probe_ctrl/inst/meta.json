@@ -1,0 +1,1 @@
+{"model": "Qwen/Qwen3-4B", "adapter": null, "n": 600, "start": 512, "dtype": "bfloat16", "n_items": 7194}
