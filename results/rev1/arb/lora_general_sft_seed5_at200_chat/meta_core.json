@@ -1,0 +1,1 @@
+{"model": "Qwen/Qwen3-4B-Base", "adapter": "posttraining/results/rev1/general_sft_seed5/step_0200", "fmt": "chat", "layer": 24, "group": 7, "NH": 32, "NKV": 8, "HD": 128, "n_groups": 64, "data": "data/generated/p1_graph_4b_seed1.parquet", "parts": ["core"], "dtype": "bfloat16"}

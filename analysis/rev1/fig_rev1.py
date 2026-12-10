@@ -178,21 +178,21 @@ def fig_lora_arb(name):
     D = pd.read_csv(f'{S}/lora_arb_table.csv')
     ch = D[D.fmt == 'chat']; base = ch[ch.arm == 'base']; inst = ch[ch.arm == 'Qwen3-4B']
     fig, ax = plt.subplots(1, 4, figsize=(15, 3.3))
-    for arm in ('A', 'B', 'C'):
+    for arm in ('A', 'B', 'C', 'D'):
         x = ch[ch.arm == arm]
         if not len(x): continue
         gm = x.select_dtypes('number').drop(columns=['step']).groupby(x.step).agg(['mean', 'min', 'max'])
-        for i, k in enumerate(('acc_Ronly', 'grp7_N', 'grp7_share')):
+        for i, k in enumerate(('acc_Ronly', 'Ronly_rel_damage_grp7', 'grp7_share')):
             st = [0] + list(gm.index); y0 = float(base[k].iloc[0]) if len(base) else np.nan
             m = [y0] + list(gm[(k, 'mean')]); lo = [y0] + list(gm[(k, 'min')]); hi = [y0] + list(gm[(k, 'max')])
             ax[i].plot(range(len(st)), m, '-o', ms=3, color=ARMC[arm], label=ARML[arm]); ax[i].fill_between(range(len(st)), lo, hi, color=ARMC[arm], alpha=0.12)
             ax[i].set_xticks(range(len(st))); ax[i].set_xticklabels(st)
-    for i, (k, lab) in enumerate((('acc_Ronly', 'R-only accuracy (chat)'), ('grp7_N', 'Group-7 ablation N (conflict)'), ('grp7_share', 'Group-7 share of head damage'))):
+    for i, (k, lab) in enumerate((('acc_Ronly', 'R-only accuracy (chat)'), ('Ronly_rel_damage_grp7', 'Group-7 damage / R-only margin'), ('grp7_share', 'Group-7 share of head damage'))):
         if len(inst): ax[i].axhline(float(inst[k].iloc[0]), color='k', ls='--', lw=0.8, label='Qwen3-4B')
         ax[i].set_xlabel('Fine-tuning step'); ax[i].set_ylabel(lab)
     ax[0].axhline(0.25, color='grey', ls=':', lw=0.8); ax[0].legend(fontsize=6.5, frameon=False)
     x = ch[ch.step > 0]
-    for arm in ('A', 'B', 'C'):
+    for arm in ('A', 'B', 'C', 'D'):
         xx = x[x.arm == arm]; ax[3].scatter(xx.acc_Ronly, xx.Ronly_rel_damage_grp7, s=14, color=ARMC[arm], label=ARML[arm])
     if len(base): ax[3].scatter(base.acc_Ronly, base.Ronly_rel_damage_grp7, marker='s', color='k', s=20, label='Base (chat)')
     if len(inst): ax[3].scatter(inst.acc_Ronly, inst.Ronly_rel_damage_grp7, marker='*', color='k', s=60, label='Qwen3-4B')

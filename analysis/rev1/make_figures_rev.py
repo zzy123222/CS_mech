@@ -346,7 +346,7 @@ LEV = {'S': ('#2B8C5A', 'Supported'), 'P': ('#A8D5B5', 'Partial'), 'N': ('#E9B3A
 rows = ['L24 attn., key-value\ngroup 7 (heads 28–31)', 'L24 attn.,\nother 28 heads', 'L22 MLP', 'L25 attention', 'L20 residual']
 cols = ['Decodable', 'Sufficient', 'Necessary', 'Condition-\nspecific', 'Reused across\ntasks', 'Changed by\nfine-tuning']
 cells9 = [
-    [('P', 'answer letter first\nreadable at L24\n(logit lens)'), ('S', '99% of block\npatch; keys 83–87%'), ('S', '65–70% of margin;\nkeys necessary'), ('N', 'not conflict-\nspecific: R-only\ndamage = conflict'), ('S', 'retrieval; also\nQwen3-8B'), ('P', 'engaged in chat\nafter 50 LoRA\nsteps, any arm')],
+    [('P', 'answer letter first\nreadable at L24\n(logit lens)'), ('S', 'group patch: 99%\nof block gain;\nkey patch 79–87%'), ('S', 'group: 65–70%\nof margin;\nkeys: 66–69%'), ('N', 'not conflict-\nspecific: R-only\ndamage = conflict'), ('S', 'retrieval; also\nQwen3-8B'), ('P', 'engaged in chat\nafter 50 LoRA\nsteps, any arm')],
     [('U', '–'), ('N', '2% of whole-\nblock patch'), ('N', '−1% of\nrule margin'), ('U', '–'), ('N', 'no retrieval\ndamage'), ('U', '–')],
     [('P', f'probe AUC {ref["probe_lr_auc_L22mlp"]:.2f}\n(base {base0["probe_lr_auc_L22mlp"]:.2f}); partly\nsurface cues'), ('P', 'moves 28–49%\nof error gap'), ('P', 'error − clean\n−0.44 nats'), ('S', 'clean effect\n≈ 0'), ('U', '–'), ('S', 'recruited when\ntargets identify\nthe real error')],
     [('P', f'probe AUC {ref["probe_lr_auc_L25attn"]:.2f}'), ('P', 'moves 38–50% of\ngap (opposite sign)'), ('P', 'error − clean\n+0.60 nats'), ('X', 'ablation: specific\nsteering: mostly\ncriterion'), ('U', '–'), ('N', 'steering effect\nunchanged')],
@@ -366,9 +366,9 @@ save(fig, 'Fig12')
 fig = plt.figure(figsize=(6.64, 2.66))
 ax = fig.add_axes([0.0, 0.0, 1, 1]); ax.axis('off'); ax.set_xlim(0, 1); ax.set_ylim(0, 1)
 ax.text(0.5, 0.93, 'Causal profiling of Qwen3-4B, its base model and controlled fine-tuning runs', ha='center', fontsize=8, fontweight='bold')
-for x0, title, lines, col in [(0.015, 'One key-value group selects the answer', ['layer-24 attention, heads 28–31', 'necessary and sufficient (68%; 99%)', 'not conflict-specific: selection stage', 'cue acts via keys of the cued option', 'replicates: 3 datasets, Qwen3-8B'], VERM),
+for x0, title, lines, col in [(0.015, 'One key-value group selects the answer', ['layer-24 attention, heads 28–31', 'ablation removes 68% of rule margin', 'patch recovers 99% of block gain', 'selection stage used in all conditions', '3 datasets (4B); also in Qwen3-8B'], VERM),
                               (0.345, 'Pre-existing, made available by format', ['present in the base model', 'similar reliance when competence-matched', 'any chat fine-tuning engages it in chat', 'within 50 LoRA steps'], BLUE),
-                              (0.675, 'Verification: criterion + error component', ['P(CHECK) = 1 on error and clean', 'L22 MLP and L25 attention oppose', 'behaviour relies on surface cues', 'L22 recruited by error-locating targets'], GREEN)]:
+                              (0.675, 'Verification: criterion + error component', ['P(CHECK) = 1 on error and clean', 'L22 MLP and L25 attention oppose', 'probes detect errors beyond surface cues', 'L22 recruited by error-locating targets'], GREEN)]:
     ax.add_patch(FancyBboxPatch((x0, 0.06), 0.31, 0.78, boxstyle='round,pad=0.005,rounding_size=0.02', fc='white', ec=col, lw=1.2))
     ax.text(x0 + 0.155, 0.76, title, ha='center', fontsize=7.4, fontweight='bold', color=col)
     for i, t in enumerate(lines): ax.text(x0 + 0.02, 0.62 - i * 0.12, '• ' + t, fontsize=6.6)
