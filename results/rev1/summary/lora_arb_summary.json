@@ -1,29 +1,48 @@
 {
- "n_checkpoints_chat": 72,
+ "n_checkpoints_chat": 144,
  "spearman_accRonly_vs_grp7_N": [
-  -0.155,
-  0.19411903469742628
+  -0.108,
+  0.19623574154735665
  ],
  "spearman_accRonly_vs_block_N": [
-  0.038,
-  0.7493773003657441
+  0.052,
+  0.533509977802287
  ],
  "spearman_accRonly_vs_Ronly_rel_damage_grp7": [
-  0.755,
-  1.9389033116931508e-14
+  0.732,
+  1.9216408309689046e-25
  ],
  "spearman_accRonly_vs_grp7_share": [
-  0.381,
-  0.0009682898127034552
+  0.416,
+  2.1926345806078813e-07
  ],
  "spearman_accRonly_vs_grp7_patch_frac_block": [
-  0.462,
-  4.442957013294075e-05
+  0.375,
+  3.6248134652879866e-06
  ],
+ "cluster_inference_rel_damage_vs_acc": {
+  "n_checkpoints": 144,
+  "n_runs": 48,
+  "spearman": 0.732,
+  "run_bootstrap_ci": [
+   0.615,
+   0.814
+  ],
+  "run_permutation_p": 0.00024993751562109475,
+  "rmcorr_r": 0.526,
+  "rmcorr_p": 3.199638668471916e-08,
+  "rmcorr_df": 95,
+  "mixed_coef_acc": 0.382,
+  "mixed_ci": [
+   0.313,
+   0.452
+  ],
+  "mixed_p": 7.550270179896438e-27
+ },
  "competent_checkpoints": {
-  "n": 26,
-  "grp7_N_mean": 0.3826346153846154,
-  "Ronly_rel_damage_grp7_mean": 0.7540076923076923,
-  "grp7_share_mean": 0.8493846153846152
+  "n": 45,
+  "grp7_N_mean": 0.39582888888888884,
+  "Ronly_rel_damage_grp7_mean": 0.7526755555555554,
+  "grp7_share_mean": 0.8560222222222224
  }
 }

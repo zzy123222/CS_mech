@@ -209,7 +209,7 @@ def _long_df(src):
     if not fs: return None
     d = pd.concat([pd.read_csv(f) for f in fs], ignore_index=True)
     d['step'] = d.model.str.extract(r'@(\d+)')[0].astype(float)
-    d['arm'] = d.model.str.extract(r'^(general_sft|correction_sft|sham_correction|wrong_repair)')[0].map({'general_sft': 'A', 'correction_sft': 'B', 'sham_correction': 'C', 'wrong_repair': 'D'})
+    d['arm'] = d.model.str.extract(r'^(general_sft|correction_sft|sham_correction|wrong_repair_sd|wrong_repair)')[0].map({'general_sft': 'A', 'correction_sft': 'B', 'sham_correction': 'C', 'wrong_repair': 'D', 'wrong_repair_sd': 'D2'})
     d['seed'] = d.model.str.extract(r'seed(\d+)')[0].astype(float)
     d['monE_frac_gap'] = -d['monE_disc'] / (d['E_err'] - d['E_clean'])
     return d
@@ -236,7 +236,7 @@ def fig_long(name):
     a.set_xticks(np.log1p([0, 10, 50, 200, 1000])); a.set_xticklabels([0, 10, 50, 200, 1000]); a.set_xlabel('Step'); a.set_ylabel('L22 MLP ablation, error − clean (nats)'); a.set_title('L22 recruitment (bf16)'); a.legend(fontsize=6, frameon=False)
     a = ax[0, 1]; key = 'bf16_all' if 'bf16_all' in L else 'bf16_orig'; sl = L[key]['run_slopes']['ctl_disc']
     for j, arm in enumerate(('A', 'B', 'C', 'D')):
-        v = [x for k, x in sl.items() if k.startswith(arm)]
+        v = [x for k, x in sl.items() if k.split('_')[0] == arm]
         if not v: continue
         a.scatter(np.full(len(v), j) + np.random.default_rng(j).uniform(-0.08, 0.08, len(v)), v, color=ARMC[arm], s=18); a.plot([j - 0.2, j + 0.2], [np.mean(v)] * 2, color='k', lw=1.5)
     a.axhline(0, color='k', lw=0.5); a.set_xticks(range(4)); a.set_xticklabels([ARML[k] for k in 'ABCD'], rotation=15); a.set_ylabel('Run slope vs log(1 + step)'); a.set_title('Per-run slopes')
@@ -244,7 +244,7 @@ def fig_long(name):
     if dr:
         fr = {'C': 0, 'G25': .25, 'G50': .5, 'G75': .75, 'B': 1}
         for k, v in dr['per_run'].items():
-            arm = k[:-1]; a.scatter(fr[arm], v, color='#555', s=14)
+            arm = k.split('_')[0]; a.scatter(fr[arm], v, color='#555', s=14)
         a.plot(list(fr.values()), [dr['arm_mean'][k] for k in fr], '-o', color='#c0392b')
         a.set_xlabel('Fraction of correct repairs'); a.set_ylabel('Run slope (L22 effect)'); a.set_title(f"Dose response (slope {dr['slope_vs_fraction']:.3f})"); a.axhline(0, color='k', lw=0.5)
     a = ax[1, 0]

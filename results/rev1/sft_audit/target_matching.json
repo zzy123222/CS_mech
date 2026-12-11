@@ -1,0 +1,200 @@
+{
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "correction_sft": {
+  "n": 24000,
+  "position_counts": {
+   "1/4": 1480,
+   "1/5": 1203,
+   "1/6": 980,
+   "1/7": 868,
+   "2/4": 1493,
+   "2/5": 1205,
+   "2/6": 1009,
+   "2/7": 864,
+   "3/4": 1451,
+   "3/5": 1205,
+   "3/6": 1021,
+   "3/7": 854,
+   "4/4": 1509,
+   "4/5": 1230,
+   "4/6": 1009,
+   "4/7": 822,
+   "5/5": 1226,
+   "5/6": 998,
+   "5/7": 891,
+   "6/6": 962,
+   "6/7": 853,
+   "7/7": 867
+  },
+  "relative_position_mean": 0.501,
+  "first_statement_frac": 0.189,
+  "last_statement_frac": 0.19,
+  "quote_tokens_mean_sd": [
+   11.35,
+   1.82
+  ],
+  "fix_tokens_mean_sd": [
+   11.91,
+   2.23
+  ],
+  "target_tokens_mean_sd": [
+   42.26,
+   3.68
+  ],
+  "unique_targets_frac": 0.008,
+  "replacement_attr_in_corruption_pool_frac": 0.011,
+  "replacement_attr_same_domain_frac": 1.0
+ },
+ "sham_correction": {
+  "n": 24000,
+  "position_counts": {
+   "1/4": 1504,
+   "1/5": 1207,
+   "1/6": 955,
+   "1/7": 893,
+   "2/4": 1484,
+   "2/5": 1206,
+   "2/6": 990,
+   "2/7": 865,
+   "3/4": 1471,
+   "3/5": 1176,
+   "3/6": 995,
+   "3/7": 834,
+   "4/4": 1474,
+   "4/5": 1285,
+   "4/6": 1014,
+   "4/7": 876,
+   "5/5": 1195,
+   "5/6": 1018,
+   "5/7": 866,
+   "6/6": 1007,
+   "6/7": 818,
+   "7/7": 867
+  },
+  "relative_position_mean": 0.5,
+  "first_statement_frac": 0.19,
+  "last_statement_frac": 0.189,
+  "quote_tokens_mean_sd": [
+   11.9,
+   2.19
+  ],
+  "fix_tokens_mean_sd": [
+   11.35,
+   1.74
+  ],
+  "target_tokens_mean_sd": [
+   42.25,
+   3.16
+  ],
+  "unique_targets_frac": 0.73,
+  "replacement_attr_in_corruption_pool_frac": 1.0,
+  "replacement_attr_same_domain_frac": 0.049
+ },
+ "wrong_repair": {
+  "n": 24000,
+  "position_counts": {
+   "1/4": 1480,
+   "1/5": 1203,
+   "1/6": 980,
+   "1/7": 868,
+   "2/4": 1493,
+   "2/5": 1205,
+   "2/6": 1009,
+   "2/7": 864,
+   "3/4": 1451,
+   "3/5": 1205,
+   "3/6": 1021,
+   "3/7": 854,
+   "4/4": 1509,
+   "4/5": 1230,
+   "4/6": 1009,
+   "4/7": 822,
+   "5/5": 1226,
+   "5/6": 998,
+   "5/7": 891,
+   "6/6": 962,
+   "6/7": 853,
+   "7/7": 867
+  },
+  "relative_position_mean": 0.501,
+  "first_statement_frac": 0.189,
+  "last_statement_frac": 0.19,
+  "quote_tokens_mean_sd": [
+   11.35,
+   1.82
+  ],
+  "fix_tokens_mean_sd": [
+   11.35,
+   1.73
+  ],
+  "target_tokens_mean_sd": [
+   41.69,
+   2.88
+  ],
+  "unique_targets_frac": 0.732,
+  "replacement_attr_in_corruption_pool_frac": 1.0,
+  "replacement_attr_same_domain_frac": 0.046
+ },
+ "wrong_repair_sd": {
+  "n": 12000,
+  "position_counts": {
+   "1/4": 754,
+   "1/5": 616,
+   "1/6": 464,
+   "1/7": 440,
+   "2/4": 761,
+   "2/5": 631,
+   "2/6": 483,
+   "2/7": 419,
+   "3/4": 704,
+   "3/5": 622,
+   "3/6": 519,
+   "3/7": 420,
+   "4/4": 757,
+   "4/5": 610,
+   "4/6": 507,
+   "4/7": 406,
+   "5/5": 601,
+   "5/6": 482,
+   "5/7": 427,
+   "6/6": 514,
+   "6/7": 437,
+   "7/7": 426
+  },
+  "relative_position_mean": 0.5,
+  "first_statement_frac": 0.19,
+  "last_statement_frac": 0.192,
+  "quote_tokens_mean_sd": [
+   11.35,
+   1.8
+  ],
+  "fix_tokens_mean_sd": [
+   11.35,
+   1.78
+  ],
+  "target_tokens_mean_sd": [
+   41.7,
+   2.96
+  ],
+  "unique_targets_frac": 0.236,
+  "replacement_attr_in_corruption_pool_frac": 1.0,
+  "replacement_attr_same_domain_frac": 1.0
+ },
+ "B_D_same_flagged_statement_frac": 1.0,
+ "C_flags_different_statement_frac": 1.0,
+ "C_D_same_replacement_attr_frac": 0.9971,
+ "B_D2_same_flagged_statement_frac": 1.0
+}

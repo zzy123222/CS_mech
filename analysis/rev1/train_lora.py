@@ -49,7 +49,7 @@ def collate(batch, pad_id):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--arm", choices=["general_sft", "correction_sft", "sham_correction", "wrong_repair"], required=True)
+    ap.add_argument("--arm", choices=["general_sft", "correction_sft", "sham_correction", "wrong_repair", "wrong_repair_sd"], required=True)
     ap.add_argument("--data", required=True)
     ap.add_argument("--output_dir", required=True)
     ap.add_argument("--base_model", default="Qwen/Qwen3-4B-Base")

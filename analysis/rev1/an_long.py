@@ -2,7 +2,7 @@ import os, json, itertools, sys
 import numpy as np, pandas as pd
 from scipy import stats
 OUT = 'results/rev1/summary'; os.makedirs(OUT, exist_ok=True)
-ARM = {'general_sft': 'A', 'correction_sft': 'B', 'sham_correction': 'C', 'wrong_repair': 'D', 'grad25': 'G25', 'grad50': 'G50', 'grad75': 'G75'}
+ARM = {'general_sft': 'A', 'correction_sft': 'B', 'sham_correction': 'C', 'wrong_repair': 'D', 'wrong_repair_sd': 'D2', 'grad25': 'G25', 'grad50': 'G50', 'grad75': 'G75'}
 METRICS = ['ctl_disc', 'monE_disc', 'monE_disc_norm', 'monE_frac_gap', 'AUC', 'probe_auc_L22mlp', 'probe_auc_L24attn', 'probe_auc_L20', 'probe_auc_L25attn', 'balanced_acc', 'op_slope_error', 'op_slope_clean', 'mon_disc', 'ctlE_disc']
 
 
@@ -26,7 +26,7 @@ def load(csv, proto):
 def tidy(d):
     d = d.copy()
     d['step'] = d.model.str.extract(r'@(\d+)')[0].astype(float)
-    d['arm'] = d.model.str.extract(r'^(general_sft|correction_sft|sham_correction|wrong_repair|grad25|grad50|grad75)')[0].map(ARM)
+    d['arm'] = d.model.str.extract(r'^(general_sft|correction_sft|sham_correction|wrong_repair_sd|wrong_repair|grad25|grad50|grad75)')[0].map(ARM)
     d['seed'] = d.model.str.extract(r'seed(\d+)')[0].astype(float)
     return d
 
@@ -58,12 +58,18 @@ def contrast(sl, a, b, n=4000, seed=0):
     va, vb = np.array(list(xa.values())), np.array(list(xb.values()))
     r = np.random.default_rng(seed)
     bs = [r.choice(va, len(va)).mean() - r.choice(vb, len(vb)).mean() for _ in range(n)]
-    pool = np.r_[va, vb]; obs = va.mean() - vb.mean(); cnt = tot = 0
-    for comb in itertools.combinations(range(len(pool)), len(va)):
-        m = np.zeros(len(pool), bool); m[list(comb)] = True
-        tot += 1; cnt += abs(pool[m].mean() - pool[~m].mean()) >= abs(obs) - 1e-12
+    pool = np.r_[va, vb]; obs = va.mean() - vb.mean(); na = len(va)
+    from math import comb as _comb
+    if _comb(len(pool), na) <= 20000:
+        idx = np.array(list(itertools.combinations(range(len(pool)), na))); method = 'exact'
+    else:
+        idx = np.argsort(r.random((200000, len(pool))), axis=1)[:, :na]; method = 'monte_carlo'
+    m = np.zeros((len(idx), len(pool)), bool); np.put_along_axis(m, idx, True, axis=1)
+    ma = (m * pool).sum(1) / na; mb = ((~m) * pool).sum(1) / (len(pool) - na)
+    tot = len(idx); cnt = int((np.abs(ma - mb) >= abs(obs) - 1e-12).sum())
+    pval = cnt / tot if method == 'exact' else (cnt + 1) / (tot + 1)
     res = {'diff': round(float(obs), 4), 'boot_ci': [round(float(np.percentile(bs, 2.5)), 4), round(float(np.percentile(bs, 97.5)), 4)],
-           'perm_p_two_sided': round(cnt / tot, 4), 'n_perm': tot, 'welch_p': round(float(stats.ttest_ind(va, vb, equal_var=False).pvalue), 4), 'n': [len(va), len(vb)]}
+           'perm_p_two_sided': round(pval, 4), 'n_perm': tot, 'perm_method': method, 'welch_p': round(float(stats.ttest_ind(va, vb, equal_var=False).pvalue), 4), 'n': [len(va), len(vb)]}
     common = sorted(set(xa) & set(xb))
     if len(common) >= 3:
         dd = np.array([xa[s] - xb[s] for s in common])
@@ -79,8 +85,8 @@ def summarize(D, label, arms, steps=None):
     for k in METRICS:
         if k not in D.columns: continue
         sl = slopes(D, k, steps)
-        res['run_slopes'][k] = {f'{a}{s}': round(v, 5) for (a, s), v in sorted(sl.items())}
-        res['contrasts'][k] = {f'{a}-{b}': contrast(sl, a, b) for a, b in itertools.permutations(arms, 2) if a < b or (a, b) in (('B', 'A'), ('C', 'A'), ('D', 'A'), ('B', 'C'), ('B', 'D'), ('D', 'C'))}
+        res['run_slopes'][k] = {f'{a}_{s}': round(v, 5) for (a, s), v in sorted(sl.items())}
+        res['contrasts'][k] = {f'{a}-{b}': contrast(sl, a, b) for a, b in itertools.permutations(arms, 2) if a < b or (a, b) in (('B', 'A'), ('C', 'A'), ('D', 'A'), ('B', 'C'), ('B', 'D'), ('D', 'C'), ('D2', 'C'), ('D2', 'A'))}
     res['endpoint_1000'] = {}
     for k in METRICS:
         if k not in D.columns: continue
@@ -111,7 +117,19 @@ if __name__ == '__main__':
         Dn = T['bf16_new'][T['bf16_new'].model != 'instruct_ref']
         b0 = T['bf16_orig'][T['bf16_orig'].step == 0]
         Dall = pd.concat([T['bf16_orig'][(T['bf16_orig'].step > 0)], Dn[Dn.step > 0], b0], ignore_index=True)
-        out['bf16_all'] = summarize(expand_base(Dall), 'bf16_all', ['A', 'B', 'C', 'D'])
+        out['bf16_all'] = summarize(expand_base(Dall), 'bf16_all', ['A', 'B', 'C', 'D', 'D2'])
+        E = Dn[Dn.step.isin([50, 200, 1000])].copy()
+        E['E_gap'] = E['E_err'] - E['E_clean']; E['E_gap_sd'] = E['E_gap'] / E['E_sd_probe']
+        b0n = Dn[Dn.step == 0]
+        esc = {}
+        for k in ('E_gap', 'E_sd_probe', 'E_gap_sd', 'resid_norm_L35', 'resid_norm_L20', 'monE_disc', 'monE_disc_norm', 'monE_frac_gap'):
+            g = E.groupby(['arm', 'step'])[k].agg(['mean', 'min', 'max', 'count']).reset_index()
+            esc[k] = {f'{r.arm}@{int(r.step)}': [round(r['mean'], 4), round(r['min'], 4), round(r['max'], 4), int(r['count'])] for _, r in g.iterrows()}
+            if len(b0n):
+                bb = b0n.iloc[0].copy(); bb['E_gap'] = bb['E_err'] - bb['E_clean']; bb['E_gap_sd'] = bb['E_gap'] / bb['E_sd_probe']
+                esc[k]['base@0'] = round(float(bb[k]), 4)
+        esc['runs_per_arm'] = {a: int(g.seed.nunique()) for a, g in E.groupby('arm')}
+        out['escale_bf16_new'] = esc
     if 'fp32_orig' in T:
         F = pd.concat([T[k] for k in ('fp32_orig', 'fp32_new') if k in T], ignore_index=True)
         F = F[F.model != 'instruct_ref'].drop_duplicates('model')
@@ -141,7 +159,7 @@ if __name__ == '__main__':
                 ii = r.integers(0, len(x), len(x)); bs.append(np.polyfit(x[ii], y[ii], 1)[0] if len(set(x[ii])) > 1 else np.nan)
             dr[k] = {'slope_vs_fraction': round(float(lr.slope), 5), 'boot_ci': [round(float(np.nanpercentile(bs, 2.5)), 5), round(float(np.nanpercentile(bs, 97.5)), 5)],
                      'p_linregress': round(float(lr.pvalue), 5), 'spearman': [round(float(rho.correlation), 3), round(float(rho.pvalue), 5)],
-                     'per_run': {f'{a}{s}': round(v, 5) for (a, s), v in sorted(sl.items())}, 'arm_mean': {a: round(float(np.mean([v for (aa, s), v in sl.items() if aa == a])), 5) for a in frac}}
+                     'per_run': {f'{a}_{s}': round(v, 5) for (a, s), v in sorted(sl.items())}, 'arm_mean': {a: round(float(np.mean([v for (aa, s), v in sl.items() if aa == a])), 5) for a in frac}}
             end = G[(G.step == 1000) & G.arm.isin(frac)]
             dr[k]['endpoint_1000_mean'] = {a: round(float(end[end.arm == a][k].mean()), 4) for a in frac}
         out['dose_response'] = dr

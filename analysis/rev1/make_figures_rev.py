@@ -118,9 +118,10 @@ for i, (k, t) in enumerate([('general_sft', 'A: general instructions'), ('correc
 for st_, lb_ in ((0, '0'), (10, '10'), (100, '100'), (1000, '1,000')):
     ax.text(0.31 + 0.62 * np.log10(st_ + 1) / np.log10(1001), 0.33, lb_, fontsize=5.4, ha='center')
 ax.text(0.62, 0.285, 'fine-tuning step', fontsize=5.4, ha='center', color='#555555')
-ax.text(0.06, 0.20, 'LoRA, 1,000 steps, six independent runs per arm.', fontsize=5.9)
-ax.text(0.06, 0.13, 'Each checkpoint: verification readouts, ablations, steering,', fontsize=5.9)
-ax.text(0.06, 0.07, 'probes and the arbitration circuit (chat and raw).', fontsize=5.9)
+ax.text(0.06, 0.205, 'LoRA, 1,000 steps, twelve independent runs per arm.', fontsize=5.9)
+ax.text(0.06, 0.145, 'Every checkpoint: verification readouts, ablations, steering, probes.', fontsize=5.9)
+ax.text(0.06, 0.085, 'Arbitration circuit: chat format at steps 50, 200, 1,000 of all runs;', fontsize=5.9)
+ax.text(0.06, 0.025, 'raw format at step 1,000 of the original nine runs.', fontsize=5.9)
 save(fig, 'Fig1')
 
 fig, axs = plt.subplots(1, 4, figsize=(W, 1.9), gridspec_kw={'width_ratios': [0.8, 1, 1.25, 1.5], 'wspace': 0.55})
@@ -346,11 +347,11 @@ LEV = {'S': ('#2B8C5A', 'Supported'), 'P': ('#A8D5B5', 'Partial'), 'N': ('#E9B3A
 rows = ['L24 attn., key-value\ngroup 7 (heads 28–31)', 'L24 attn.,\nother 28 heads', 'L22 MLP', 'L25 attention', 'L20 residual']
 cols = ['Decodable', 'Sufficient', 'Necessary', 'Condition-\nspecific', 'Reused across\ntasks', 'Changed by\nfine-tuning']
 cells9 = [
-    [('P', 'answer letter first\nreadable at L24\n(logit lens)'), ('S', 'group patch: 99%\nof block gain;\nkey patch 79–87%'), ('S', 'group: 65–70%\nof margin;\nkeys: 66–69%'), ('N', 'not conflict-\nspecific: R-only\ndamage = conflict'), ('S', 'retrieval; also\nQwen3-8B'), ('P', 'engaged in chat\nafter 50 LoRA\nsteps, any arm')],
+    [('P', 'contrast readable\nfrom L24\n(logit lens)'), ('S', 'group patch: 99%\nof block gain;\nkey patch 79–87%'), ('S', 'group: 65–70%\nof margin;\nkeys: 66–69%'), ('N', 'not conflict-\nspecific: R-only\ndamage = conflict'), ('S', 'retrieval; also\nQwen3-8B'), ('P', 'engaged in chat\nwithin 50 steps\nin all four arms')],
     [('U', '–'), ('N', '2% of whole-\nblock patch'), ('N', '−1% of\nrule margin'), ('U', '–'), ('N', 'no retrieval\ndamage'), ('U', '–')],
     [('P', f'probe AUC {ref["probe_lr_auc_L22mlp"]:.2f}\n(base {base0["probe_lr_auc_L22mlp"]:.2f}); partly\nsurface cues'), ('P', 'moves 28–49%\nof error gap'), ('P', 'error − clean\n−0.44 nats'), ('S', 'clean effect\n≈ 0'), ('U', '–'), ('S', 'recruited when\ntargets identify\nthe real error')],
     [('P', f'probe AUC {ref["probe_lr_auc_L25attn"]:.2f}'), ('P', 'moves 38–50% of\ngap (opposite sign)'), ('P', 'error − clean\n+0.60 nats'), ('X', 'ablation: specific\nsteering: mostly\ncriterion'), ('U', '–'), ('N', 'steering effect\nunchanged')],
-    [('P', f'probe AUC {ref["probe_lr_auc_L20"]:.2f}'), ('N', '≤ 14% of gap'), ('X', 'ablation: no effect\non C; projection\nremoval: small'), ('P', 'specific on E,\nsmall relative\nto E gap'), ('U', '–'), ('N', 'small; precision-\nsensitive')]]
+    [('P', f'probe AUC {ref["probe_lr_auc_L20"]:.2f}'), ('N', 'patch moves\n≤ 14% of gap'), ('X', 'ablation: no effect\non C; projection\nremoval: small'), ('P', 'specific on E,\nsmall relative\nto E gap'), ('U', '–'), ('N', 'small; precision-\nsensitive')]]
 fig, ax = plt.subplots(figsize=(W, 2.9))
 for i, row in enumerate(cells9):
     for j, (lv, txt) in enumerate(row):
@@ -363,15 +364,51 @@ for k, (lv, (col, l)) in enumerate(LEV.items()):
 ax.set_xlim(-1.9, 6.05); ax.set_ylim(-5.75, 0.75); ax.axis('off')
 save(fig, 'Fig12')
 
-fig = plt.figure(figsize=(6.64, 2.66))
+fig = plt.figure(figsize=(6.64, 3.0))
 ax = fig.add_axes([0.0, 0.0, 1, 1]); ax.axis('off'); ax.set_xlim(0, 1); ax.set_ylim(0, 1)
-ax.text(0.5, 0.93, 'Causal profiling of Qwen3-4B, its base model and controlled fine-tuning runs', ha='center', fontsize=8, fontweight='bold')
-for x0, title, lines, col in [(0.015, 'One key-value group selects the answer', ['layer-24 attention, heads 28–31', 'ablation removes 68% of rule margin', 'patch recovers 99% of block gain', 'selection stage used in all conditions', '3 datasets (4B); also in Qwen3-8B'], VERM),
-                              (0.345, 'Pre-existing, made available by format', ['present in the base model', 'similar reliance when competence-matched', 'any chat fine-tuning engages it in chat', 'within 50 LoRA steps'], BLUE),
-                              (0.675, 'Verification: criterion + error component', ['P(CHECK) = 1 on error and clean', 'L22 MLP and L25 attention oppose', 'probes detect errors beyond surface cues', 'L22 recruited by error-locating targets'], GREEN)]:
-    ax.add_patch(FancyBboxPatch((x0, 0.06), 0.31, 0.78, boxstyle='round,pad=0.005,rounding_size=0.02', fc='white', ec=col, lw=1.2))
-    ax.text(x0 + 0.155, 0.76, title, ha='center', fontsize=7.4, fontweight='bold', color=col)
-    for i, t in enumerate(lines): ax.text(x0 + 0.02, 0.62 - i * 0.12, '• ' + t, fontsize=6.6)
+ax.text(0.5, 0.955, 'Causal profiling of answer selection and error verification in Qwen3-4B', ha='center', fontsize=8, fontweight='bold')
+PAN = [(0.012, 'One key-value group selects the answer', VERM), (0.342, 'Pre-existing circuit, engaged by fine-tuning', BLUE), (0.672, 'Verification: criterion + error component', GREEN)]
+for x0, title, col in PAN:
+    ax.add_patch(FancyBboxPatch((x0, 0.035), 0.316, 0.865, boxstyle='round,pad=0.004,rounding_size=0.018', fc='white', ec=col, lw=1.2))
+    ax.text(x0 + 0.158, 0.855, title, ha='center', fontsize=7.0, fontweight='bold', color=col)
+x0 = 0.012
+for k, (lab_, c_) in enumerate([('A', '#BBBBBB'), ('B: cue', ORANGE), ('C: rule', VERM), ('D', '#BBBBBB')]):
+    y = 0.745 - k * 0.06
+    ax.add_patch(Rectangle((x0 + 0.02, y - 0.022), 0.085, 0.044, fc='#F4F4F4', ec='#999999', lw=0.4)); ax.text(x0 + 0.0625, y, 'option ' + lab_[0], fontsize=5.2, ha='center', va='center')
+    ax.add_patch(Rectangle((x0 + 0.13, y - 0.018), 0.03, 0.036, fc=c_, lw=0)); ax.text(x0 + 0.145, y, 'K', fontsize=5, ha='center', va='center', color='white' if c_ != '#BBBBBB' else BLACK)
+    ax.add_patch(FancyArrowPatch((x0 + 0.107, y), (x0 + 0.128, y), arrowstyle='->', mutation_scale=4, lw=0.5, color='#777777'))
+ax.text(x0 + 0.145, 0.792, 'KV head 7', fontsize=5.2, ha='center', color=VERM)
+for q in range(4):
+    ax.add_patch(Rectangle((x0 + 0.215 + q * 0.016, 0.64), 0.011, 0.07, color=VERM if q != 2 else ORANGE, lw=0))
+ax.text(x0 + 0.238, 0.725, 'heads 28–31', fontsize=5.2, ha='center', color=VERM)
+for k, w in zip(range(4), (0.3, 0.9, 1.6, 0.3)):
+    ax.add_patch(FancyArrowPatch((x0 + 0.212, 0.675), (x0 + 0.163, 0.745 - k * 0.06), arrowstyle='-', lw=w, color=VERM if k == 2 else (ORANGE if k == 1 else '#BBBBBB')))
+ax.add_patch(FancyArrowPatch((x0 + 0.25, 0.635), (x0 + 0.25, 0.57), arrowstyle='->', mutation_scale=5, lw=0.7, color=BLACK)); ax.text(x0 + 0.25, 0.545, 'answer', fontsize=5.4, ha='center')
+ax.text(x0 + 0.02, 0.515, 'rule and cue evidence mark option keys;\nthe heads select among marked options', fontsize=5.3, color='#444444', va='top')
+LORA_T = pd.read_csv('results/rev1/summary/lora_arb_table.csv')
+ch = LORA_T[(LORA_T.fmt == 'chat')]
+sub = fig.add_axes([0.342 + 0.05, 0.50, 0.235, 0.30])
+for arm, c_ in (('A', ARM['general_sft'][0]), ('B', ARM['correction_sft'][0]), ('C', ARM['sham_correction'][0]), ('D', ARM['wrong_repair'][0])):
+    g_ = ch[ch.arm == arm].groupby('step').Ronly_rel_damage_grp7.mean()
+    b0 = float(ch[ch.arm == 'base'].Ronly_rel_damage_grp7.iloc[0])
+    st = [0] + list(g_.index); sub.plot(range(len(st)), [b0] + list(g_.values), '-o', ms=2, lw=0.8, color=c_, label=arm)
+q_ = float(ch[ch.arm == 'Qwen3-4B'].Ronly_rel_damage_grp7.iloc[0]); sub.axhline(q_, color='k', ls='--', lw=0.6)
+sub.text(0.08, q_ + 0.04, 'Qwen3-4B', fontsize=4.6, ha='left')
+sub.set_xticks(range(4)); sub.set_xticklabels(['0', '50', '200', '1k'], fontsize=5); sub.tick_params(labelsize=5, length=2)
+sub.set_ylim(-0.05, 0.95); sub.set_xlabel('LoRA step (chat format)', fontsize=5.2, labelpad=1); sub.set_ylabel('group-7 reliance', fontsize=5.2, labelpad=1)
+sub.legend(fontsize=4.6, frameon=False, ncol=4, loc='lower right', handlelength=1.0, columnspacing=0.6)
+for sp in ('top', 'right'): sub.spines[sp].set_visible(False)
+x0 = 0.672
+ax.add_patch(Rectangle((x0 + 0.03, 0.56), 0.06, 0.2, fc='#CFCFCF', lw=0)); ax.text(x0 + 0.06, 0.66, 'CHECK\ncriterion', fontsize=5, ha='center', va='center')
+ax.add_patch(Rectangle((x0 + 0.03, 0.76), 0.06, 0.05, fc=GREEN, lw=0)); ax.text(x0 + 0.095, 0.785, 'error\ncomponent', fontsize=4.8, va='center')
+ax.add_patch(FancyArrowPatch((x0 + 0.19, 0.6), (x0 + 0.19, 0.78), arrowstyle='->', mutation_scale=6, lw=1.0, color=GREEN)); ax.text(x0 + 0.205, 0.69, 'L22 MLP (+)', fontsize=5.4, color=GREEN, va='center')
+ax.add_patch(FancyArrowPatch((x0 + 0.27, 0.78), (x0 + 0.27, 0.6), arrowstyle='->', mutation_scale=6, lw=1.0, color=PURPLE)); ax.text(x0 + 0.265, 0.56, 'L25 attn. (−)', fontsize=5.4, color=PURPLE, ha='center')
+ax.text(x0 + 0.02, 0.515, 'two components contribute with\nopposite signs to the error component', fontsize=5.3, color='#444444', va='top')
+BUL = [(0.012, ['ablation removes 68% of the rule margin', 'patching recovers 99% of the block gain', 'used whenever rule evidence decides', '3 datasets in Qwen3-4B; also Qwen3-8B']),
+       (0.342, ['present in the base model (raw format)', 'engaged in chat within 50 LoRA steps', 'in all four tested training arms', 'reliance tracks task competence']),
+       (0.672, ['probes detect errors beyond surface cues', 'behavioral policy draws on surface cues', 'L22 recruited faster when training', 'targets locate the actual error'])]
+for x0, lines in BUL:
+    for i, t in enumerate(lines): ax.text(x0 + 0.018, 0.33 - i * 0.07, ('• ' if not (x0 > 0.6 and i == 3) else '   ') + t, fontsize=6.0)
 fig.savefig(f'{OUT}/Graphical_abstract.pdf'); fig.savefig(f'{OUT}/Graphical_abstract.png', dpi=600)
 Image.open(f'{OUT}/Graphical_abstract.png').convert('RGB').save(f'{OUT}/Graphical_abstract.tif', compression='tiff_lzw', dpi=(600, 600)); plt.close(fig)
 print('done', sorted(os.listdir(OUT)))
