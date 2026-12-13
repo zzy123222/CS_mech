@@ -2,7 +2,7 @@ import os, json, itertools, sys
 import numpy as np, pandas as pd
 from scipy import stats
 OUT = 'results/rev1/summary'; os.makedirs(OUT, exist_ok=True)
-ARM = {'general_sft': 'A', 'correction_sft': 'B', 'sham_correction': 'C', 'wrong_repair': 'D', 'wrong_repair_sd': 'D2', 'grad25': 'G25', 'grad50': 'G50', 'grad75': 'G75'}
+ARM = {'general_sft': 'A', 'correction_sft': 'B', 'sham_correction': 'C', 'wrong_repair': 'D', 'wrong_repair_sd': 'D2', 'wrong_repair_fm': 'D3', 'grad25': 'G25', 'grad50': 'G50', 'grad75': 'G75'}
 METRICS = ['ctl_disc', 'monE_disc', 'monE_disc_norm', 'monE_frac_gap', 'AUC', 'probe_auc_L22mlp', 'probe_auc_L24attn', 'probe_auc_L20', 'probe_auc_L25attn', 'balanced_acc', 'op_slope_error', 'op_slope_clean', 'mon_disc', 'ctlE_disc']
 
 
@@ -26,7 +26,7 @@ def load(csv, proto):
 def tidy(d):
     d = d.copy()
     d['step'] = d.model.str.extract(r'@(\d+)')[0].astype(float)
-    d['arm'] = d.model.str.extract(r'^(general_sft|correction_sft|sham_correction|wrong_repair_sd|wrong_repair|grad25|grad50|grad75)')[0].map(ARM)
+    d['arm'] = d.model.str.extract(r'^(general_sft|correction_sft|sham_correction|wrong_repair_sd|wrong_repair_fm|wrong_repair|grad25|grad50|grad75)')[0].map(ARM)
     d['seed'] = d.model.str.extract(r'seed(\d+)')[0].astype(float)
     return d
 
@@ -74,7 +74,9 @@ def contrast(sl, a, b, n=4000, seed=0):
     if len(common) >= 3:
         dd = np.array([xa[s] - xb[s] for s in common])
         flips = [np.mean(dd * np.array(sg)) for sg in itertools.product([1, -1], repeat=len(dd))]
+        pb = [dd[r.integers(0, len(dd), len(dd))].mean() for _ in range(n)]
         res['paired'] = {'seeds': common, 'mean_diff': round(float(dd.mean()), 4), 'signflip_p': round(float(np.mean(np.abs(flips) >= abs(dd.mean()) - 1e-12)), 4),
+                         'paired_boot_ci': [round(float(np.percentile(pb, 2.5)), 4), round(float(np.percentile(pb, 97.5)), 4)], 'n_sign_assignments': 2 ** len(dd),
                          'paired_t_p': round(float(stats.ttest_1samp(dd, 0).pvalue), 4), 'n_positive': int((dd > 0).sum()), 'n_negative': int((dd < 0).sum())}
     return res
 
@@ -86,7 +88,7 @@ def summarize(D, label, arms, steps=None):
         if k not in D.columns: continue
         sl = slopes(D, k, steps)
         res['run_slopes'][k] = {f'{a}_{s}': round(v, 5) for (a, s), v in sorted(sl.items())}
-        res['contrasts'][k] = {f'{a}-{b}': contrast(sl, a, b) for a, b in itertools.permutations(arms, 2) if a < b or (a, b) in (('B', 'A'), ('C', 'A'), ('D', 'A'), ('B', 'C'), ('B', 'D'), ('D', 'C'), ('D2', 'C'), ('D2', 'A'))}
+        res['contrasts'][k] = {f'{a}-{b}': contrast(sl, a, b) for a, b in itertools.permutations(arms, 2) if a < b or (a, b) in (('B', 'A'), ('C', 'A'), ('D', 'A'), ('B', 'C'), ('B', 'D'), ('D', 'C'), ('D2', 'C'), ('D2', 'A'), ('D3', 'C'), ('D3', 'A'))}
     res['endpoint_1000'] = {}
     for k in METRICS:
         if k not in D.columns: continue
@@ -117,7 +119,7 @@ if __name__ == '__main__':
         Dn = T['bf16_new'][T['bf16_new'].model != 'instruct_ref']
         b0 = T['bf16_orig'][T['bf16_orig'].step == 0]
         Dall = pd.concat([T['bf16_orig'][(T['bf16_orig'].step > 0)], Dn[Dn.step > 0], b0], ignore_index=True)
-        out['bf16_all'] = summarize(expand_base(Dall), 'bf16_all', ['A', 'B', 'C', 'D', 'D2'])
+        out['bf16_all'] = summarize(expand_base(Dall), 'bf16_all', ['A', 'B', 'C', 'D', 'D2', 'D3'])
         E = Dn[Dn.step.isin([50, 200, 1000])].copy()
         E['E_gap'] = E['E_err'] - E['E_clean']; E['E_gap_sd'] = E['E_gap'] / E['E_sd_probe']
         b0n = Dn[Dn.step == 0]
@@ -136,6 +138,7 @@ if __name__ == '__main__':
         out['fp32_all'] = summarize(expand_base(F), 'fp32_all', ['A', 'B', 'C', 'D'])
         if 'bf16_orig' in T:
             m = T['bf16_orig'].merge(T['fp32_orig'], on='model', suffixes=('_bf', '_fp'))
+            m = m[(m.model != 'instruct_ref') & (m.step_bf > 0)]
             agr = {}
             for k in ('ctl_disc', 'monE_disc', 'AUC', 'ctl_err', 'probe_auc_L22mlp', 'probe_auc_L24attn'):
                 if f'{k}_bf' in m and f'{k}_fp' in m:

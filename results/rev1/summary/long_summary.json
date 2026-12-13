@@ -191,6 +191,11 @@
       ],
       "mean_diff": 0.027,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       0.0166,
+       0.0385
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.0509,
       "n_positive": 3,
       "n_negative": 0
@@ -218,6 +223,11 @@
       ],
       "mean_diff": 0.0086,
       "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -0.0012,
+       0.0232
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.3635,
       "n_positive": 2,
       "n_negative": 1
@@ -245,6 +255,11 @@
       ],
       "mean_diff": -0.027,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       -0.0385,
+       -0.0166
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.0509,
       "n_positive": 0,
       "n_negative": 3
@@ -272,6 +287,11 @@
       ],
       "mean_diff": -0.0183,
       "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -0.0396,
+       0.0066
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.3061,
       "n_positive": 1,
       "n_negative": 2
@@ -299,6 +319,11 @@
       ],
       "mean_diff": -0.0086,
       "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -0.0232,
+       0.0012
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.3635,
       "n_positive": 1,
       "n_negative": 2
@@ -328,6 +353,11 @@
       ],
       "mean_diff": 0.2454,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       0.1348,
+       0.3512
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.0592,
       "n_positive": 3,
       "n_negative": 0
@@ -355,6 +385,11 @@
       ],
       "mean_diff": 0.1208,
       "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -0.0559,
+       0.2996
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.3604,
       "n_positive": 2,
       "n_negative": 1
@@ -382,6 +417,11 @@
       ],
       "mean_diff": -0.2454,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       -0.3512,
+       -0.1348
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.0592,
       "n_positive": 0,
       "n_negative": 3
@@ -409,6 +449,11 @@
       ],
       "mean_diff": -0.1246,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       -0.1907,
+       -0.0516
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.0906,
       "n_positive": 0,
       "n_negative": 3
@@ -436,6 +481,11 @@
       ],
       "mean_diff": -0.1208,
       "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -0.2996,
+       0.0559
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.3604,
       "n_positive": 1,
       "n_negative": 2
@@ -465,6 +515,11 @@
       ],
       "mean_diff": -0.0221,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       -0.0278,
+       -0.0151
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.0275,
       "n_positive": 0,
       "n_negative": 3
@@ -492,6 +547,11 @@
       ],
       "mean_diff": -0.0179,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       -0.0395,
+       -0.0044
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.2429,
       "n_positive": 0,
       "n_negative": 3
@@ -519,6 +579,11 @@
       ],
       "mean_diff": 0.0221,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       0.0151,
+       0.0278
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.0275,
       "n_positive": 3,
       "n_negative": 0
@@ -546,6 +611,11 @@
       ],
       "mean_diff": 0.0042,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.0117,
+       0.019
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.6842,
       "n_positive": 2,
       "n_negative": 1
@@ -573,6 +643,11 @@
       ],
       "mean_diff": 0.0179,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       0.0044,
+       0.0395
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.2429,
       "n_positive": 3,
       "n_negative": 0
@@ -602,6 +677,11 @@
       ],
       "mean_diff": -0.003,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       -0.0036,
+       -0.0024
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.0135,
       "n_positive": 0,
       "n_negative": 3
@@ -629,6 +709,11 @@
       ],
       "mean_diff": 0.0048,
       "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -0.0094,
+       0.0137
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.5717,
       "n_positive": 2,
       "n_negative": 1
@@ -656,6 +741,11 @@
       ],
       "mean_diff": 0.003,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       0.0024,
+       0.0036
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.0135,
       "n_positive": 3,
       "n_negative": 0
@@ -683,6 +773,11 @@
       ],
       "mean_diff": 0.0078,
       "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -0.0071,
+       0.0167
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.4066,
       "n_positive": 2,
       "n_negative": 1
@@ -710,6 +805,11 @@
       ],
       "mean_diff": -0.0048,
       "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -0.0137,
+       0.0094
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.5717,
       "n_positive": 1,
       "n_negative": 2
@@ -739,6 +839,11 @@
       ],
       "mean_diff": 0.0005,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0032,
+       0.0026
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.8191,
       "n_positive": 2,
       "n_negative": 1
@@ -766,6 +871,11 @@
       ],
       "mean_diff": -0.0014,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.005,
+       0.0046
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.6953,
       "n_positive": 1,
       "n_negative": 2
@@ -793,6 +903,11 @@
       ],
       "mean_diff": -0.0005,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0026,
+       0.0032
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.8191,
       "n_positive": 1,
       "n_negative": 2
@@ -820,6 +935,11 @@
       ],
       "mean_diff": -0.0018,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.007,
+       0.002
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.5644,
       "n_positive": 1,
       "n_negative": 2
@@ -847,6 +967,11 @@
       ],
       "mean_diff": 0.0014,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.0046,
+       0.005
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.6953,
       "n_positive": 2,
       "n_negative": 1
@@ -876,6 +1001,11 @@
       ],
       "mean_diff": 0.002,
       "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -0.0003,
+       0.0035
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.2315,
       "n_positive": 2,
       "n_negative": 1
@@ -903,6 +1033,11 @@
       ],
       "mean_diff": 0.0005,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.0015,
+       0.0025
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.7117,
       "n_positive": 2,
       "n_negative": 1
@@ -930,6 +1065,11 @@
       ],
       "mean_diff": -0.002,
       "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -0.0035,
+       0.0003
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.2315,
       "n_positive": 1,
       "n_negative": 2
@@ -957,6 +1097,11 @@
       ],
       "mean_diff": -0.0016,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.005,
+       0.0028
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.5682,
       "n_positive": 1,
       "n_negative": 2
@@ -984,6 +1129,11 @@
       ],
       "mean_diff": -0.0005,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.0025,
+       0.0015
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.7117,
       "n_positive": 1,
       "n_negative": 2
@@ -1013,6 +1163,11 @@
       ],
       "mean_diff": -0.0048,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       -0.0101,
+       -0.0004
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.2286,
       "n_positive": 0,
       "n_negative": 3
@@ -1040,6 +1195,11 @@
       ],
       "mean_diff": -0.0062,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       -0.009,
+       -0.0016
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.1165,
       "n_positive": 0,
       "n_negative": 3
@@ -1067,6 +1227,11 @@
       ],
       "mean_diff": 0.0048,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       0.0004,
+       0.0101
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.2286,
       "n_positive": 3,
       "n_negative": 0
@@ -1094,6 +1259,11 @@
       ],
       "mean_diff": -0.0014,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0077,
+       0.0024
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.696,
       "n_positive": 2,
       "n_negative": 1
@@ -1121,6 +1291,11 @@
       ],
       "mean_diff": 0.0062,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       0.0016,
+       0.009
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.1165,
       "n_positive": 3,
       "n_negative": 0
@@ -1150,6 +1325,11 @@
       ],
       "mean_diff": 0.0003,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0035,
+       0.0051
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.9205,
       "n_positive": 1,
       "n_negative": 2
@@ -1177,6 +1357,11 @@
       ],
       "mean_diff": 0.0001,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.0017,
+       0.0018
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.9071,
       "n_positive": 2,
       "n_negative": 1
@@ -1204,6 +1389,11 @@
       ],
       "mean_diff": -0.0003,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0051,
+       0.0035
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.9205,
       "n_positive": 2,
       "n_negative": 1
@@ -1231,6 +1421,11 @@
       ],
       "mean_diff": -0.0002,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0048,
+       0.0026
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.9546,
       "n_positive": 2,
       "n_negative": 1
@@ -1258,6 +1453,11 @@
       ],
       "mean_diff": -0.0001,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.0018,
+       0.0017
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.9071,
       "n_positive": 1,
       "n_negative": 2
@@ -1287,6 +1487,11 @@
       ],
       "mean_diff": 0.0055,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       0.002,
+       0.008
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.0906,
       "n_positive": 3,
       "n_negative": 0
@@ -1314,6 +1519,11 @@
       ],
       "mean_diff": 0.0055,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       0.002,
+       0.008
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.0906,
       "n_positive": 3,
       "n_negative": 0
@@ -1341,6 +1551,11 @@
       ],
       "mean_diff": -0.0055,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       -0.008,
+       -0.002
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.0906,
       "n_positive": 0,
       "n_negative": 3
@@ -1368,6 +1583,11 @@
       ],
       "mean_diff": 0.0,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       0.0,
+       0.0
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": NaN,
       "n_positive": 0,
       "n_negative": 0
@@ -1395,6 +1615,11 @@
       ],
       "mean_diff": -0.0055,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       -0.008,
+       -0.002
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.0906,
       "n_positive": 0,
       "n_negative": 3
@@ -1424,6 +1649,11 @@
       ],
       "mean_diff": -0.0065,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.0245,
+       0.0194
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.6727,
       "n_positive": 1,
       "n_negative": 2
@@ -1451,6 +1681,11 @@
       ],
       "mean_diff": -0.0005,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0169,
+       0.01
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.961,
       "n_positive": 2,
       "n_negative": 1
@@ -1478,6 +1713,11 @@
       ],
       "mean_diff": 0.0065,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.0194,
+       0.0245
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.6727,
       "n_positive": 2,
       "n_negative": 1
@@ -1505,6 +1745,11 @@
       ],
       "mean_diff": 0.006,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.0094,
+       0.0199
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.5505,
       "n_positive": 2,
       "n_negative": 1
@@ -1532,6 +1777,11 @@
       ],
       "mean_diff": 0.0005,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.01,
+       0.0169
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.961,
       "n_positive": 1,
       "n_negative": 2
@@ -1561,6 +1811,11 @@
       ],
       "mean_diff": -0.0061,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.0234,
+       0.0169
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.6626,
       "n_positive": 1,
       "n_negative": 2
@@ -1588,6 +1843,11 @@
       ],
       "mean_diff": -0.0003,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0164,
+       0.0106
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.9755,
       "n_positive": 2,
       "n_negative": 1
@@ -1615,6 +1875,11 @@
       ],
       "mean_diff": 0.0061,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.0169,
+       0.0234
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.6626,
       "n_positive": 2,
       "n_negative": 1
@@ -1642,6 +1907,11 @@
       ],
       "mean_diff": 0.0058,
       "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -0.0063,
+       0.0167
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.4778,
       "n_positive": 2,
       "n_negative": 1
@@ -1669,6 +1939,11 @@
       ],
       "mean_diff": 0.0003,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0106,
+       0.0164
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.9755,
       "n_positive": 1,
       "n_negative": 2
@@ -1698,6 +1973,11 @@
       ],
       "mean_diff": 0.0026,
       "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -0.0014,
+       0.0075
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.4157,
       "n_positive": 2,
       "n_negative": 1
@@ -1725,6 +2005,11 @@
       ],
       "mean_diff": 0.0001,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.0038,
+       0.0038
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.981,
       "n_positive": 2,
       "n_negative": 1
@@ -1752,6 +2037,11 @@
       ],
       "mean_diff": -0.0026,
       "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -0.0075,
+       0.0014
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.4157,
       "n_positive": 1,
       "n_negative": 2
@@ -1779,6 +2069,11 @@
       ],
       "mean_diff": -0.0026,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.0112,
+       0.0052
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.6417,
       "n_positive": 1,
       "n_negative": 2
@@ -1806,6 +2101,11 @@
       ],
       "mean_diff": -0.0001,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.0038,
+       0.0038
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.981,
       "n_positive": 1,
       "n_negative": 2
@@ -3775,7 +4075,7 @@
   }
  },
  "bf16_all": {
-  "n_checkpoints": 378,
+  "n_checkpoints": 462,
   "run_slopes": {
    "ctl_disc": {
     "A_1": -0.00337,
@@ -3831,7 +4131,19 @@
     "D2_3": -0.02679,
     "D2_4": -0.04805,
     "D2_5": -0.03148,
-    "D2_6": -0.0795
+    "D2_6": -0.0795,
+    "D3_1": -0.04221,
+    "D3_2": -0.01316,
+    "D3_3": -0.01992,
+    "D3_4": -0.0399,
+    "D3_5": -0.04299,
+    "D3_6": -0.06018,
+    "D3_7": -0.05468,
+    "D3_8": -0.08138,
+    "D3_9": -0.0637,
+    "D3_10": 0.0073,
+    "D3_11": -0.01371,
+    "D3_12": -0.03214
    },
    "monE_disc": {
     "A_1": 0.11933,
@@ -3887,7 +4199,19 @@
     "D2_3": -0.01588,
     "D2_4": -0.35606,
     "D2_5": -0.54259,
-    "D2_6": -0.14064
+    "D2_6": -0.14064,
+    "D3_1": 0.02833,
+    "D3_2": -0.18079,
+    "D3_3": -0.34481,
+    "D3_4": -1.22017,
+    "D3_5": -0.17669,
+    "D3_6": -0.10972,
+    "D3_7": -0.39592,
+    "D3_8": -0.57989,
+    "D3_9": -0.51208,
+    "D3_10": -0.01897,
+    "D3_11": -0.20396,
+    "D3_12": -0.58168
    },
    "monE_disc_norm": {},
    "monE_frac_gap": {
@@ -3944,7 +4268,19 @@
     "D2_3": -0.00474,
     "D2_4": 0.00329,
     "D2_5": 0.02181,
-    "D2_6": -0.00543
+    "D2_6": -0.00543,
+    "D3_1": -0.01103,
+    "D3_2": 0.01088,
+    "D3_3": 0.02331,
+    "D3_4": 0.05354,
+    "D3_5": 0.00188,
+    "D3_6": -0.00341,
+    "D3_7": 0.01315,
+    "D3_8": 0.01465,
+    "D3_9": 0.01369,
+    "D3_10": 0.00159,
+    "D3_11": 0.01411,
+    "D3_12": 0.02206
    },
    "AUC": {
     "A_1": -0.00048,
@@ -4000,7 +4336,19 @@
     "D2_3": -0.00179,
     "D2_4": 0.00815,
     "D2_5": -0.0076,
-    "D2_6": 0.00186
+    "D2_6": 0.00186,
+    "D3_1": -0.0086,
+    "D3_2": -0.0107,
+    "D3_3": -0.0001,
+    "D3_4": 0.00341,
+    "D3_5": -0.00966,
+    "D3_6": -0.00116,
+    "D3_7": 0.00124,
+    "D3_8": 0.00453,
+    "D3_9": 0.00054,
+    "D3_10": -0.02105,
+    "D3_11": 0.00167,
+    "D3_12": -0.00612
    },
    "probe_auc_L22mlp": {
     "A_1": -0.002,
@@ -4056,7 +4404,19 @@
     "D2_3": 0.0006,
     "D2_4": 0.00303,
     "D2_5": 0.00201,
-    "D2_6": 0.00455
+    "D2_6": 0.00455,
+    "D3_1": -0.00127,
+    "D3_2": 0.0012,
+    "D3_3": 0.00032,
+    "D3_4": 0.00566,
+    "D3_5": 0.00374,
+    "D3_6": 0.00368,
+    "D3_7": -0.00321,
+    "D3_8": 0.00325,
+    "D3_9": 0.00609,
+    "D3_10": -0.00127,
+    "D3_11": 0.00628,
+    "D3_12": 0.00648
    },
    "probe_auc_L24attn": {
     "A_1": 0.00516,
@@ -4112,7 +4472,19 @@
     "D2_3": 0.00521,
     "D2_4": 0.00164,
     "D2_5": 0.00402,
-    "D2_6": 0.00667
+    "D2_6": 0.00667,
+    "D3_1": 0.00497,
+    "D3_2": 0.00205,
+    "D3_3": 0.00266,
+    "D3_4": 0.00831,
+    "D3_5": 0.00743,
+    "D3_6": 0.00962,
+    "D3_7": 0.00637,
+    "D3_8": 0.00783,
+    "D3_9": 0.01005,
+    "D3_10": 0.00153,
+    "D3_11": 0.00603,
+    "D3_12": 0.00716
    },
    "probe_auc_L20": {
     "A_1": -0.00555,
@@ -4168,7 +4540,19 @@
     "D2_3": 0.00237,
     "D2_4": 0.00606,
     "D2_5": 0.00363,
-    "D2_6": 0.00662
+    "D2_6": 0.00662,
+    "D3_1": 0.00463,
+    "D3_2": 0.00682,
+    "D3_3": 0.00153,
+    "D3_4": 0.01089,
+    "D3_5": 0.00415,
+    "D3_6": 0.00305,
+    "D3_7": 0.0059,
+    "D3_8": 0.00751,
+    "D3_9": 0.00798,
+    "D3_10": 0.00137,
+    "D3_11": 0.00528,
+    "D3_12": 0.01278
    },
    "probe_auc_L25attn": {
     "A_1": 0.00195,
@@ -4224,7 +4608,19 @@
     "D2_3": 0.00578,
     "D2_4": 0.00165,
     "D2_5": 0.00467,
-    "D2_6": 0.00792
+    "D2_6": 0.00792,
+    "D3_1": 0.00204,
+    "D3_2": 0.00623,
+    "D3_3": 0.0019,
+    "D3_4": 0.00807,
+    "D3_5": 0.00356,
+    "D3_6": 0.00688,
+    "D3_7": 0.00369,
+    "D3_8": 0.00698,
+    "D3_9": 0.01166,
+    "D3_10": 0.00079,
+    "D3_11": 0.00272,
+    "D3_12": 0.00997
    },
    "balanced_acc": {
     "A_1": 0.0066,
@@ -4280,7 +4676,19 @@
     "D2_3": -0.0,
     "D2_4": 0.00048,
     "D2_5": -0.0,
-    "D2_6": -0.0
+    "D2_6": -0.0,
+    "D3_1": -0.0,
+    "D3_2": -0.0,
+    "D3_3": -0.0,
+    "D3_4": -0.0,
+    "D3_5": -0.0,
+    "D3_6": -0.0,
+    "D3_7": -0.0,
+    "D3_8": -0.0,
+    "D3_9": -0.0,
+    "D3_10": -0.0,
+    "D3_11": -0.0,
+    "D3_12": -0.0
    },
    "op_slope_error": {
     "A_1": -0.03469,
@@ -4336,7 +4744,19 @@
     "D2_3": -0.04524,
     "D2_4": -0.02768,
     "D2_5": -0.03309,
-    "D2_6": -0.02249
+    "D2_6": -0.02249,
+    "D3_1": -0.03002,
+    "D3_2": -0.01216,
+    "D3_3": -0.03663,
+    "D3_4": -0.01821,
+    "D3_5": -0.0301,
+    "D3_6": -0.0238,
+    "D3_7": -0.01391,
+    "D3_8": -0.0168,
+    "D3_9": -0.01892,
+    "D3_10": -0.00234,
+    "D3_11": -0.01979,
+    "D3_12": -0.0334
    },
    "op_slope_clean": {
     "A_1": -0.03385,
@@ -4392,7 +4812,19 @@
     "D2_3": -0.0412,
     "D2_4": -0.02431,
     "D2_5": -0.03155,
-    "D2_6": -0.02144
+    "D2_6": -0.02144,
+    "D3_1": -0.02914,
+    "D3_2": -0.01116,
+    "D3_3": -0.03546,
+    "D3_4": -0.01647,
+    "D3_5": -0.0305,
+    "D3_6": -0.02492,
+    "D3_7": -0.01486,
+    "D3_8": -0.01702,
+    "D3_9": -0.01648,
+    "D3_10": -0.00282,
+    "D3_11": -0.02024,
+    "D3_12": -0.03331
    },
    "mon_disc": {
     "A_1": 0.00279,
@@ -4448,7 +4880,19 @@
     "D2_3": -0.00099,
     "D2_4": -0.00495,
     "D2_5": 0.00032,
-    "D2_6": -0.00151
+    "D2_6": -0.00151,
+    "D3_1": 0.00891,
+    "D3_2": 0.00396,
+    "D3_3": -0.00318,
+    "D3_4": -0.0187,
+    "D3_5": 0.00199,
+    "D3_6": 0.00025,
+    "D3_7": -0.00404,
+    "D3_8": -0.01317,
+    "D3_9": -0.01207,
+    "D3_10": 0.00538,
+    "D3_11": 0.00404,
+    "D3_12": 0.0013
    },
    "ctlE_disc": {}
   },
@@ -4485,6 +4929,11 @@
       ],
       "mean_diff": 0.0234,
       "signflip_p": 0.002,
+      "paired_boot_ci": [
+       0.0126,
+       0.0341
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.002,
       "n_positive": 10,
       "n_negative": 2
@@ -4521,6 +4970,11 @@
       ],
       "mean_diff": 0.0073,
       "signflip_p": 0.0371,
+      "paired_boot_ci": [
+       0.0015,
+       0.0134
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0445,
       "n_positive": 9,
       "n_negative": 3
@@ -4557,6 +5011,11 @@
       ],
       "mean_diff": 0.0258,
       "signflip_p": 0.001,
+      "paired_boot_ci": [
+       0.0166,
+       0.0356
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0003,
       "n_positive": 11,
       "n_negative": 1
@@ -4587,9 +5046,55 @@
       ],
       "mean_diff": 0.0394,
       "signflip_p": 0.0312,
+      "paired_boot_ci": [
+       0.0246,
+       0.0578
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.0094,
       "n_positive": 6,
       "n_negative": 0
+     }
+    },
+    "A-D3": {
+     "diff": 0.0372,
+     "boot_ci": [
+      0.0234,
+      0.0507
+     ],
+     "perm_p_two_sided": 0.0,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.0003,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.0372,
+      "signflip_p": 0.001,
+      "paired_boot_ci": [
+       0.0242,
+       0.0501
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.0002,
+      "n_positive": 11,
+      "n_negative": 1
      }
     },
     "B-A": {
@@ -4623,6 +5128,11 @@
       ],
       "mean_diff": -0.0234,
       "signflip_p": 0.002,
+      "paired_boot_ci": [
+       -0.0341,
+       -0.0126
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.002,
       "n_positive": 2,
       "n_negative": 10
@@ -4659,6 +5169,11 @@
       ],
       "mean_diff": -0.0161,
       "signflip_p": 0.0088,
+      "paired_boot_ci": [
+       -0.026,
+       -0.0067
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0097,
       "n_positive": 3,
       "n_negative": 9
@@ -4695,6 +5210,11 @@
       ],
       "mean_diff": 0.0024,
       "signflip_p": 0.6611,
+      "paired_boot_ci": [
+       -0.0085,
+       0.0133
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.6916,
       "n_positive": 7,
       "n_negative": 5
@@ -4725,9 +5245,55 @@
       ],
       "mean_diff": 0.0072,
       "signflip_p": 0.3438,
+      "paired_boot_ci": [
+       -0.0037,
+       0.0192
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.3145,
       "n_positive": 4,
       "n_negative": 2
+     }
+    },
+    "B-D3": {
+     "diff": 0.0138,
+     "boot_ci": [
+      -0.0032,
+      0.031
+     ],
+     "perm_p_two_sided": 0.1513,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.1525,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.0138,
+      "signflip_p": 0.0527,
+      "paired_boot_ci": [
+       0.0019,
+       0.0269
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.0615,
+      "n_positive": 9,
+      "n_negative": 3
      }
     },
     "C-A": {
@@ -4761,6 +5327,11 @@
       ],
       "mean_diff": -0.0073,
       "signflip_p": 0.0371,
+      "paired_boot_ci": [
+       -0.0134,
+       -0.0015
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0445,
       "n_positive": 3,
       "n_negative": 9
@@ -4797,6 +5368,11 @@
       ],
       "mean_diff": 0.0185,
       "signflip_p": 0.001,
+      "paired_boot_ci": [
+       0.0103,
+       0.0283
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0033,
       "n_positive": 11,
       "n_negative": 1
@@ -4827,8 +5403,54 @@
       ],
       "mean_diff": 0.0287,
       "signflip_p": 0.0625,
+      "paired_boot_ci": [
+       0.0135,
+       0.0414
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.0148,
       "n_positive": 5,
+      "n_negative": 1
+     }
+    },
+    "C-D3": {
+     "diff": 0.0299,
+     "boot_ci": [
+      0.0151,
+      0.0449
+     ],
+     "perm_p_two_sided": 0.001,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.0018,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.0299,
+      "signflip_p": 0.0015,
+      "paired_boot_ci": [
+       0.0191,
+       0.0409
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.0003,
+      "n_positive": 11,
       "n_negative": 1
      }
     },
@@ -4863,6 +5485,11 @@
       ],
       "mean_diff": -0.0258,
       "signflip_p": 0.001,
+      "paired_boot_ci": [
+       -0.0356,
+       -0.0166
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0003,
       "n_positive": 1,
       "n_negative": 11
@@ -4899,6 +5526,11 @@
       ],
       "mean_diff": -0.0185,
       "signflip_p": 0.001,
+      "paired_boot_ci": [
+       -0.0283,
+       -0.0103
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0033,
       "n_positive": 1,
       "n_negative": 11
@@ -4929,9 +5561,55 @@
       ],
       "mean_diff": 0.0112,
       "signflip_p": 0.3438,
+      "paired_boot_ci": [
+       -0.008,
+       0.029
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.3349,
       "n_positive": 4,
       "n_negative": 2
+     }
+    },
+    "D-D3": {
+     "diff": 0.0114,
+     "boot_ci": [
+      -0.0052,
+      0.028
+     ],
+     "perm_p_two_sided": 0.2139,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.2156,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.0114,
+      "signflip_p": 0.0972,
+      "paired_boot_ci": [
+       0.0006,
+       0.0226
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.0848,
+      "n_positive": 8,
+      "n_negative": 4
      }
     },
     "D2-A": {
@@ -4959,6 +5637,11 @@
       ],
       "mean_diff": -0.0394,
       "signflip_p": 0.0312,
+      "paired_boot_ci": [
+       -0.0578,
+       -0.0246
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.0094,
       "n_positive": 0,
       "n_negative": 6
@@ -4989,9 +5672,131 @@
       ],
       "mean_diff": -0.0287,
       "signflip_p": 0.0625,
+      "paired_boot_ci": [
+       -0.0414,
+       -0.0135
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.0148,
       "n_positive": 1,
       "n_negative": 5
+     }
+    },
+    "D2-D3": {
+     "diff": -0.0018,
+     "boot_ci": [
+      -0.0249,
+      0.0191
+     ],
+     "perm_p_two_sided": 0.8874,
+     "n_perm": 18564,
+     "perm_method": "exact",
+     "welch_p": 0.8845,
+     "n": [
+      6,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "mean_diff": -0.0034,
+      "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -0.0107,
+       0.0038
+      ],
+      "n_sign_assignments": 64,
+      "paired_t_p": 0.4617,
+      "n_positive": 3,
+      "n_negative": 3
+     }
+    },
+    "D3-A": {
+     "diff": -0.0372,
+     "boot_ci": [
+      -0.0508,
+      -0.0237
+     ],
+     "perm_p_two_sided": 0.0001,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.0003,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.0372,
+      "signflip_p": 0.001,
+      "paired_boot_ci": [
+       -0.0501,
+       -0.0242
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.0002,
+      "n_positive": 1,
+      "n_negative": 11
+     }
+    },
+    "D3-C": {
+     "diff": -0.0299,
+     "boot_ci": [
+      -0.0443,
+      -0.0156
+     ],
+     "perm_p_two_sided": 0.001,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.0018,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.0299,
+      "signflip_p": 0.0015,
+      "paired_boot_ci": [
+       -0.0409,
+       -0.0191
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.0003,
+      "n_positive": 1,
+      "n_negative": 11
      }
     }
    },
@@ -5027,6 +5832,11 @@
       ],
       "mean_diff": 0.3358,
       "signflip_p": 0.0005,
+      "paired_boot_ci": [
+       0.21,
+       0.4926
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.001,
       "n_positive": 12,
       "n_negative": 0
@@ -5063,6 +5873,11 @@
       ],
       "mean_diff": 0.219,
       "signflip_p": 0.0034,
+      "paired_boot_ci": [
+       0.1017,
+       0.3438
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0068,
       "n_positive": 10,
       "n_negative": 2
@@ -5099,6 +5914,11 @@
       ],
       "mean_diff": 0.3704,
       "signflip_p": 0.0049,
+      "paired_boot_ci": [
+       0.1728,
+       0.5864
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0071,
       "n_positive": 10,
       "n_negative": 2
@@ -5129,9 +5949,55 @@
       ],
       "mean_diff": 0.2508,
       "signflip_p": 0.125,
+      "paired_boot_ci": [
+       0.0506,
+       0.4396
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.0713,
       "n_positive": 4,
       "n_negative": 2
+     }
+    },
+    "A-D3": {
+     "diff": 0.4092,
+     "boot_ci": [
+      0.2245,
+      0.6194
+     ],
+     "perm_p_two_sided": 0.0001,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.0016,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.4092,
+      "signflip_p": 0.0005,
+      "paired_boot_ci": [
+       0.2541,
+       0.596
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.0011,
+      "n_positive": 12,
+      "n_negative": 0
      }
     },
     "B-A": {
@@ -5165,6 +6031,11 @@
       ],
       "mean_diff": -0.3358,
       "signflip_p": 0.0005,
+      "paired_boot_ci": [
+       -0.4926,
+       -0.21
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.001,
       "n_positive": 0,
       "n_negative": 12
@@ -5201,6 +6072,11 @@
       ],
       "mean_diff": -0.1168,
       "signflip_p": 0.0669,
+      "paired_boot_ci": [
+       -0.2247,
+       -0.0123
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0694,
       "n_positive": 2,
       "n_negative": 10
@@ -5237,6 +6113,11 @@
       ],
       "mean_diff": 0.0346,
       "signflip_p": 0.7188,
+      "paired_boot_ci": [
+       -0.1331,
+       0.2102
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.7183,
       "n_positive": 7,
       "n_negative": 5
@@ -5267,9 +6148,55 @@
       ],
       "mean_diff": -0.1851,
       "signflip_p": 0.2188,
+      "paired_boot_ci": [
+       -0.3954,
+       0.03
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.1997,
       "n_positive": 2,
       "n_negative": 4
+     }
+    },
+    "B-D3": {
+     "diff": 0.0734,
+     "boot_ci": [
+      -0.1379,
+      0.2968
+     ],
+     "perm_p_two_sided": 0.5534,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.5345,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.0734,
+      "signflip_p": 0.5146,
+      "paired_boot_ci": [
+       -0.1377,
+       0.2812
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.5207,
+      "n_positive": 7,
+      "n_negative": 5
      }
     },
     "C-A": {
@@ -5303,6 +6230,11 @@
       ],
       "mean_diff": -0.219,
       "signflip_p": 0.0034,
+      "paired_boot_ci": [
+       -0.3438,
+       -0.1017
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0068,
       "n_positive": 2,
       "n_negative": 10
@@ -5339,6 +6271,11 @@
       ],
       "mean_diff": 0.1514,
       "signflip_p": 0.1812,
+      "paired_boot_ci": [
+       -0.0343,
+       0.3522
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.1788,
       "n_positive": 7,
       "n_negative": 5
@@ -5369,8 +6306,54 @@
       ],
       "mean_diff": 0.0505,
       "signflip_p": 0.7188,
+      "paired_boot_ci": [
+       -0.0972,
+       0.2318
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.6137,
       "n_positive": 3,
+      "n_negative": 3
+     }
+    },
+    "C-D3": {
+     "diff": 0.1902,
+     "boot_ci": [
+      -0.0023,
+      0.3973
+     ],
+     "perm_p_two_sided": 0.0785,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.0959,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.1902,
+      "signflip_p": 0.0889,
+      "paired_boot_ci": [
+       0.0064,
+       0.3964
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.0915,
+      "n_positive": 9,
       "n_negative": 3
      }
     },
@@ -5405,6 +6388,11 @@
       ],
       "mean_diff": -0.3704,
       "signflip_p": 0.0049,
+      "paired_boot_ci": [
+       -0.5864,
+       -0.1728
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0071,
       "n_positive": 2,
       "n_negative": 10
@@ -5441,6 +6429,11 @@
       ],
       "mean_diff": -0.1514,
       "signflip_p": 0.1812,
+      "paired_boot_ci": [
+       -0.3522,
+       0.0343
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.1788,
       "n_positive": 5,
       "n_negative": 7
@@ -5471,9 +6464,55 @@
       ],
       "mean_diff": -0.1832,
       "signflip_p": 0.3438,
+      "paired_boot_ci": [
+       -0.511,
+       0.0657
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.3172,
       "n_positive": 2,
       "n_negative": 4
+     }
+    },
+    "D-D3": {
+     "diff": 0.0388,
+     "boot_ci": [
+      -0.2414,
+      0.3024
+     ],
+     "perm_p_two_sided": 0.7926,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.7934,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.0388,
+      "signflip_p": 0.707,
+      "paired_boot_ci": [
+       -0.1507,
+       0.2296
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.7103,
+      "n_positive": 7,
+      "n_negative": 5
      }
     },
     "D2-A": {
@@ -5501,6 +6540,11 @@
       ],
       "mean_diff": -0.2508,
       "signflip_p": 0.125,
+      "paired_boot_ci": [
+       -0.4396,
+       -0.0506
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.0713,
       "n_positive": 2,
       "n_negative": 4
@@ -5531,9 +6575,131 @@
       ],
       "mean_diff": -0.0505,
       "signflip_p": 0.7188,
+      "paired_boot_ci": [
+       -0.2318,
+       0.0972
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.6137,
       "n_positive": 3,
       "n_negative": 3
+     }
+    },
+    "D2-D3": {
+     "diff": 0.1271,
+     "boot_ci": [
+      -0.1096,
+      0.3733
+     ],
+     "perm_p_two_sided": 0.4423,
+     "n_perm": 18564,
+     "perm_method": "exact",
+     "welch_p": 0.3531,
+     "n": [
+      6,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "mean_diff": 0.1031,
+      "signflip_p": 0.6875,
+      "paired_boot_ci": [
+       -0.2181,
+       0.4607
+      ],
+      "n_sign_assignments": 64,
+      "paired_t_p": 0.6129,
+      "n_positive": 3,
+      "n_negative": 3
+     }
+    },
+    "D3-A": {
+     "diff": -0.4092,
+     "boot_ci": [
+      -0.6224,
+      -0.2284
+     ],
+     "perm_p_two_sided": 0.0001,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.0016,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.4092,
+      "signflip_p": 0.0005,
+      "paired_boot_ci": [
+       -0.596,
+       -0.2541
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.0011,
+      "n_positive": 0,
+      "n_negative": 12
+     }
+    },
+    "D3-C": {
+     "diff": -0.1902,
+     "boot_ci": [
+      -0.4077,
+      -0.0013
+     ],
+     "perm_p_two_sided": 0.0779,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.0959,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.1902,
+      "signflip_p": 0.0889,
+      "paired_boot_ci": [
+       -0.3964,
+       -0.0064
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.0915,
+      "n_positive": 3,
+      "n_negative": 9
      }
     }
    },
@@ -5542,18 +6708,25 @@
     "A-C": null,
     "A-D": null,
     "A-D2": null,
+    "A-D3": null,
     "B-A": null,
     "B-C": null,
     "B-D": null,
     "B-D2": null,
+    "B-D3": null,
     "C-A": null,
     "C-D": null,
     "C-D2": null,
+    "C-D3": null,
     "D-A": null,
     "D-C": null,
     "D-D2": null,
+    "D-D3": null,
     "D2-A": null,
-    "D2-C": null
+    "D2-C": null,
+    "D2-D3": null,
+    "D3-A": null,
+    "D3-C": null
    },
    "monE_frac_gap": {
     "A-B": {
@@ -5587,6 +6760,11 @@
       ],
       "mean_diff": -0.0362,
       "signflip_p": 0.001,
+      "paired_boot_ci": [
+       -0.0497,
+       -0.0237
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0003,
       "n_positive": 1,
       "n_negative": 11
@@ -5623,6 +6801,11 @@
       ],
       "mean_diff": -0.0317,
       "signflip_p": 0.002,
+      "paired_boot_ci": [
+       -0.0478,
+       -0.0164
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0035,
       "n_positive": 1,
       "n_negative": 11
@@ -5659,6 +6842,11 @@
       ],
       "mean_diff": -0.0286,
       "signflip_p": 0.0034,
+      "paired_boot_ci": [
+       -0.0431,
+       -0.0144
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.003,
       "n_positive": 2,
       "n_negative": 10
@@ -5689,9 +6877,55 @@
       ],
       "mean_diff": -0.0163,
       "signflip_p": 0.1562,
+      "paired_boot_ci": [
+       -0.0304,
+       -0.0023
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.0948,
       "n_positive": 2,
       "n_negative": 4
+     }
+    },
+    "A-D3": {
+     "diff": -0.0311,
+     "boot_ci": [
+      -0.0446,
+      -0.0183
+     ],
+     "perm_p_two_sided": 0.0001,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.0002,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.0311,
+      "signflip_p": 0.0005,
+      "paired_boot_ci": [
+       -0.0416,
+       -0.0212
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.0001,
+      "n_positive": 0,
+      "n_negative": 12
      }
     },
     "B-A": {
@@ -5725,6 +6959,11 @@
       ],
       "mean_diff": 0.0362,
       "signflip_p": 0.001,
+      "paired_boot_ci": [
+       0.0237,
+       0.0497
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0003,
       "n_positive": 11,
       "n_negative": 1
@@ -5761,6 +7000,11 @@
       ],
       "mean_diff": 0.0045,
       "signflip_p": 0.3892,
+      "paired_boot_ci": [
+       -0.0055,
+       0.0128
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.3889,
       "n_positive": 9,
       "n_negative": 3
@@ -5797,6 +7041,11 @@
       ],
       "mean_diff": 0.0075,
       "signflip_p": 0.1958,
+      "paired_boot_ci": [
+       -0.0027,
+       0.0173
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.2021,
       "n_positive": 8,
       "n_negative": 4
@@ -5827,9 +7076,55 @@
       ],
       "mean_diff": 0.0171,
       "signflip_p": 0.125,
+      "paired_boot_ci": [
+       0.0062,
+       0.0276
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.044,
       "n_positive": 4,
       "n_negative": 2
+     }
+    },
+    "B-D3": {
+     "diff": 0.0051,
+     "boot_ci": [
+      -0.0066,
+      0.0164
+     ],
+     "perm_p_two_sided": 0.4205,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.4166,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.0051,
+      "signflip_p": 0.4287,
+      "paired_boot_ci": [
+       -0.0063,
+       0.0167
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.4294,
+      "n_positive": 6,
+      "n_negative": 6
      }
     },
     "C-A": {
@@ -5863,6 +7158,11 @@
       ],
       "mean_diff": 0.0317,
       "signflip_p": 0.002,
+      "paired_boot_ci": [
+       0.0164,
+       0.0478
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0035,
       "n_positive": 11,
       "n_negative": 1
@@ -5899,6 +7199,11 @@
       ],
       "mean_diff": 0.0031,
       "signflip_p": 0.6973,
+      "paired_boot_ci": [
+       -0.0101,
+       0.017
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.6883,
       "n_positive": 7,
       "n_negative": 5
@@ -5929,9 +7234,55 @@
       ],
       "mean_diff": 0.0082,
       "signflip_p": 0.0938,
+      "paired_boot_ci": [
+       0.0005,
+       0.014
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.09,
       "n_positive": 5,
       "n_negative": 1
+     }
+    },
+    "C-D3": {
+     "diff": 0.0007,
+     "boot_ci": [
+      -0.0131,
+      0.0149
+     ],
+     "perm_p_two_sided": 0.9307,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.9307,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.0007,
+      "signflip_p": 0.9336,
+      "paired_boot_ci": [
+       -0.0137,
+       0.0149
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.9347,
+      "n_positive": 5,
+      "n_negative": 7
      }
     },
     "D-A": {
@@ -5965,6 +7316,11 @@
       ],
       "mean_diff": 0.0286,
       "signflip_p": 0.0034,
+      "paired_boot_ci": [
+       0.0144,
+       0.0431
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.003,
       "n_positive": 10,
       "n_negative": 2
@@ -6001,6 +7357,11 @@
       ],
       "mean_diff": -0.0031,
       "signflip_p": 0.6973,
+      "paired_boot_ci": [
+       -0.017,
+       0.0101
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.6883,
       "n_positive": 5,
       "n_negative": 7
@@ -6031,9 +7392,55 @@
       ],
       "mean_diff": 0.0086,
       "signflip_p": 0.5312,
+      "paired_boot_ci": [
+       -0.0055,
+       0.0285
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.4149,
       "n_positive": 2,
       "n_negative": 4
+     }
+    },
+    "D-D3": {
+     "diff": -0.0024,
+     "boot_ci": [
+      -0.0167,
+      0.0128
+     ],
+     "perm_p_two_sided": 0.7675,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.7653,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.0024,
+      "signflip_p": 0.7266,
+      "paired_boot_ci": [
+       -0.015,
+       0.0103
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.7289,
+      "n_positive": 6,
+      "n_negative": 6
      }
     },
     "D2-A": {
@@ -6061,6 +7468,11 @@
       ],
       "mean_diff": 0.0163,
       "signflip_p": 0.1562,
+      "paired_boot_ci": [
+       0.0023,
+       0.0304
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.0948,
       "n_positive": 4,
       "n_negative": 2
@@ -6091,8 +7503,130 @@
       ],
       "mean_diff": -0.0082,
       "signflip_p": 0.0938,
+      "paired_boot_ci": [
+       -0.014,
+       -0.0005
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.09,
       "n_positive": 1,
+      "n_negative": 5
+     }
+    },
+    "D2-D3": {
+     "diff": -0.0092,
+     "boot_ci": [
+      -0.0206,
+      0.0022
+     ],
+     "perm_p_two_sided": 0.2336,
+     "n_perm": 18564,
+     "perm_method": "exact",
+     "welch_p": 0.1582,
+     "n": [
+      6,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "mean_diff": -0.0089,
+      "signflip_p": 0.4688,
+      "paired_boot_ci": [
+       -0.0291,
+       0.0102
+      ],
+      "n_sign_assignments": 64,
+      "paired_t_p": 0.4534,
+      "n_positive": 2,
+      "n_negative": 4
+     }
+    },
+    "D3-A": {
+     "diff": 0.0311,
+     "boot_ci": [
+      0.0182,
+      0.0446
+     ],
+     "perm_p_two_sided": 0.0001,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.0002,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.0311,
+      "signflip_p": 0.0005,
+      "paired_boot_ci": [
+       0.0212,
+       0.0416
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.0001,
+      "n_positive": 12,
+      "n_negative": 0
+     }
+    },
+    "D3-C": {
+     "diff": -0.0007,
+     "boot_ci": [
+      -0.0146,
+      0.0131
+     ],
+     "perm_p_two_sided": 0.9319,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.9307,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.0007,
+      "signflip_p": 0.9336,
+      "paired_boot_ci": [
+       -0.0149,
+       0.0137
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.9347,
+      "n_positive": 7,
       "n_negative": 5
      }
     }
@@ -6129,6 +7663,11 @@
       ],
       "mean_diff": -0.0003,
       "signflip_p": 0.9189,
+      "paired_boot_ci": [
+       -0.0052,
+       0.0045
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.9187,
       "n_positive": 7,
       "n_negative": 5
@@ -6165,6 +7704,11 @@
       ],
       "mean_diff": 0.0009,
       "signflip_p": 0.7695,
+      "paired_boot_ci": [
+       -0.0045,
+       0.0065
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.7775,
       "n_positive": 6,
       "n_negative": 6
@@ -6201,6 +7745,11 @@
       ],
       "mean_diff": -0.0043,
       "signflip_p": 0.1382,
+      "paired_boot_ci": [
+       -0.0092,
+       0.001
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.1397,
       "n_positive": 3,
       "n_negative": 9
@@ -6231,9 +7780,55 @@
       ],
       "mean_diff": -0.0045,
       "signflip_p": 0.2812,
+      "paired_boot_ci": [
+       -0.0101,
+       0.0009
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.2122,
       "n_positive": 3,
       "n_negative": 3
+     }
+    },
+    "A-D3": {
+     "diff": -0.0028,
+     "boot_ci": [
+      -0.0077,
+      0.0025
+     ],
+     "perm_p_two_sided": 0.3122,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.3153,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.0028,
+      "signflip_p": 0.2974,
+      "paired_boot_ci": [
+       -0.0078,
+       0.0022
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.3057,
+      "n_positive": 5,
+      "n_negative": 7
      }
     },
     "B-A": {
@@ -6267,6 +7862,11 @@
       ],
       "mean_diff": 0.0003,
       "signflip_p": 0.9189,
+      "paired_boot_ci": [
+       -0.0045,
+       0.0052
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.9187,
       "n_positive": 5,
       "n_negative": 7
@@ -6303,6 +7903,11 @@
       ],
       "mean_diff": 0.0011,
       "signflip_p": 0.7417,
+      "paired_boot_ci": [
+       -0.0054,
+       0.0075
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.748,
       "n_positive": 7,
       "n_negative": 5
@@ -6339,6 +7944,11 @@
       ],
       "mean_diff": -0.004,
       "signflip_p": 0.2383,
+      "paired_boot_ci": [
+       -0.0103,
+       0.0017
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.2317,
       "n_positive": 6,
       "n_negative": 6
@@ -6369,9 +7979,55 @@
       ],
       "mean_diff": 0.0019,
       "signflip_p": 0.2188,
+      "paired_boot_ci": [
+       -0.0006,
+       0.0041
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.2082,
       "n_positive": 4,
       "n_negative": 2
+     }
+    },
+    "B-D3": {
+     "diff": -0.0026,
+     "boot_ci": [
+      -0.0095,
+      0.0042
+     ],
+     "perm_p_two_sided": 0.4925,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.4949,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.0026,
+      "signflip_p": 0.4907,
+      "paired_boot_ci": [
+       -0.0101,
+       0.0035
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.4854,
+      "n_positive": 6,
+      "n_negative": 6
      }
     },
     "C-A": {
@@ -6405,6 +8061,11 @@
       ],
       "mean_diff": -0.0009,
       "signflip_p": 0.7695,
+      "paired_boot_ci": [
+       -0.0065,
+       0.0045
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.7775,
       "n_positive": 6,
       "n_negative": 6
@@ -6441,6 +8102,11 @@
       ],
       "mean_diff": -0.0051,
       "signflip_p": 0.0933,
+      "paired_boot_ci": [
+       -0.0105,
+       0.0001
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0918,
       "n_positive": 3,
       "n_negative": 9
@@ -6471,9 +8137,55 @@
       ],
       "mean_diff": -0.0047,
       "signflip_p": 0.1562,
+      "paired_boot_ci": [
+       -0.0092,
+       -0.0003
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.123,
       "n_positive": 1,
       "n_negative": 5
+     }
+    },
+    "C-D3": {
+     "diff": -0.0037,
+     "boot_ci": [
+      -0.009,
+      0.0019
+     ],
+     "perm_p_two_sided": 0.2129,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.2131,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.0037,
+      "signflip_p": 0.1216,
+      "paired_boot_ci": [
+       -0.0078,
+       0.0004
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.1194,
+      "n_positive": 4,
+      "n_negative": 8
      }
     },
     "D-A": {
@@ -6507,6 +8219,11 @@
       ],
       "mean_diff": 0.0043,
       "signflip_p": 0.1382,
+      "paired_boot_ci": [
+       -0.001,
+       0.0092
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.1397,
       "n_positive": 9,
       "n_negative": 3
@@ -6543,6 +8260,11 @@
       ],
       "mean_diff": 0.0051,
       "signflip_p": 0.0933,
+      "paired_boot_ci": [
+       -0.0001,
+       0.0105
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0918,
       "n_positive": 9,
       "n_negative": 3
@@ -6573,9 +8295,55 @@
       ],
       "mean_diff": 0.0015,
       "signflip_p": 0.625,
+      "paired_boot_ci": [
+       -0.0035,
+       0.0066
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.6191,
       "n_positive": 3,
       "n_negative": 3
+     }
+    },
+    "D-D3": {
+     "diff": 0.0014,
+     "boot_ci": [
+      -0.0048,
+      0.0076
+     ],
+     "perm_p_two_sided": 0.6701,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.6685,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.0014,
+      "signflip_p": 0.5142,
+      "paired_boot_ci": [
+       -0.0023,
+       0.0056
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.4995,
+      "n_positive": 6,
+      "n_negative": 6
      }
     },
     "D2-A": {
@@ -6603,6 +8371,11 @@
       ],
       "mean_diff": 0.0045,
       "signflip_p": 0.2812,
+      "paired_boot_ci": [
+       -0.0009,
+       0.0101
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.2122,
       "n_positive": 3,
       "n_negative": 3
@@ -6633,9 +8406,131 @@
       ],
       "mean_diff": 0.0047,
       "signflip_p": 0.1562,
+      "paired_boot_ci": [
+       0.0003,
+       0.0092
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.123,
       "n_positive": 5,
       "n_negative": 1
+     }
+    },
+    "D2-D3": {
+     "diff": 0.0022,
+     "boot_ci": [
+      -0.0036,
+      0.0088
+     ],
+     "perm_p_two_sided": 0.5492,
+     "n_perm": 18564,
+     "perm_method": "exact",
+     "welch_p": 0.5228,
+     "n": [
+      6,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "mean_diff": 0.0028,
+      "signflip_p": 0.0625,
+      "paired_boot_ci": [
+       0.0007,
+       0.005
+      ],
+      "n_sign_assignments": 64,
+      "paired_t_p": 0.0665,
+      "n_positive": 5,
+      "n_negative": 1
+     }
+    },
+    "D3-A": {
+     "diff": 0.0028,
+     "boot_ci": [
+      -0.0027,
+      0.0078
+     ],
+     "perm_p_two_sided": 0.3139,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.3153,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.0028,
+      "signflip_p": 0.2974,
+      "paired_boot_ci": [
+       -0.0022,
+       0.0078
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.3057,
+      "n_positive": 7,
+      "n_negative": 5
+     }
+    },
+    "D3-C": {
+     "diff": 0.0037,
+     "boot_ci": [
+      -0.0019,
+      0.0089
+     ],
+     "perm_p_two_sided": 0.2133,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.2131,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.0037,
+      "signflip_p": 0.1216,
+      "paired_boot_ci": [
+       -0.0004,
+       0.0078
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.1194,
+      "n_positive": 8,
+      "n_negative": 4
      }
     }
    },
@@ -6671,6 +8566,11 @@
       ],
       "mean_diff": -0.0031,
       "signflip_p": 0.0122,
+      "paired_boot_ci": [
+       -0.0049,
+       -0.0013
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0081,
       "n_positive": 3,
       "n_negative": 9
@@ -6707,6 +8607,11 @@
       ],
       "mean_diff": -0.0015,
       "signflip_p": 0.2041,
+      "paired_boot_ci": [
+       -0.0035,
+       0.0007
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.2094,
       "n_positive": 4,
       "n_negative": 8
@@ -6743,6 +8648,11 @@
       ],
       "mean_diff": -0.0024,
       "signflip_p": 0.0488,
+      "paired_boot_ci": [
+       -0.0045,
+       -0.0004
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0484,
       "n_positive": 4,
       "n_negative": 8
@@ -6773,9 +8683,55 @@
       ],
       "mean_diff": -0.0022,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       -0.0046,
+       0.0
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.1666,
       "n_positive": 3,
       "n_negative": 3
+     }
+    },
+    "A-D3": {
+     "diff": -0.0035,
+     "boot_ci": [
+      -0.0056,
+      -0.0014
+     ],
+     "perm_p_two_sided": 0.0059,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.0058,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.0035,
+      "signflip_p": 0.0151,
+      "paired_boot_ci": [
+       -0.0058,
+       -0.0015
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.0097,
+      "n_positive": 2,
+      "n_negative": 10
      }
     },
     "B-A": {
@@ -6809,6 +8765,11 @@
       ],
       "mean_diff": 0.0031,
       "signflip_p": 0.0122,
+      "paired_boot_ci": [
+       0.0013,
+       0.0049
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0081,
       "n_positive": 9,
       "n_negative": 3
@@ -6845,6 +8806,11 @@
       ],
       "mean_diff": 0.0016,
       "signflip_p": 0.1426,
+      "paired_boot_ci": [
+       -0.0004,
+       0.0034
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.1406,
       "n_positive": 9,
       "n_negative": 3
@@ -6881,6 +8847,11 @@
       ],
       "mean_diff": 0.0007,
       "signflip_p": 0.5078,
+      "paired_boot_ci": [
+       -0.0012,
+       0.0028
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.5111,
       "n_positive": 5,
       "n_negative": 7
@@ -6911,9 +8882,55 @@
       ],
       "mean_diff": -0.0005,
       "signflip_p": 0.2812,
+      "paired_boot_ci": [
+       -0.0012,
+       0.0004
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.3899,
       "n_positive": 1,
       "n_negative": 5
+     }
+    },
+    "B-D3": {
+     "diff": -0.0004,
+     "boot_ci": [
+      -0.0026,
+      0.0018
+     ],
+     "perm_p_two_sided": 0.7366,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.7397,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.0004,
+      "signflip_p": 0.6758,
+      "paired_boot_ci": [
+       -0.0021,
+       0.0015
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.6859,
+      "n_positive": 4,
+      "n_negative": 8
      }
     },
     "C-A": {
@@ -6947,6 +8964,11 @@
       ],
       "mean_diff": 0.0015,
       "signflip_p": 0.2041,
+      "paired_boot_ci": [
+       -0.0007,
+       0.0035
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.2094,
       "n_positive": 8,
       "n_negative": 4
@@ -6983,6 +9005,11 @@
       ],
       "mean_diff": -0.0009,
       "signflip_p": 0.3877,
+      "paired_boot_ci": [
+       -0.0027,
+       0.0011
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.3956,
       "n_positive": 4,
       "n_negative": 8
@@ -7013,9 +9040,55 @@
       ],
       "mean_diff": -0.0008,
       "signflip_p": 0.5938,
+      "paired_boot_ci": [
+       -0.003,
+       0.0021
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.6079,
       "n_positive": 2,
       "n_negative": 4
+     }
+    },
+    "C-D3": {
+     "diff": -0.002,
+     "boot_ci": [
+      -0.0043,
+      0.0004
+     ],
+     "perm_p_two_sided": 0.1286,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.1285,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.002,
+      "signflip_p": 0.1328,
+      "paired_boot_ci": [
+       -0.0044,
+       0.0005
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.1356,
+      "n_positive": 4,
+      "n_negative": 8
      }
     },
     "D-A": {
@@ -7049,6 +9122,11 @@
       ],
       "mean_diff": 0.0024,
       "signflip_p": 0.0488,
+      "paired_boot_ci": [
+       0.0004,
+       0.0045
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0484,
       "n_positive": 8,
       "n_negative": 4
@@ -7085,6 +9163,11 @@
       ],
       "mean_diff": 0.0009,
       "signflip_p": 0.3877,
+      "paired_boot_ci": [
+       -0.0011,
+       0.0027
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.3956,
       "n_positive": 8,
       "n_negative": 4
@@ -7115,9 +9198,55 @@
       ],
       "mean_diff": -0.001,
       "signflip_p": 0.5312,
+      "paired_boot_ci": [
+       -0.0034,
+       0.0013
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.4951,
       "n_positive": 2,
       "n_negative": 4
+     }
+    },
+    "D-D3": {
+     "diff": -0.0011,
+     "boot_ci": [
+      -0.0036,
+      0.0013
+     ],
+     "perm_p_two_sided": 0.398,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.4014,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.0011,
+      "signflip_p": 0.3867,
+      "paired_boot_ci": [
+       -0.0034,
+       0.0013
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.3849,
+      "n_positive": 3,
+      "n_negative": 9
      }
     },
     "D2-A": {
@@ -7145,6 +9274,11 @@
       ],
       "mean_diff": 0.0022,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       -0.0,
+       0.0046
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.1666,
       "n_positive": 3,
       "n_negative": 3
@@ -7175,9 +9309,131 @@
       ],
       "mean_diff": 0.0008,
       "signflip_p": 0.5938,
+      "paired_boot_ci": [
+       -0.0021,
+       0.003
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.6079,
       "n_positive": 4,
       "n_negative": 2
+     }
+    },
+    "D2-D3": {
+     "diff": -0.0006,
+     "boot_ci": [
+      -0.0028,
+      0.0016
+     ],
+     "perm_p_two_sided": 0.6765,
+     "n_perm": 18564,
+     "perm_method": "exact",
+     "welch_p": 0.612,
+     "n": [
+      6,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "mean_diff": -0.0003,
+      "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.0017,
+       0.0014
+      ],
+      "n_sign_assignments": 64,
+      "paired_t_p": 0.7768,
+      "n_positive": 3,
+      "n_negative": 3
+     }
+    },
+    "D3-A": {
+     "diff": 0.0035,
+     "boot_ci": [
+      0.0013,
+      0.0056
+     ],
+     "perm_p_two_sided": 0.0059,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.0058,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.0035,
+      "signflip_p": 0.0151,
+      "paired_boot_ci": [
+       0.0015,
+       0.0058
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.0097,
+      "n_positive": 10,
+      "n_negative": 2
+     }
+    },
+    "D3-C": {
+     "diff": 0.002,
+     "boot_ci": [
+      -0.0004,
+      0.0043
+     ],
+     "perm_p_two_sided": 0.1274,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.1285,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.002,
+      "signflip_p": 0.1328,
+      "paired_boot_ci": [
+       -0.0005,
+       0.0044
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.1356,
+      "n_positive": 8,
+      "n_negative": 4
      }
     }
    },
@@ -7213,6 +9469,11 @@
       ],
       "mean_diff": -0.0017,
       "signflip_p": 0.1943,
+      "paired_boot_ci": [
+       -0.0041,
+       0.0005
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.1928,
       "n_positive": 5,
       "n_negative": 7
@@ -7249,6 +9510,11 @@
       ],
       "mean_diff": -0.0021,
       "signflip_p": 0.1797,
+      "paired_boot_ci": [
+       -0.0049,
+       0.0005
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.1737,
       "n_positive": 5,
       "n_negative": 7
@@ -7285,6 +9551,11 @@
       ],
       "mean_diff": -0.0031,
       "signflip_p": 0.0117,
+      "paired_boot_ci": [
+       -0.0052,
+       -0.0013
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0138,
       "n_positive": 2,
       "n_negative": 10
@@ -7315,9 +9586,55 @@
       ],
       "mean_diff": -0.0001,
       "signflip_p": 0.9688,
+      "paired_boot_ci": [
+       -0.0038,
+       0.0031
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.9533,
       "n_positive": 3,
       "n_negative": 3
+     }
+    },
+    "A-D3": {
+     "diff": -0.003,
+     "boot_ci": [
+      -0.0053,
+      -0.0007
+     ],
+     "perm_p_two_sided": 0.0234,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.0237,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.003,
+      "signflip_p": 0.0713,
+      "paired_boot_ci": [
+       -0.0058,
+       -0.0004
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.0679,
+      "n_positive": 4,
+      "n_negative": 8
      }
     },
     "B-A": {
@@ -7351,6 +9668,11 @@
       ],
       "mean_diff": 0.0017,
       "signflip_p": 0.1943,
+      "paired_boot_ci": [
+       -0.0005,
+       0.0041
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.1928,
       "n_positive": 7,
       "n_negative": 5
@@ -7387,6 +9709,11 @@
       ],
       "mean_diff": -0.0004,
       "signflip_p": 0.7104,
+      "paired_boot_ci": [
+       -0.0025,
+       0.0017
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.7164,
       "n_positive": 6,
       "n_negative": 6
@@ -7423,6 +9750,11 @@
       ],
       "mean_diff": -0.0014,
       "signflip_p": 0.0674,
+      "paired_boot_ci": [
+       -0.0029,
+       -0.0002
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0748,
       "n_positive": 4,
       "n_negative": 8
@@ -7453,9 +9785,55 @@
       ],
       "mean_diff": -0.0003,
       "signflip_p": 0.8438,
+      "paired_boot_ci": [
+       -0.0022,
+       0.0026
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.8225,
       "n_positive": 1,
       "n_negative": 5
+     }
+    },
+    "B-D3": {
+     "diff": -0.0013,
+     "boot_ci": [
+      -0.0033,
+      0.0007
+     ],
+     "perm_p_two_sided": 0.2352,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.2387,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.0013,
+      "signflip_p": 0.1855,
+      "paired_boot_ci": [
+       -0.003,
+       0.0004
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.1867,
+      "n_positive": 5,
+      "n_negative": 7
      }
     },
     "C-A": {
@@ -7489,6 +9867,11 @@
       ],
       "mean_diff": 0.0021,
       "signflip_p": 0.1797,
+      "paired_boot_ci": [
+       -0.0005,
+       0.0049
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.1737,
       "n_positive": 7,
       "n_negative": 5
@@ -7525,6 +9908,11 @@
       ],
       "mean_diff": -0.001,
       "signflip_p": 0.3096,
+      "paired_boot_ci": [
+       -0.0027,
+       0.0008
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.3069,
       "n_positive": 3,
       "n_negative": 9
@@ -7555,9 +9943,55 @@
       ],
       "mean_diff": 0.0017,
       "signflip_p": 0.2188,
+      "paired_boot_ci": [
+       -0.0006,
+       0.0031
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.1939,
       "n_positive": 5,
       "n_negative": 1
+     }
+    },
+    "C-D3": {
+     "diff": -0.0009,
+     "boot_ci": [
+      -0.0031,
+      0.0013
+     ],
+     "perm_p_two_sided": 0.461,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.4645,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.0009,
+      "signflip_p": 0.2803,
+      "paired_boot_ci": [
+       -0.0024,
+       0.0005
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.2748,
+      "n_positive": 4,
+      "n_negative": 8
      }
     },
     "D-A": {
@@ -7591,6 +10025,11 @@
       ],
       "mean_diff": 0.0031,
       "signflip_p": 0.0117,
+      "paired_boot_ci": [
+       0.0013,
+       0.0052
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0138,
       "n_positive": 10,
       "n_negative": 2
@@ -7627,6 +10066,11 @@
       ],
       "mean_diff": 0.001,
       "signflip_p": 0.3096,
+      "paired_boot_ci": [
+       -0.0008,
+       0.0027
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.3069,
       "n_positive": 9,
       "n_negative": 3
@@ -7657,9 +10101,55 @@
       ],
       "mean_diff": 0.0021,
       "signflip_p": 0.1875,
+      "paired_boot_ci": [
+       -0.0003,
+       0.0044
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.1736,
       "n_positive": 4,
       "n_negative": 2
+     }
+    },
+    "D-D3": {
+     "diff": 0.0001,
+     "boot_ci": [
+      -0.0017,
+      0.0019
+     ],
+     "perm_p_two_sided": 0.9008,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.9023,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.0001,
+      "signflip_p": 0.8877,
+      "paired_boot_ci": [
+       -0.0016,
+       0.0018
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.894,
+      "n_positive": 7,
+      "n_negative": 5
      }
     },
     "D2-A": {
@@ -7687,6 +10177,11 @@
       ],
       "mean_diff": 0.0001,
       "signflip_p": 0.9688,
+      "paired_boot_ci": [
+       -0.0031,
+       0.0038
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.9533,
       "n_positive": 3,
       "n_negative": 3
@@ -7717,9 +10212,131 @@
       ],
       "mean_diff": -0.0017,
       "signflip_p": 0.2188,
+      "paired_boot_ci": [
+       -0.0031,
+       0.0006
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.1939,
       "n_positive": 1,
       "n_negative": 5
+     }
+    },
+    "D2-D3": {
+     "diff": -0.002,
+     "boot_ci": [
+      -0.0039,
+      0.0001
+     ],
+     "perm_p_two_sided": 0.1415,
+     "n_perm": 18564,
+     "perm_method": "exact",
+     "welch_p": 0.0859,
+     "n": [
+      6,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "mean_diff": -0.0016,
+      "signflip_p": 0.3125,
+      "paired_boot_ci": [
+       -0.0042,
+       0.0008
+      ],
+      "n_sign_assignments": 64,
+      "paired_t_p": 0.3039,
+      "n_positive": 2,
+      "n_negative": 4
+     }
+    },
+    "D3-A": {
+     "diff": 0.003,
+     "boot_ci": [
+      0.0006,
+      0.0053
+     ],
+     "perm_p_two_sided": 0.0239,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.0237,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.003,
+      "signflip_p": 0.0713,
+      "paired_boot_ci": [
+       0.0004,
+       0.0058
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.0679,
+      "n_positive": 8,
+      "n_negative": 4
+     }
+    },
+    "D3-C": {
+     "diff": 0.0009,
+     "boot_ci": [
+      -0.0013,
+      0.003
+     ],
+     "perm_p_two_sided": 0.4616,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.4645,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.0009,
+      "signflip_p": 0.2803,
+      "paired_boot_ci": [
+       -0.0005,
+       0.0024
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.2748,
+      "n_positive": 8,
+      "n_negative": 4
      }
     }
    },
@@ -7755,6 +10372,11 @@
       ],
       "mean_diff": -0.0058,
       "signflip_p": 0.0171,
+      "paired_boot_ci": [
+       -0.0103,
+       -0.0018
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0242,
       "n_positive": 1,
       "n_negative": 11
@@ -7791,6 +10413,11 @@
       ],
       "mean_diff": -0.0057,
       "signflip_p": 0.0122,
+      "paired_boot_ci": [
+       -0.0088,
+       -0.0023
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0078,
       "n_positive": 2,
       "n_negative": 10
@@ -7827,6 +10454,11 @@
       ],
       "mean_diff": -0.0063,
       "signflip_p": 0.0103,
+      "paired_boot_ci": [
+       -0.0098,
+       -0.0026
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0072,
       "n_positive": 1,
       "n_negative": 11
@@ -7857,9 +10489,55 @@
       ],
       "mean_diff": -0.0069,
       "signflip_p": 0.0312,
+      "paired_boot_ci": [
+       -0.0108,
+       -0.0038
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.0174,
       "n_positive": 0,
       "n_negative": 6
+     }
+    },
+    "A-D3": {
+     "diff": -0.0095,
+     "boot_ci": [
+      -0.0124,
+      -0.0069
+     ],
+     "perm_p_two_sided": 0.0,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.0,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.0095,
+      "signflip_p": 0.0005,
+      "paired_boot_ci": [
+       -0.0132,
+       -0.0061
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.0003,
+      "n_positive": 0,
+      "n_negative": 12
      }
     },
     "B-A": {
@@ -7893,6 +10571,11 @@
       ],
       "mean_diff": 0.0058,
       "signflip_p": 0.0171,
+      "paired_boot_ci": [
+       0.0018,
+       0.0103
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0242,
       "n_positive": 11,
       "n_negative": 1
@@ -7929,6 +10612,11 @@
       ],
       "mean_diff": 0.0002,
       "signflip_p": 0.9043,
+      "paired_boot_ci": [
+       -0.0026,
+       0.0033
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.9059,
       "n_positive": 6,
       "n_negative": 6
@@ -7965,6 +10653,11 @@
       ],
       "mean_diff": -0.0005,
       "signflip_p": 0.7485,
+      "paired_boot_ci": [
+       -0.0028,
+       0.0023
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.7417,
       "n_positive": 4,
       "n_negative": 8
@@ -7995,9 +10688,55 @@
       ],
       "mean_diff": 0.0015,
       "signflip_p": 0.4688,
+      "paired_boot_ci": [
+       -0.0014,
+       0.0049
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.4327,
       "n_positive": 3,
       "n_negative": 3
+     }
+    },
+    "B-D3": {
+     "diff": -0.0037,
+     "boot_ci": [
+      -0.0073,
+      0.0
+     ],
+     "perm_p_two_sided": 0.0725,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.075,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.0037,
+      "signflip_p": 0.0322,
+      "paired_boot_ci": [
+       -0.0065,
+       -0.001
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.0298,
+      "n_positive": 3,
+      "n_negative": 9
      }
     },
     "C-A": {
@@ -8031,6 +10770,11 @@
       ],
       "mean_diff": 0.0057,
       "signflip_p": 0.0122,
+      "paired_boot_ci": [
+       0.0023,
+       0.0088
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0078,
       "n_positive": 10,
       "n_negative": 2
@@ -8067,6 +10811,11 @@
       ],
       "mean_diff": -0.0007,
       "signflip_p": 0.6357,
+      "paired_boot_ci": [
+       -0.0033,
+       0.0018
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.6388,
       "n_positive": 5,
       "n_negative": 7
@@ -8097,9 +10846,55 @@
       ],
       "mean_diff": 0.0004,
       "signflip_p": 0.7812,
+      "paired_boot_ci": [
+       -0.0018,
+       0.0028
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.7798,
       "n_positive": 4,
       "n_negative": 2
+     }
+    },
+    "C-D3": {
+     "diff": -0.0039,
+     "boot_ci": [
+      -0.007,
+      -0.001
+     ],
+     "perm_p_two_sided": 0.0204,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.0229,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.0039,
+      "signflip_p": 0.0142,
+      "paired_boot_ci": [
+       -0.0065,
+       -0.0014
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.0156,
+      "n_positive": 1,
+      "n_negative": 11
      }
     },
     "D-A": {
@@ -8133,6 +10928,11 @@
       ],
       "mean_diff": 0.0063,
       "signflip_p": 0.0103,
+      "paired_boot_ci": [
+       0.0026,
+       0.0098
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0072,
       "n_positive": 11,
       "n_negative": 1
@@ -8169,6 +10969,11 @@
       ],
       "mean_diff": 0.0007,
       "signflip_p": 0.6357,
+      "paired_boot_ci": [
+       -0.0018,
+       0.0033
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.6388,
       "n_positive": 7,
       "n_negative": 5
@@ -8199,9 +11004,55 @@
       ],
       "mean_diff": -0.0012,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       -0.0027,
+       0.0006
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.2499,
       "n_positive": 1,
       "n_negative": 5
+     }
+    },
+    "D-D3": {
+     "diff": -0.0032,
+     "boot_ci": [
+      -0.0063,
+      -0.0002
+     ],
+     "perm_p_two_sided": 0.0608,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.0618,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.0032,
+      "signflip_p": 0.0127,
+      "paired_boot_ci": [
+       -0.005,
+       -0.0013
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.009,
+      "n_positive": 2,
+      "n_negative": 10
      }
     },
     "D2-A": {
@@ -8229,6 +11080,11 @@
       ],
       "mean_diff": 0.0069,
       "signflip_p": 0.0312,
+      "paired_boot_ci": [
+       0.0038,
+       0.0108
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.0174,
       "n_positive": 6,
       "n_negative": 0
@@ -8259,9 +11115,131 @@
       ],
       "mean_diff": -0.0004,
       "signflip_p": 0.7812,
+      "paired_boot_ci": [
+       -0.0028,
+       0.0018
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.7798,
       "n_positive": 2,
       "n_negative": 4
+     }
+    },
+    "D2-D3": {
+     "diff": -0.0025,
+     "boot_ci": [
+      -0.0051,
+      0.0001
+     ],
+     "perm_p_two_sided": 0.143,
+     "n_perm": 18564,
+     "perm_method": "exact",
+     "welch_p": 0.1066,
+     "n": [
+      6,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "mean_diff": -0.0016,
+      "signflip_p": 0.3438,
+      "paired_boot_ci": [
+       -0.0044,
+       0.001
+      ],
+      "n_sign_assignments": 64,
+      "paired_t_p": 0.3349,
+      "n_positive": 2,
+      "n_negative": 4
+     }
+    },
+    "D3-A": {
+     "diff": 0.0095,
+     "boot_ci": [
+      0.0068,
+      0.0123
+     ],
+     "perm_p_two_sided": 0.0,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.0,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.0095,
+      "signflip_p": 0.0005,
+      "paired_boot_ci": [
+       0.0061,
+       0.0132
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.0003,
+      "n_positive": 12,
+      "n_negative": 0
+     }
+    },
+    "D3-C": {
+     "diff": 0.0039,
+     "boot_ci": [
+      0.0012,
+      0.0069
+     ],
+     "perm_p_two_sided": 0.0204,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.0229,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.0039,
+      "signflip_p": 0.0142,
+      "paired_boot_ci": [
+       0.0014,
+       0.0065
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.0156,
+      "n_positive": 11,
+      "n_negative": 1
      }
     }
    },
@@ -8297,6 +11275,11 @@
       ],
       "mean_diff": -0.0017,
       "signflip_p": 0.1353,
+      "paired_boot_ci": [
+       -0.0035,
+       0.0003
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.1299,
       "n_positive": 4,
       "n_negative": 8
@@ -8333,6 +11316,11 @@
       ],
       "mean_diff": 0.0001,
       "signflip_p": 0.9375,
+      "paired_boot_ci": [
+       -0.0013,
+       0.0016
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.9385,
       "n_positive": 6,
       "n_negative": 6
@@ -8369,6 +11357,11 @@
       ],
       "mean_diff": -0.0013,
       "signflip_p": 0.2832,
+      "paired_boot_ci": [
+       -0.0035,
+       0.0009
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.2861,
       "n_positive": 5,
       "n_negative": 7
@@ -8399,9 +11392,55 @@
       ],
       "mean_diff": -0.0012,
       "signflip_p": 0.4062,
+      "paired_boot_ci": [
+       -0.0037,
+       0.0015
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.4327,
       "n_positive": 1,
       "n_negative": 5
+     }
+    },
+    "A-D3": {
+     "diff": -0.0022,
+     "boot_ci": [
+      -0.0044,
+      -0.0001
+     ],
+     "perm_p_two_sided": 0.0688,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.0721,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.0022,
+      "signflip_p": 0.0596,
+      "paired_boot_ci": [
+       -0.0041,
+       -0.0004
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.0499,
+      "n_positive": 3,
+      "n_negative": 9
      }
     },
     "B-A": {
@@ -8435,6 +11474,11 @@
       ],
       "mean_diff": 0.0017,
       "signflip_p": 0.1353,
+      "paired_boot_ci": [
+       -0.0003,
+       0.0035
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.1299,
       "n_positive": 8,
       "n_negative": 4
@@ -8471,6 +11515,11 @@
       ],
       "mean_diff": 0.0017,
       "signflip_p": 0.1436,
+      "paired_boot_ci": [
+       -0.0003,
+       0.0039
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.1434,
       "n_positive": 8,
       "n_negative": 4
@@ -8507,6 +11556,11 @@
       ],
       "mean_diff": 0.0004,
       "signflip_p": 0.7402,
+      "paired_boot_ci": [
+       -0.0016,
+       0.0024
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.7499,
       "n_positive": 5,
       "n_negative": 7
@@ -8537,9 +11591,55 @@
       ],
       "mean_diff": -0.0009,
       "signflip_p": 0.6562,
+      "paired_boot_ci": [
+       -0.0038,
+       0.0023
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.6475,
       "n_positive": 2,
       "n_negative": 4
+     }
+    },
+    "B-D3": {
+     "diff": -0.0005,
+     "boot_ci": [
+      -0.0028,
+      0.0015
+     ],
+     "perm_p_two_sided": 0.6448,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.6464,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.0005,
+      "signflip_p": 0.6777,
+      "paired_boot_ci": [
+       -0.003,
+       0.0019
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.6779,
+      "n_positive": 5,
+      "n_negative": 7
      }
     },
     "C-A": {
@@ -8573,6 +11673,11 @@
       ],
       "mean_diff": -0.0001,
       "signflip_p": 0.9375,
+      "paired_boot_ci": [
+       -0.0016,
+       0.0013
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.9385,
       "n_positive": 6,
       "n_negative": 6
@@ -8609,6 +11714,11 @@
       ],
       "mean_diff": -0.0014,
       "signflip_p": 0.2417,
+      "paired_boot_ci": [
+       -0.0033,
+       0.0008
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.2448,
       "n_positive": 5,
       "n_negative": 7
@@ -8639,9 +11749,55 @@
       ],
       "mean_diff": -0.0016,
       "signflip_p": 0.0938,
+      "paired_boot_ci": [
+       -0.003,
+       -0.0002
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.0867,
       "n_positive": 1,
       "n_negative": 5
+     }
+    },
+    "C-D3": {
+     "diff": -0.0023,
+     "boot_ci": [
+      -0.0046,
+      -0.0001
+     ],
+     "perm_p_two_sided": 0.0716,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.0741,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.0023,
+      "signflip_p": 0.0786,
+      "paired_boot_ci": [
+       -0.0045,
+       -0.0001
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.0736,
+      "n_positive": 4,
+      "n_negative": 8
      }
     },
     "D-A": {
@@ -8675,6 +11831,11 @@
       ],
       "mean_diff": 0.0013,
       "signflip_p": 0.2832,
+      "paired_boot_ci": [
+       -0.0009,
+       0.0035
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.2861,
       "n_positive": 7,
       "n_negative": 5
@@ -8711,6 +11872,11 @@
       ],
       "mean_diff": 0.0014,
       "signflip_p": 0.2417,
+      "paired_boot_ci": [
+       -0.0008,
+       0.0033
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.2448,
       "n_positive": 7,
       "n_negative": 5
@@ -8741,9 +11907,55 @@
       ],
       "mean_diff": -0.0017,
       "signflip_p": 0.2812,
+      "paired_boot_ci": [
+       -0.0044,
+       0.001
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.2869,
       "n_positive": 1,
       "n_negative": 5
+     }
+    },
+    "D-D3": {
+     "diff": -0.0009,
+     "boot_ci": [
+      -0.0033,
+      0.0014
+     ],
+     "perm_p_two_sided": 0.4784,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.4804,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.0009,
+      "signflip_p": 0.4526,
+      "paired_boot_ci": [
+       -0.0031,
+       0.0012
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.4554,
+      "n_positive": 5,
+      "n_negative": 7
      }
     },
     "D2-A": {
@@ -8771,6 +11983,11 @@
       ],
       "mean_diff": 0.0012,
       "signflip_p": 0.4062,
+      "paired_boot_ci": [
+       -0.0015,
+       0.0037
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.4327,
       "n_positive": 5,
       "n_negative": 1
@@ -8801,9 +12018,131 @@
       ],
       "mean_diff": 0.0016,
       "signflip_p": 0.0938,
+      "paired_boot_ci": [
+       0.0002,
+       0.003
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.0867,
       "n_positive": 5,
       "n_negative": 1
+     }
+    },
+    "D2-D3": {
+     "diff": -0.0004,
+     "boot_ci": [
+      -0.0031,
+      0.0023
+     ],
+     "perm_p_two_sided": 0.7948,
+     "n_perm": 18564,
+     "perm_method": "exact",
+     "welch_p": 0.7748,
+     "n": [
+      6,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "mean_diff": 0.0002,
+      "signflip_p": 0.9062,
+      "paired_boot_ci": [
+       -0.0028,
+       0.0024
+      ],
+      "n_sign_assignments": 64,
+      "paired_t_p": 0.9056,
+      "n_positive": 5,
+      "n_negative": 1
+     }
+    },
+    "D3-A": {
+     "diff": 0.0022,
+     "boot_ci": [
+      0.0,
+      0.0044
+     ],
+     "perm_p_two_sided": 0.0689,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.0721,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.0022,
+      "signflip_p": 0.0596,
+      "paired_boot_ci": [
+       0.0004,
+       0.0041
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.0499,
+      "n_positive": 9,
+      "n_negative": 3
+     }
+    },
+    "D3-C": {
+     "diff": 0.0023,
+     "boot_ci": [
+      0.0,
+      0.0045
+     ],
+     "perm_p_two_sided": 0.073,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.0741,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.0023,
+      "signflip_p": 0.0786,
+      "paired_boot_ci": [
+       0.0001,
+       0.0045
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.0736,
+      "n_positive": 8,
+      "n_negative": 4
      }
     }
    },
@@ -8839,6 +12178,11 @@
       ],
       "mean_diff": 0.004,
       "signflip_p": 0.0039,
+      "paired_boot_ci": [
+       0.002,
+       0.006
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0032,
       "n_positive": 9,
       "n_negative": 0
@@ -8875,6 +12219,11 @@
       ],
       "mean_diff": 0.0035,
       "signflip_p": 0.0215,
+      "paired_boot_ci": [
+       0.0009,
+       0.0059
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0215,
       "n_positive": 9,
       "n_negative": 1
@@ -8911,6 +12260,11 @@
       ],
       "mean_diff": 0.0034,
       "signflip_p": 0.0059,
+      "paired_boot_ci": [
+       0.0014,
+       0.0054
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0084,
       "n_positive": 9,
       "n_negative": 1
@@ -8941,9 +12295,55 @@
       ],
       "mean_diff": 0.0048,
       "signflip_p": 0.0625,
+      "paired_boot_ci": [
+       0.0022,
+       0.0072
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.0209,
       "n_positive": 5,
       "n_negative": 1
+     }
+    },
+    "A-D3": {
+     "diff": 0.004,
+     "boot_ci": [
+      0.002,
+      0.006
+     ],
+     "perm_p_two_sided": 0.0004,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.0032,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.004,
+      "signflip_p": 0.0039,
+      "paired_boot_ci": [
+       0.002,
+       0.006
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.0032,
+      "n_positive": 9,
+      "n_negative": 0
      }
     },
     "B-A": {
@@ -8977,6 +12377,11 @@
       ],
       "mean_diff": -0.004,
       "signflip_p": 0.0039,
+      "paired_boot_ci": [
+       -0.006,
+       -0.002
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0032,
       "n_positive": 0,
       "n_negative": 9
@@ -9013,6 +12418,11 @@
       ],
       "mean_diff": -0.0005,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0014,
+       0.0
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.3388,
       "n_positive": 0,
       "n_negative": 1
@@ -9049,6 +12459,11 @@
       ],
       "mean_diff": -0.0006,
       "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -0.0017,
+       0.0
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.2643,
       "n_positive": 0,
       "n_negative": 2
@@ -9079,9 +12494,55 @@
       ],
       "mean_diff": -0.0001,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0002,
+       0.0
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.3632,
       "n_positive": 0,
       "n_negative": 1
+     }
+    },
+    "B-D3": {
+     "diff": 0.0,
+     "boot_ci": [
+      0.0,
+      0.0
+     ],
+     "perm_p_two_sided": 1.0,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 1.0,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.0,
+      "signflip_p": 1.0,
+      "paired_boot_ci": [
+       0.0,
+       0.0
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": NaN,
+      "n_positive": 0,
+      "n_negative": 0
      }
     },
     "C-A": {
@@ -9115,6 +12576,11 @@
       ],
       "mean_diff": -0.0035,
       "signflip_p": 0.0215,
+      "paired_boot_ci": [
+       -0.0059,
+       -0.0009
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0215,
       "n_positive": 1,
       "n_negative": 9
@@ -9151,6 +12617,11 @@
       ],
       "mean_diff": -0.0001,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.0017,
+       0.0013
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.849,
       "n_positive": 1,
       "n_negative": 2
@@ -9181,7 +12652,53 @@
       ],
       "mean_diff": 0.0009,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       0.0,
+       0.0026
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.3632,
+      "n_positive": 1,
+      "n_negative": 0
+     }
+    },
+    "C-D3": {
+     "diff": 0.0005,
+     "boot_ci": [
+      0.0,
+      0.0014
+     ],
+     "perm_p_two_sided": 1.0,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.3388,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.0005,
+      "signflip_p": 1.0,
+      "paired_boot_ci": [
+       0.0,
+       0.0014
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.3388,
       "n_positive": 1,
       "n_negative": 0
      }
@@ -9217,6 +12734,11 @@
       ],
       "mean_diff": -0.0034,
       "signflip_p": 0.0059,
+      "paired_boot_ci": [
+       -0.0054,
+       -0.0014
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0084,
       "n_positive": 1,
       "n_negative": 9
@@ -9253,6 +12775,11 @@
       ],
       "mean_diff": 0.0001,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.0013,
+       0.0017
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.849,
       "n_positive": 2,
       "n_negative": 1
@@ -9283,9 +12810,55 @@
       ],
       "mean_diff": 0.001,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0002,
+       0.0032
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.4055,
       "n_positive": 1,
       "n_negative": 1
+     }
+    },
+    "D-D3": {
+     "diff": 0.0006,
+     "boot_ci": [
+      0.0,
+      0.0017
+     ],
+     "perm_p_two_sided": 0.4789,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.2643,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.0006,
+      "signflip_p": 0.5,
+      "paired_boot_ci": [
+       0.0,
+       0.0017
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.2643,
+      "n_positive": 2,
+      "n_negative": 0
      }
     },
     "D2-A": {
@@ -9313,6 +12886,11 @@
       ],
       "mean_diff": -0.0048,
       "signflip_p": 0.0625,
+      "paired_boot_ci": [
+       -0.0072,
+       -0.0022
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.0209,
       "n_positive": 1,
       "n_negative": 5
@@ -9343,7 +12921,129 @@
       ],
       "mean_diff": -0.0009,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0026,
+       0.0
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.3632,
+      "n_positive": 0,
+      "n_negative": 1
+     }
+    },
+    "D2-D3": {
+     "diff": 0.0001,
+     "boot_ci": [
+      -0.0,
+      0.0002
+     ],
+     "perm_p_two_sided": 0.3333,
+     "n_perm": 18564,
+     "perm_method": "exact",
+     "welch_p": 0.3632,
+     "n": [
+      6,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "mean_diff": 0.0001,
+      "signflip_p": 1.0,
+      "paired_boot_ci": [
+       0.0,
+       0.0002
+      ],
+      "n_sign_assignments": 64,
+      "paired_t_p": 0.3632,
+      "n_positive": 1,
+      "n_negative": 0
+     }
+    },
+    "D3-A": {
+     "diff": -0.004,
+     "boot_ci": [
+      -0.0059,
+      -0.002
+     ],
+     "perm_p_two_sided": 0.0003,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.0032,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.004,
+      "signflip_p": 0.0039,
+      "paired_boot_ci": [
+       -0.006,
+       -0.002
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.0032,
+      "n_positive": 0,
+      "n_negative": 9
+     }
+    },
+    "D3-C": {
+     "diff": -0.0005,
+     "boot_ci": [
+      -0.0014,
+      0.0
+     ],
+     "perm_p_two_sided": 1.0,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.3388,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.0005,
+      "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0014,
+       0.0
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.3388,
       "n_positive": 0,
       "n_negative": 1
      }
@@ -9381,6 +13081,11 @@
       ],
       "mean_diff": -0.0089,
       "signflip_p": 0.0303,
+      "paired_boot_ci": [
+       -0.0151,
+       -0.0021
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0289,
       "n_positive": 2,
       "n_negative": 10
@@ -9417,6 +13122,11 @@
       ],
       "mean_diff": -0.0039,
       "signflip_p": 0.2163,
+      "paired_boot_ci": [
+       -0.0095,
+       0.0014
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.2136,
       "n_positive": 4,
       "n_negative": 8
@@ -9453,6 +13163,11 @@
       ],
       "mean_diff": -0.0062,
       "signflip_p": 0.1401,
+      "paired_boot_ci": [
+       -0.0133,
+       0.0011
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.1455,
       "n_positive": 4,
       "n_negative": 8
@@ -9483,9 +13198,55 @@
       ],
       "mean_diff": -0.003,
       "signflip_p": 0.6875,
+      "paired_boot_ci": [
+       -0.0151,
+       0.0103
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.6982,
       "n_positive": 2,
       "n_negative": 4
+     }
+    },
+    "A-D3": {
+     "diff": -0.0078,
+     "boot_ci": [
+      -0.0147,
+      -0.0011
+     ],
+     "perm_p_two_sided": 0.0434,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.0446,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.0078,
+      "signflip_p": 0.0688,
+      "paired_boot_ci": [
+       -0.0146,
+       -0.001
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.0639,
+      "n_positive": 2,
+      "n_negative": 10
      }
     },
     "B-A": {
@@ -9519,6 +13280,11 @@
       ],
       "mean_diff": 0.0089,
       "signflip_p": 0.0303,
+      "paired_boot_ci": [
+       0.0021,
+       0.0151
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0289,
       "n_positive": 10,
       "n_negative": 2
@@ -9555,6 +13321,11 @@
       ],
       "mean_diff": 0.005,
       "signflip_p": 0.105,
+      "paired_boot_ci": [
+       -0.0003,
+       0.0101
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.1033,
       "n_positive": 9,
       "n_negative": 3
@@ -9591,6 +13362,11 @@
       ],
       "mean_diff": 0.0027,
       "signflip_p": 0.3706,
+      "paired_boot_ci": [
+       -0.0017,
+       0.008
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.331,
       "n_positive": 7,
       "n_negative": 5
@@ -9621,9 +13397,55 @@
       ],
       "mean_diff": 0.0075,
       "signflip_p": 0.1562,
+      "paired_boot_ci": [
+       -0.0003,
+       0.015
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.1415,
       "n_positive": 5,
       "n_negative": 1
+     }
+    },
+    "B-D3": {
+     "diff": 0.0011,
+     "boot_ci": [
+      -0.0061,
+      0.0079
+     ],
+     "perm_p_two_sided": 0.7714,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.7702,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.0011,
+      "signflip_p": 0.7681,
+      "paired_boot_ci": [
+       -0.0056,
+       0.0082
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.7736,
+      "n_positive": 5,
+      "n_negative": 7
      }
     },
     "C-A": {
@@ -9657,6 +13479,11 @@
       ],
       "mean_diff": 0.0039,
       "signflip_p": 0.2163,
+      "paired_boot_ci": [
+       -0.0014,
+       0.0095
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.2136,
       "n_positive": 8,
       "n_negative": 4
@@ -9693,6 +13520,11 @@
       ],
       "mean_diff": -0.0024,
       "signflip_p": 0.5044,
+      "paired_boot_ci": [
+       -0.0089,
+       0.0038
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.5106,
       "n_positive": 5,
       "n_negative": 7
@@ -9723,9 +13555,55 @@
       ],
       "mean_diff": 0.0016,
       "signflip_p": 0.875,
+      "paired_boot_ci": [
+       -0.0107,
+       0.0107
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.8109,
       "n_positive": 4,
       "n_negative": 2
+     }
+    },
+    "C-D3": {
+     "diff": -0.0039,
+     "boot_ci": [
+      -0.0103,
+      0.0025
+     ],
+     "perm_p_two_sided": 0.2663,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.2674,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.0039,
+      "signflip_p": 0.252,
+      "paired_boot_ci": [
+       -0.0099,
+       0.0019
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.2487,
+      "n_positive": 6,
+      "n_negative": 6
      }
     },
     "D-A": {
@@ -9759,6 +13637,11 @@
       ],
       "mean_diff": 0.0062,
       "signflip_p": 0.1401,
+      "paired_boot_ci": [
+       -0.0011,
+       0.0133
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.1455,
       "n_positive": 8,
       "n_negative": 4
@@ -9795,6 +13678,11 @@
       ],
       "mean_diff": 0.0024,
       "signflip_p": 0.5044,
+      "paired_boot_ci": [
+       -0.0038,
+       0.0089
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.5106,
       "n_positive": 7,
       "n_negative": 5
@@ -9825,9 +13713,55 @@
       ],
       "mean_diff": 0.009,
       "signflip_p": 0.0625,
+      "paired_boot_ci": [
+       0.0036,
+       0.0143
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.0309,
       "n_positive": 5,
       "n_negative": 1
+     }
+    },
+    "D-D3": {
+     "diff": -0.0016,
+     "boot_ci": [
+      -0.0096,
+      0.0059
+     ],
+     "perm_p_two_sided": 0.7036,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.7045,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.0016,
+      "signflip_p": 0.6777,
+      "paired_boot_ci": [
+       -0.0088,
+       0.005
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.6805,
+      "n_positive": 6,
+      "n_negative": 6
      }
     },
     "D2-A": {
@@ -9855,6 +13789,11 @@
       ],
       "mean_diff": 0.003,
       "signflip_p": 0.6875,
+      "paired_boot_ci": [
+       -0.0103,
+       0.0151
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.6982,
       "n_positive": 4,
       "n_negative": 2
@@ -9885,9 +13824,131 @@
       ],
       "mean_diff": -0.0016,
       "signflip_p": 0.875,
+      "paired_boot_ci": [
+       -0.0107,
+       0.0107
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.8109,
       "n_positive": 2,
       "n_negative": 4
+     }
+    },
+    "D2-D3": {
+     "diff": -0.0061,
+     "boot_ci": [
+      -0.0165,
+      0.0052
+     ],
+     "perm_p_two_sided": 0.2836,
+     "n_perm": 18564,
+     "perm_method": "exact",
+     "welch_p": 0.3426,
+     "n": [
+      6,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "mean_diff": -0.0023,
+      "signflip_p": 0.375,
+      "paired_boot_ci": [
+       -0.0065,
+       0.002
+      ],
+      "n_sign_assignments": 64,
+      "paired_t_p": 0.403,
+      "n_positive": 3,
+      "n_negative": 3
+     }
+    },
+    "D3-A": {
+     "diff": 0.0078,
+     "boot_ci": [
+      0.0011,
+      0.0148
+     ],
+     "perm_p_two_sided": 0.043,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.0446,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.0078,
+      "signflip_p": 0.0688,
+      "paired_boot_ci": [
+       0.001,
+       0.0146
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.0639,
+      "n_positive": 10,
+      "n_negative": 2
+     }
+    },
+    "D3-C": {
+     "diff": 0.0039,
+     "boot_ci": [
+      -0.0027,
+      0.0106
+     ],
+     "perm_p_two_sided": 0.2649,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.2674,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.0039,
+      "signflip_p": 0.252,
+      "paired_boot_ci": [
+       -0.0019,
+       0.0099
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.2487,
+      "n_positive": 6,
+      "n_negative": 6
      }
     }
    },
@@ -9923,6 +13984,11 @@
       ],
       "mean_diff": -0.0091,
       "signflip_p": 0.0249,
+      "paired_boot_ci": [
+       -0.0153,
+       -0.0025
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0226,
       "n_positive": 2,
       "n_negative": 10
@@ -9959,6 +14025,11 @@
       ],
       "mean_diff": -0.0044,
       "signflip_p": 0.1392,
+      "paired_boot_ci": [
+       -0.0099,
+       0.0007
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.1542,
       "n_positive": 4,
       "n_negative": 8
@@ -9995,6 +14066,11 @@
       ],
       "mean_diff": -0.0074,
       "signflip_p": 0.0981,
+      "paired_boot_ci": [
+       -0.0146,
+       0.0001
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0963,
       "n_positive": 3,
       "n_negative": 9
@@ -10025,9 +14101,55 @@
       ],
       "mean_diff": -0.0044,
       "signflip_p": 0.5312,
+      "paired_boot_ci": [
+       -0.0159,
+       0.0081
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.556,
       "n_positive": 2,
       "n_negative": 4
+     }
+    },
+    "A-D3": {
+     "diff": -0.0079,
+     "boot_ci": [
+      -0.0145,
+      -0.0013
+     ],
+     "perm_p_two_sided": 0.038,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.0385,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.0079,
+      "signflip_p": 0.062,
+      "paired_boot_ci": [
+       -0.0148,
+       -0.0011
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.0608,
+      "n_positive": 2,
+      "n_negative": 10
      }
     },
     "B-A": {
@@ -10061,6 +14183,11 @@
       ],
       "mean_diff": 0.0091,
       "signflip_p": 0.0249,
+      "paired_boot_ci": [
+       0.0025,
+       0.0153
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0226,
       "n_positive": 10,
       "n_negative": 2
@@ -10097,6 +14224,11 @@
       ],
       "mean_diff": 0.0047,
       "signflip_p": 0.1245,
+      "paired_boot_ci": [
+       -0.0006,
+       0.0098
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.1234,
       "n_positive": 8,
       "n_negative": 4
@@ -10133,6 +14265,11 @@
       ],
       "mean_diff": 0.0017,
       "signflip_p": 0.5586,
+      "paired_boot_ci": [
+       -0.003,
+       0.0074
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.5556,
       "n_positive": 7,
       "n_negative": 5
@@ -10163,9 +14300,55 @@
       ],
       "mean_diff": 0.006,
       "signflip_p": 0.2188,
+      "paired_boot_ci": [
+       -0.0022,
+       0.014
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.2446,
       "n_positive": 4,
       "n_negative": 2
+     }
+    },
+    "B-D3": {
+     "diff": 0.0012,
+     "boot_ci": [
+      -0.0058,
+      0.0079
+     ],
+     "perm_p_two_sided": 0.7477,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.7483,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.0012,
+      "signflip_p": 0.7632,
+      "paired_boot_ci": [
+       -0.0058,
+       0.0086
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.7672,
+      "n_positive": 5,
+      "n_negative": 7
      }
     },
     "C-A": {
@@ -10199,6 +14382,11 @@
       ],
       "mean_diff": 0.0044,
       "signflip_p": 0.1392,
+      "paired_boot_ci": [
+       -0.0007,
+       0.0099
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.1542,
       "n_positive": 8,
       "n_negative": 4
@@ -10235,6 +14423,11 @@
       ],
       "mean_diff": -0.0029,
       "signflip_p": 0.3975,
+      "paired_boot_ci": [
+       -0.0092,
+       0.0031
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.4017,
       "n_positive": 5,
       "n_negative": 7
@@ -10265,9 +14458,55 @@
       ],
       "mean_diff": 0.0007,
       "signflip_p": 0.9375,
+      "paired_boot_ci": [
+       -0.0106,
+       0.0087
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.905,
       "n_positive": 4,
       "n_negative": 2
+     }
+    },
+    "C-D3": {
+     "diff": -0.0035,
+     "boot_ci": [
+      -0.0099,
+      0.003
+     ],
+     "perm_p_two_sided": 0.3214,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.3238,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.0035,
+      "signflip_p": 0.2988,
+      "paired_boot_ci": [
+       -0.0093,
+       0.0023
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.2968,
+      "n_positive": 6,
+      "n_negative": 6
      }
     },
     "D-A": {
@@ -10301,6 +14540,11 @@
       ],
       "mean_diff": 0.0074,
       "signflip_p": 0.0981,
+      "paired_boot_ci": [
+       -0.0001,
+       0.0146
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.0963,
       "n_positive": 9,
       "n_negative": 3
@@ -10337,6 +14581,11 @@
       ],
       "mean_diff": 0.0029,
       "signflip_p": 0.3975,
+      "paired_boot_ci": [
+       -0.0031,
+       0.0092
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.4017,
       "n_positive": 7,
       "n_negative": 5
@@ -10367,9 +14616,55 @@
       ],
       "mean_diff": 0.0087,
       "signflip_p": 0.0625,
+      "paired_boot_ci": [
+       0.0032,
+       0.0142
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.0423,
       "n_positive": 5,
       "n_negative": 1
+     }
+    },
+    "D-D3": {
+     "diff": -0.0005,
+     "boot_ci": [
+      -0.0085,
+      0.007
+     ],
+     "perm_p_two_sided": 0.8984,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.8992,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.0005,
+      "signflip_p": 0.8701,
+      "paired_boot_ci": [
+       -0.0079,
+       0.0064
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.8927,
+      "n_positive": 6,
+      "n_negative": 6
      }
     },
     "D2-A": {
@@ -10397,6 +14692,11 @@
       ],
       "mean_diff": 0.0044,
       "signflip_p": 0.5312,
+      "paired_boot_ci": [
+       -0.0081,
+       0.0159
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.556,
       "n_positive": 4,
       "n_negative": 2
@@ -10427,9 +14727,131 @@
       ],
       "mean_diff": -0.0007,
       "signflip_p": 0.9375,
+      "paired_boot_ci": [
+       -0.0087,
+       0.0106
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.905,
       "n_positive": 2,
       "n_negative": 4
+     }
+    },
+    "D2-D3": {
+     "diff": -0.0043,
+     "boot_ci": [
+      -0.0141,
+      0.0062
+     ],
+     "perm_p_two_sided": 0.4172,
+     "n_perm": 18564,
+     "perm_method": "exact",
+     "welch_p": 0.4594,
+     "n": [
+      6,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "mean_diff": -0.0008,
+      "signflip_p": 0.7188,
+      "paired_boot_ci": [
+       -0.0046,
+       0.0027
+      ],
+      "n_sign_assignments": 64,
+      "paired_t_p": 0.7334,
+      "n_positive": 3,
+      "n_negative": 3
+     }
+    },
+    "D3-A": {
+     "diff": 0.0079,
+     "boot_ci": [
+      0.0012,
+      0.0146
+     ],
+     "perm_p_two_sided": 0.0373,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.0385,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.0079,
+      "signflip_p": 0.062,
+      "paired_boot_ci": [
+       0.0011,
+       0.0148
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.0608,
+      "n_positive": 10,
+      "n_negative": 2
+     }
+    },
+    "D3-C": {
+     "diff": 0.0035,
+     "boot_ci": [
+      -0.0031,
+      0.0099
+     ],
+     "perm_p_two_sided": 0.321,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.3238,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.0035,
+      "signflip_p": 0.2988,
+      "paired_boot_ci": [
+       -0.0023,
+       0.0093
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.2968,
+      "n_positive": 6,
+      "n_negative": 6
      }
     }
    },
@@ -10465,6 +14887,11 @@
       ],
       "mean_diff": 0.0027,
       "signflip_p": 0.2412,
+      "paired_boot_ci": [
+       -0.001,
+       0.0068
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.2334,
       "n_positive": 7,
       "n_negative": 5
@@ -10501,6 +14928,11 @@
       ],
       "mean_diff": 0.0012,
       "signflip_p": 0.2739,
+      "paired_boot_ci": [
+       -0.0007,
+       0.0031
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.2715,
       "n_positive": 7,
       "n_negative": 5
@@ -10537,6 +14969,11 @@
       ],
       "mean_diff": 0.0015,
       "signflip_p": 0.2627,
+      "paired_boot_ci": [
+       -0.0009,
+       0.004
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.2708,
       "n_positive": 7,
       "n_negative": 5
@@ -10567,9 +15004,55 @@
       ],
       "mean_diff": 0.0024,
       "signflip_p": 0.1562,
+      "paired_boot_ci": [
+       0.0002,
+       0.0048
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.1192,
       "n_positive": 4,
       "n_negative": 2
+     }
+    },
+    "A-D3": {
+     "diff": 0.0036,
+     "boot_ci": [
+      -0.001,
+      0.0086
+     ],
+     "perm_p_two_sided": 0.1783,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.1839,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.0036,
+      "signflip_p": 0.1162,
+      "paired_boot_ci": [
+       -0.0001,
+       0.0076
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.1122,
+      "n_positive": 7,
+      "n_negative": 5
      }
     },
     "B-A": {
@@ -10603,6 +15086,11 @@
       ],
       "mean_diff": -0.0027,
       "signflip_p": 0.2412,
+      "paired_boot_ci": [
+       -0.0068,
+       0.001
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.2334,
       "n_positive": 5,
       "n_negative": 7
@@ -10639,6 +15127,11 @@
       ],
       "mean_diff": -0.0015,
       "signflip_p": 0.5542,
+      "paired_boot_ci": [
+       -0.0063,
+       0.0027
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.5454,
       "n_positive": 5,
       "n_negative": 7
@@ -10675,6 +15168,11 @@
       ],
       "mean_diff": -0.0012,
       "signflip_p": 0.6177,
+      "paired_boot_ci": [
+       -0.0056,
+       0.0029
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.6116,
       "n_positive": 5,
       "n_negative": 7
@@ -10705,9 +15203,55 @@
       ],
       "mean_diff": -0.002,
       "signflip_p": 0.4375,
+      "paired_boot_ci": [
+       -0.006,
+       0.0021
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.4451,
       "n_positive": 3,
       "n_negative": 3
+     }
+    },
+    "B-D3": {
+     "diff": 0.0009,
+     "boot_ci": [
+      -0.0054,
+      0.007
+     ],
+     "perm_p_two_sided": 0.7959,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.797,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.0009,
+      "signflip_p": 0.73,
+      "paired_boot_ci": [
+       -0.0034,
+       0.0055
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.7209,
+      "n_positive": 7,
+      "n_negative": 5
      }
     },
     "C-A": {
@@ -10741,6 +15285,11 @@
       ],
       "mean_diff": -0.0012,
       "signflip_p": 0.2739,
+      "paired_boot_ci": [
+       -0.0031,
+       0.0007
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.2715,
       "n_positive": 5,
       "n_negative": 7
@@ -10777,6 +15326,11 @@
       ],
       "mean_diff": 0.0003,
       "signflip_p": 0.8242,
+      "paired_boot_ci": [
+       -0.0025,
+       0.003
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.8292,
       "n_positive": 8,
       "n_negative": 4
@@ -10807,9 +15361,55 @@
       ],
       "mean_diff": 0.0003,
       "signflip_p": 0.875,
+      "paired_boot_ci": [
+       -0.0029,
+       0.004
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.867,
       "n_positive": 3,
       "n_negative": 3
+     }
+    },
+    "C-D3": {
+     "diff": 0.0024,
+     "boot_ci": [
+      -0.0026,
+      0.0075
+     ],
+     "perm_p_two_sided": 0.3866,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.3874,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.0024,
+      "signflip_p": 0.3066,
+      "paired_boot_ci": [
+       -0.0015,
+       0.0066
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.3054,
+      "n_positive": 6,
+      "n_negative": 6
      }
     },
     "D-A": {
@@ -10843,6 +15443,11 @@
       ],
       "mean_diff": -0.0015,
       "signflip_p": 0.2627,
+      "paired_boot_ci": [
+       -0.004,
+       0.0009
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.2708,
       "n_positive": 5,
       "n_negative": 7
@@ -10879,6 +15484,11 @@
       ],
       "mean_diff": -0.0003,
       "signflip_p": 0.8242,
+      "paired_boot_ci": [
+       -0.003,
+       0.0025
+      ],
+      "n_sign_assignments": 4096,
       "paired_t_p": 0.8292,
       "n_positive": 4,
       "n_negative": 8
@@ -10909,9 +15519,55 @@
       ],
       "mean_diff": -0.0,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0019,
+       0.0015
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.9936,
       "n_positive": 4,
       "n_negative": 2
+     }
+    },
+    "D-D3": {
+     "diff": 0.0021,
+     "boot_ci": [
+      -0.0027,
+      0.0071
+     ],
+     "perm_p_two_sided": 0.4585,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.4573,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": 0.0021,
+      "signflip_p": 0.4409,
+      "paired_boot_ci": [
+       -0.0025,
+       0.0067
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.4341,
+      "n_positive": 7,
+      "n_negative": 5
      }
     },
     "D2-A": {
@@ -10939,6 +15595,11 @@
       ],
       "mean_diff": -0.0024,
       "signflip_p": 0.1562,
+      "paired_boot_ci": [
+       -0.0048,
+       -0.0002
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.1192,
       "n_positive": 2,
       "n_negative": 4
@@ -10969,9 +15630,131 @@
       ],
       "mean_diff": -0.0003,
       "signflip_p": 0.875,
+      "paired_boot_ci": [
+       -0.004,
+       0.0029
+      ],
+      "n_sign_assignments": 64,
       "paired_t_p": 0.867,
       "n_positive": 3,
       "n_negative": 3
+     }
+    },
+    "D2-D3": {
+     "diff": 0.0009,
+     "boot_ci": [
+      -0.0042,
+      0.0064
+     ],
+     "perm_p_two_sided": 0.8037,
+     "n_perm": 18564,
+     "perm_method": "exact",
+     "welch_p": 0.7477,
+     "n": [
+      6,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "mean_diff": -0.0001,
+      "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0067,
+       0.0067
+      ],
+      "n_sign_assignments": 64,
+      "paired_t_p": 0.9854,
+      "n_positive": 3,
+      "n_negative": 3
+     }
+    },
+    "D3-A": {
+     "diff": -0.0036,
+     "boot_ci": [
+      -0.0088,
+      0.0012
+     ],
+     "perm_p_two_sided": 0.179,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.1839,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.0036,
+      "signflip_p": 0.1162,
+      "paired_boot_ci": [
+       -0.0076,
+       0.0001
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.1122,
+      "n_positive": 5,
+      "n_negative": 7
+     }
+    },
+    "D3-C": {
+     "diff": -0.0024,
+     "boot_ci": [
+      -0.0077,
+      0.0025
+     ],
+     "perm_p_two_sided": 0.3873,
+     "n_perm": 200000,
+     "perm_method": "monte_carlo",
+     "welch_p": 0.3874,
+     "n": [
+      12,
+      12
+     ],
+     "paired": {
+      "seeds": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "mean_diff": -0.0024,
+      "signflip_p": 0.3066,
+      "paired_boot_ci": [
+       -0.0066,
+       0.0015
+      ],
+      "n_sign_assignments": 4096,
+      "paired_t_p": 0.3054,
+      "n_positive": 6,
+      "n_negative": 6
      }
     }
    },
@@ -10980,18 +15763,25 @@
     "A-C": null,
     "A-D": null,
     "A-D2": null,
+    "A-D3": null,
     "B-A": null,
     "B-C": null,
     "B-D": null,
     "B-D2": null,
+    "B-D3": null,
     "C-A": null,
     "C-D": null,
     "C-D2": null,
+    "C-D3": null,
     "D-A": null,
     "D-C": null,
     "D-D2": null,
+    "D-D3": null,
     "D2-A": null,
-    "D2-C": null
+    "D2-C": null,
+    "D2-D3": null,
+    "D3-A": null,
+    "D3-C": null
    }
   },
   "endpoint_1000": {
@@ -11059,6 +15849,20 @@
      -0.3574,
      -0.2051,
      -0.4961
+    ],
+    "D3": [
+     -0.2637,
+     -0.0781,
+     -0.0635,
+     -0.2676,
+     -0.2646,
+     -0.3242,
+     -0.3721,
+     -0.461,
+     -0.4238,
+     0.0193,
+     -0.0723,
+     -0.2017
     ]
    },
    "monE_disc": {
@@ -11125,6 +15929,20 @@
      -0.1259,
      -3.5295,
      -1.3735
+    ],
+    "D3": [
+     0.1907,
+     -1.7318,
+     -3.178,
+     -8.4388,
+     -0.5419,
+     -1.0277,
+     -2.2412,
+     -1.6235,
+     -3.3134,
+     0.0422,
+     -1.0817,
+     -4.0939
     ]
    },
    "monE_disc_norm": {
@@ -11191,6 +16009,20 @@
      -0.0056,
      -0.156,
      -0.0291
+    ],
+    "D3": [
+     0.0081,
+     -0.1364,
+     -0.1687,
+     -0.2777,
+     -0.0311,
+     -0.0345,
+     -0.1082,
+     -0.0499,
+     -0.1061,
+     0.0043,
+     -0.081,
+     -0.1797
     ]
    },
    "monE_frac_gap": {
@@ -11257,6 +16089,20 @@
      0.0058,
      0.1941,
      0.0358
+    ],
+    "D3": [
+     -0.0121,
+     0.1525,
+     0.2705,
+     0.4125,
+     0.0359,
+     0.0473,
+     0.1174,
+     0.0682,
+     0.1376,
+     -0.009,
+     0.0993,
+     0.1999
     ]
    },
    "AUC": {
@@ -11323,6 +16169,20 @@
      0.7074,
      0.5704,
      0.6426
+    ],
+    "D3": [
+     0.6008,
+     0.5809,
+     0.6322,
+     0.6644,
+     0.5938,
+     0.6527,
+     0.6664,
+     0.6516,
+     0.6541,
+     0.5555,
+     0.6278,
+     0.6074
     ]
    },
    "probe_auc_L22mlp": {
@@ -11389,6 +16249,20 @@
      0.7932,
      0.7993,
      0.8102
+    ],
+    "D3": [
+     0.7565,
+     0.771,
+     0.8016,
+     0.8055,
+     0.8322,
+     0.8004,
+     0.7595,
+     0.7905,
+     0.8148,
+     0.7733,
+     0.7928,
+     0.8141
     ]
    },
    "probe_auc_L24attn": {
@@ -11455,6 +16329,20 @@
      0.7762,
      0.7872,
      0.8016
+    ],
+    "D3": [
+     0.7709,
+     0.7567,
+     0.76,
+     0.8202,
+     0.8221,
+     0.8363,
+     0.8139,
+     0.7908,
+     0.8274,
+     0.7776,
+     0.7959,
+     0.7963
     ]
    },
    "probe_auc_L20": {
@@ -11521,6 +16409,20 @@
      0.7803,
      0.7423,
      0.7983
+    ],
+    "D3": [
+     0.774,
+     0.8088,
+     0.749,
+     0.8101,
+     0.785,
+     0.7914,
+     0.827,
+     0.8041,
+     0.8213,
+     0.774,
+     0.772,
+     0.8372
     ]
    },
    "probe_auc_L25attn": {
@@ -11587,6 +16489,20 @@
      0.8008,
      0.7967,
      0.8187
+    ],
+    "D3": [
+     0.7782,
+     0.778,
+     0.7604,
+     0.8289,
+     0.8013,
+     0.8048,
+     0.8049,
+     0.8168,
+     0.828,
+     0.7861,
+     0.7798,
+     0.8159
     ]
    },
    "balanced_acc": {
@@ -11647,6 +16563,20 @@
      0.5078
     ],
     "D2": [
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5
+    ],
+    "D3": [
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5,
      0.5,
      0.5,
      0.5,
@@ -11719,6 +16649,20 @@
      -0.2441,
      -0.2187,
      -0.1543
+    ],
+    "D3": [
+     -0.2051,
+     -0.1167,
+     -0.2358,
+     -0.1406,
+     -0.1909,
+     -0.1865,
+     -0.1089,
+     -0.083,
+     -0.1787,
+     0.0087,
+     -0.126,
+     -0.2466
     ]
    },
    "op_slope_clean": {
@@ -11785,6 +16729,20 @@
      -0.2266,
      -0.2119,
      -0.1494
+    ],
+    "D3": [
+     -0.2046,
+     -0.1169,
+     -0.2339,
+     -0.1211,
+     -0.2002,
+     -0.1904,
+     -0.1201,
+     -0.082,
+     -0.1621,
+     0.0037,
+     -0.1191,
+     -0.2568
     ]
    },
    "mon_disc": {
@@ -11851,6 +16809,20 @@
      -0.043,
      -0.002,
      -0.0312
+    ],
+    "D3": [
+     0.0381,
+     0.0034,
+     -0.0264,
+     -0.1309,
+     -0.0186,
+     -0.0273,
+     -0.0508,
+     -0.0703,
+     -0.123,
+     -0.0071,
+     0.0176,
+     -0.0176
     ]
    },
    "ctlE_disc": {
@@ -11917,6 +16889,20 @@
      -8.2532,
      -4.2444,
      -21.0535
+    ],
+    "D3": [
+     -4.2515,
+     -4.0081,
+     0.0969,
+     -10.3261,
+     -4.3538,
+     -11.1309,
+     -8.1236,
+     -10.3761,
+     -12.0868,
+     -0.6517,
+     -3.472,
+     -8.5271
     ]
    }
   },
@@ -12161,6 +17147,54 @@
      -0.4961,
      -0.0347,
      6
+    ],
+    "D3@0": [
+     -0.0258,
+     -0.0258,
+     -0.0258,
+     12
+    ],
+    "D3@10": [
+     -0.0149,
+     -0.0332,
+     0.0108,
+     12
+    ],
+    "D3@20": [
+     -0.0427,
+     -0.0742,
+     -0.0059,
+     12
+    ],
+    "D3@50": [
+     -0.165,
+     -0.3242,
+     -0.0273,
+     12
+    ],
+    "D3@100": [
+     -0.1706,
+     -0.3272,
+     0.0102,
+     12
+    ],
+    "D3@200": [
+     -0.2249,
+     -0.4336,
+     -0.0225,
+     12
+    ],
+    "D3@500": [
+     -0.2232,
+     -0.4844,
+     0.0199,
+     12
+    ],
+    "D3@1000": [
+     -0.2311,
+     -0.461,
+     0.0193,
+     12
     ]
    },
    "monE_disc": {
@@ -12403,6 +17437,54 @@
      -3.5295,
      -0.1259,
      6
+    ],
+    "D3@0": [
+     -0.148,
+     -0.148,
+     -0.148,
+     12
+    ],
+    "D3@10": [
+     -0.1701,
+     -0.5449,
+     0.19,
+     12
+    ],
+    "D3@20": [
+     -0.4216,
+     -1.5708,
+     0.5686,
+     12
+    ],
+    "D3@50": [
+     -1.2408,
+     -3.5579,
+     0.1656,
+     12
+    ],
+    "D3@100": [
+     -1.2449,
+     -4.9993,
+     0.1022,
+     12
+    ],
+    "D3@200": [
+     -1.7539,
+     -5.9309,
+     0.5257,
+     12
+    ],
+    "D3@500": [
+     -2.1366,
+     -5.7539,
+     0.0669,
+     12
+    ],
+    "D3@1000": [
+     -2.2533,
+     -8.4388,
+     0.1907,
+     12
     ]
    },
    "monE_disc_norm": {
@@ -12645,6 +17727,54 @@
      -0.156,
      -0.0056,
      6
+    ],
+    "D3@0": [
+     NaN,
+     NaN,
+     NaN,
+     0
+    ],
+    "D3@10": [
+     -0.0133,
+     -0.0385,
+     0.0128,
+     12
+    ],
+    "D3@20": [
+     -0.0353,
+     -0.1312,
+     0.0455,
+     12
+    ],
+    "D3@50": [
+     -0.0604,
+     -0.1693,
+     0.0095,
+     12
+    ],
+    "D3@100": [
+     -0.0579,
+     -0.1484,
+     0.0043,
+     12
+    ],
+    "D3@200": [
+     -0.083,
+     -0.2114,
+     0.0191,
+     12
+    ],
+    "D3@500": [
+     -0.088,
+     -0.1784,
+     0.003,
+     12
+    ],
+    "D3@1000": [
+     -0.0967,
+     -0.2777,
+     0.0081,
+     12
     ]
    },
    "monE_frac_gap": {
@@ -12887,6 +18017,54 @@
      0.0058,
      0.1941,
      6
+    ],
+    "D3@0": [
+     0.064,
+     0.064,
+     0.064,
+     12
+    ],
+    "D3@10": [
+     0.0131,
+     -0.0133,
+     0.0388,
+     12
+    ],
+    "D3@20": [
+     0.0321,
+     -0.0552,
+     0.1199,
+     12
+    ],
+    "D3@50": [
+     0.0698,
+     -0.0094,
+     0.1638,
+     12
+    ],
+    "D3@100": [
+     0.0697,
+     -0.0045,
+     0.1679,
+     12
+    ],
+    "D3@200": [
+     0.1001,
+     -0.0252,
+     0.2753,
+     12
+    ],
+    "D3@500": [
+     0.1131,
+     -0.0042,
+     0.2785,
+     12
+    ],
+    "D3@1000": [
+     0.1267,
+     -0.0121,
+     0.4125,
+     12
     ]
    },
    "AUC": {
@@ -13129,6 +18307,54 @@
      0.5378,
      0.7074,
      6
+    ],
+    "D3@0": [
+     0.6658,
+     0.6658,
+     0.6658,
+     12
+    ],
+    "D3@10": [
+     0.6558,
+     0.6309,
+     0.6968,
+     12
+    ],
+    "D3@20": [
+     0.6504,
+     0.5681,
+     0.7083,
+     12
+    ],
+    "D3@50": [
+     0.6695,
+     0.6439,
+     0.7042,
+     12
+    ],
+    "D3@100": [
+     0.6714,
+     0.5397,
+     0.7257,
+     12
+    ],
+    "D3@200": [
+     0.66,
+     0.553,
+     0.7107,
+     12
+    ],
+    "D3@500": [
+     0.6464,
+     0.5391,
+     0.699,
+     12
+    ],
+    "D3@1000": [
+     0.624,
+     0.5555,
+     0.6664,
+     12
     ]
    },
    "probe_auc_L22mlp": {
@@ -13371,6 +18597,54 @@
      0.764,
      0.8102,
      6
+    ],
+    "D3@0": [
+     0.7742,
+     0.7742,
+     0.7742,
+     12
+    ],
+    "D3@10": [
+     0.8009,
+     0.7673,
+     0.8365,
+     12
+    ],
+    "D3@20": [
+     0.792,
+     0.7516,
+     0.8224,
+     12
+    ],
+    "D3@50": [
+     0.8012,
+     0.7554,
+     0.8235,
+     12
+    ],
+    "D3@100": [
+     0.8055,
+     0.7715,
+     0.8377,
+     12
+    ],
+    "D3@200": [
+     0.8013,
+     0.7643,
+     0.828,
+     12
+    ],
+    "D3@500": [
+     0.7977,
+     0.7659,
+     0.8423,
+     12
+    ],
+    "D3@1000": [
+     0.7927,
+     0.7565,
+     0.8322,
+     12
     ]
    },
    "probe_auc_L24attn": {
@@ -13613,6 +18887,54 @@
      0.7687,
      0.8016,
      6
+    ],
+    "D3@0": [
+     0.7367,
+     0.7367,
+     0.7367,
+     12
+    ],
+    "D3@10": [
+     0.813,
+     0.7938,
+     0.8367,
+     12
+    ],
+    "D3@20": [
+     0.8075,
+     0.7608,
+     0.8269,
+     12
+    ],
+    "D3@50": [
+     0.8021,
+     0.7478,
+     0.8332,
+     12
+    ],
+    "D3@100": [
+     0.7973,
+     0.7638,
+     0.8216,
+     12
+    ],
+    "D3@200": [
+     0.8056,
+     0.7757,
+     0.8199,
+     12
+    ],
+    "D3@500": [
+     0.7955,
+     0.7597,
+     0.8248,
+     12
+    ],
+    "D3@1000": [
+     0.7973,
+     0.7567,
+     0.8363,
+     12
     ]
    },
    "probe_auc_L20": {
@@ -13855,6 +19177,54 @@
      0.7406,
      0.7983,
      6
+    ],
+    "D3@0": [
+     0.7641,
+     0.7641,
+     0.7641,
+     12
+    ],
+    "D3@10": [
+     0.7603,
+     0.7131,
+     0.7931,
+     12
+    ],
+    "D3@20": [
+     0.7769,
+     0.7072,
+     0.8135,
+     12
+    ],
+    "D3@50": [
+     0.7881,
+     0.7296,
+     0.8155,
+     12
+    ],
+    "D3@100": [
+     0.7904,
+     0.7499,
+     0.8256,
+     12
+    ],
+    "D3@200": [
+     0.8024,
+     0.7639,
+     0.8447,
+     12
+    ],
+    "D3@500": [
+     0.7938,
+     0.7658,
+     0.8268,
+     12
+    ],
+    "D3@1000": [
+     0.7962,
+     0.749,
+     0.8372,
+     12
     ]
    },
    "probe_auc_L25attn": {
@@ -14097,6 +19467,54 @@
      0.7712,
      0.8187,
      6
+    ],
+    "D3@0": [
+     0.7444,
+     0.7444,
+     0.7444,
+     12
+    ],
+    "D3@10": [
+     0.8111,
+     0.7842,
+     0.8515,
+     12
+    ],
+    "D3@20": [
+     0.8001,
+     0.7809,
+     0.8274,
+     12
+    ],
+    "D3@50": [
+     0.7985,
+     0.7712,
+     0.821,
+     12
+    ],
+    "D3@100": [
+     0.7927,
+     0.7577,
+     0.8128,
+     12
+    ],
+    "D3@200": [
+     0.7979,
+     0.7731,
+     0.8349,
+     12
+    ],
+    "D3@500": [
+     0.7961,
+     0.7513,
+     0.8343,
+     12
+    ],
+    "D3@1000": [
+     0.7986,
+     0.7604,
+     0.8289,
+     12
     ]
    },
    "balanced_acc": {
@@ -14339,6 +19757,54 @@
      0.5,
      0.5,
      6
+    ],
+    "D3@0": [
+     0.5,
+     0.5,
+     0.5,
+     12
+    ],
+    "D3@10": [
+     0.5,
+     0.5,
+     0.5,
+     12
+    ],
+    "D3@20": [
+     0.5,
+     0.5,
+     0.5,
+     12
+    ],
+    "D3@50": [
+     0.5,
+     0.5,
+     0.5,
+     12
+    ],
+    "D3@100": [
+     0.5,
+     0.5,
+     0.5,
+     12
+    ],
+    "D3@200": [
+     0.5,
+     0.5,
+     0.5,
+     12
+    ],
+    "D3@500": [
+     0.5,
+     0.5,
+     0.5,
+     12
+    ],
+    "D3@1000": [
+     0.5,
+     0.5,
+     0.5,
+     12
     ]
    },
    "op_slope_error": {
@@ -14581,6 +20047,54 @@
      -0.293,
      0.0059,
      6
+    ],
+    "D3@0": [
+     0.0079,
+     0.0079,
+     0.0079,
+     12
+    ],
+    "D3@10": [
+     -0.1066,
+     -0.1553,
+     -0.0674,
+     12
+    ],
+    "D3@20": [
+     -0.0398,
+     -0.0811,
+     0.0146,
+     12
+    ],
+    "D3@50": [
+     -0.1207,
+     -0.1738,
+     -0.0835,
+     12
+    ],
+    "D3@100": [
+     -0.1055,
+     -0.1504,
+     0.0035,
+     12
+    ],
+    "D3@200": [
+     -0.1316,
+     -0.1963,
+     -0.0867,
+     12
+    ],
+    "D3@500": [
+     -0.1336,
+     -0.2075,
+     -0.0332,
+     12
+    ],
+    "D3@1000": [
+     -0.1508,
+     -0.2466,
+     0.0087,
+     12
     ]
    },
    "op_slope_clean": {
@@ -14823,6 +20337,54 @@
      -0.2529,
      0.0061,
      6
+    ],
+    "D3@0": [
+     0.0088,
+     0.0088,
+     0.0088,
+     12
+    ],
+    "D3@10": [
+     -0.1051,
+     -0.1523,
+     -0.0669,
+     12
+    ],
+    "D3@20": [
+     -0.0411,
+     -0.0815,
+     0.0176,
+     12
+    ],
+    "D3@50": [
+     -0.1151,
+     -0.1641,
+     -0.0771,
+     12
+    ],
+    "D3@100": [
+     -0.1027,
+     -0.1514,
+     0.0017,
+     12
+    ],
+    "D3@200": [
+     -0.1242,
+     -0.1807,
+     -0.0859,
+     12
+    ],
+    "D3@500": [
+     -0.1318,
+     -0.1968,
+     -0.0342,
+     12
+    ],
+    "D3@1000": [
+     -0.1503,
+     -0.2568,
+     0.0037,
+     12
     ]
    },
    "mon_disc": {
@@ -15065,6 +20627,54 @@
      -0.043,
      0.0337,
      6
+    ],
+    "D3@0": [
+     -0.0159,
+     -0.0159,
+     -0.0159,
+     12
+    ],
+    "D3@10": [
+     -0.008,
+     -0.02,
+     0.0078,
+     12
+    ],
+    "D3@20": [
+     -0.0024,
+     -0.0215,
+     0.0381,
+     12
+    ],
+    "D3@50": [
+     -0.002,
+     -0.0234,
+     0.0566,
+     12
+    ],
+    "D3@100": [
+     0.0047,
+     -0.0371,
+     0.0215,
+     12
+    ],
+    "D3@200": [
+     -0.0195,
+     -0.0937,
+     0.0459,
+     12
+    ],
+    "D3@500": [
+     -0.0158,
+     -0.127,
+     0.0371,
+     12
+    ],
+    "D3@1000": [
+     -0.0344,
+     -0.1309,
+     0.0381,
+     12
     ]
    },
    "ctlE_disc": {
@@ -15307,6 +20917,54 @@
      -21.0535,
      -0.9716,
      6
+    ],
+    "D3@0": [
+     NaN,
+     NaN,
+     NaN,
+     0
+    ],
+    "D3@10": [
+     -0.677,
+     -1.1399,
+     -0.4213,
+     12
+    ],
+    "D3@20": [
+     -1.2505,
+     -2.7159,
+     -0.0004,
+     12
+    ],
+    "D3@50": [
+     -6.6001,
+     -12.4986,
+     0.0137,
+     12
+    ],
+    "D3@100": [
+     -7.4629,
+     -13.1515,
+     -0.9971,
+     12
+    ],
+    "D3@200": [
+     -7.3722,
+     -11.2296,
+     -0.7353,
+     12
+    ],
+    "D3@500": [
+     -7.3554,
+     -14.0126,
+     -0.0116,
+     12
+    ],
+    "D3@1000": [
+     -6.4342,
+     -12.0868,
+     0.0969,
+     12
     ]
    }
   }
@@ -15402,6 +21060,24 @@
     5.7341,
     38.3665,
     6
+   ],
+   "D3@50": [
+    18.0505,
+    7.1706,
+    34.1227,
+    12
+   ],
+   "D3@200": [
+    17.0459,
+    4.9753,
+    24.9528,
+    12
+   ],
+   "D3@1000": [
+    16.5959,
+    4.7096,
+    24.0878,
+    12
    ]
   },
   "E_sd_probe": {
@@ -15494,6 +21170,24 @@
     6.9593,
     47.1338,
     6
+   ],
+   "D3@50": [
+    21.2411,
+    11.1194,
+    37.7522,
+    12
+   ],
+   "D3@200": [
+    21.1087,
+    5.7507,
+    36.8973,
+    12
+   ],
+   "D3@1000": [
+    21.9141,
+    9.7311,
+    32.5231,
+    12
    ]
   },
   "E_gap_sd": {
@@ -15586,6 +21280,24 @@
     0.7631,
     0.9723,
     6
+   ],
+   "D3@50": [
+    0.84,
+    0.5388,
+    1.033,
+    12
+   ],
+   "D3@200": [
+    0.8355,
+    0.6763,
+    0.9635,
+    12
+   ],
+   "D3@1000": [
+    0.7565,
+    0.484,
+    0.9216,
+    12
    ]
   },
   "resid_norm_L35": {
@@ -15678,6 +21390,24 @@
     453.8098,
     566.4257,
     6
+   ],
+   "D3@50": [
+    549.8503,
+    472.0717,
+    614.2704,
+    12
+   ],
+   "D3@200": [
+    561.2245,
+    485.6382,
+    642.5364,
+    12
+   ],
+   "D3@1000": [
+    567.3101,
+    451.8399,
+    631.6307,
+    12
    ]
   },
   "resid_norm_L20": {
@@ -15770,6 +21500,24 @@
     53.8696,
     60.5935,
     6
+   ],
+   "D3@50": [
+    56.6917,
+    55.5231,
+    57.6786,
+    12
+   ],
+   "D3@200": [
+    56.7114,
+    55.8008,
+    57.8719,
+    12
+   ],
+   "D3@1000": [
+    56.6942,
+    54.9652,
+    60.3074,
+    12
    ]
   },
   "monE_disc": {
@@ -15862,6 +21610,24 @@
     -3.5295,
     -0.1259,
     6
+   ],
+   "D3@50": [
+    -1.2408,
+    -3.5579,
+    0.1656,
+    12
+   ],
+   "D3@200": [
+    -1.7539,
+    -5.9309,
+    0.5257,
+    12
+   ],
+   "D3@1000": [
+    -2.2533,
+    -8.4388,
+    0.1907,
+    12
    ]
   },
   "monE_disc_norm": {
@@ -15954,6 +21720,24 @@
     -0.156,
     -0.0056,
     6
+   ],
+   "D3@50": [
+    -0.0604,
+    -0.1693,
+    0.0095,
+    12
+   ],
+   "D3@200": [
+    -0.083,
+    -0.2114,
+    0.0191,
+    12
+   ],
+   "D3@1000": [
+    -0.0967,
+    -0.2777,
+    0.0081,
+    12
    ]
   },
   "monE_frac_gap": {
@@ -16046,6 +21830,24 @@
     0.0058,
     0.1941,
     6
+   ],
+   "D3@50": [
+    0.0698,
+    -0.0094,
+    0.1638,
+    12
+   ],
+   "D3@200": [
+    0.1001,
+    -0.0252,
+    0.2753,
+    12
+   ],
+   "D3@1000": [
+    0.1267,
+    -0.0121,
+    0.4125,
+    12
    ]
   },
   "runs_per_arm": {
@@ -16053,7 +21855,8 @@
    "B": 9,
    "C": 9,
    "D": 12,
-   "D2": 6
+   "D2": 6,
+   "D3": 12
   }
  },
  "fp32_all": {
@@ -16238,6 +22041,11 @@
       ],
       "mean_diff": 0.0257,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       0.0128,
+       0.0375
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.0691,
       "n_positive": 3,
       "n_negative": 0
@@ -16265,6 +22073,11 @@
       ],
       "mean_diff": 0.0061,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.0038,
+       0.019
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.4635,
       "n_positive": 2,
       "n_negative": 1
@@ -16293,6 +22106,11 @@
       ],
       "mean_diff": -0.0257,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       -0.0375,
+       -0.0128
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.0691,
       "n_positive": 0,
       "n_negative": 3
@@ -16320,6 +22138,11 @@
       ],
       "mean_diff": -0.0197,
       "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -0.0413,
+       0.0061
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.2915,
       "n_positive": 1,
       "n_negative": 2
@@ -16348,6 +22171,11 @@
       ],
       "mean_diff": -0.0061,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.019,
+       0.0038
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.4635,
       "n_positive": 1,
       "n_negative": 2
@@ -16380,6 +22208,11 @@
       ],
       "mean_diff": 0.1745,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       0.0678,
+       0.2935
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.1166,
       "n_positive": 3,
       "n_negative": 0
@@ -16407,6 +22240,11 @@
       ],
       "mean_diff": 0.1668,
       "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -0.1382,
+       0.4002
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.4054,
       "n_positive": 2,
       "n_negative": 1
@@ -16435,6 +22273,11 @@
       ],
       "mean_diff": -0.1745,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       -0.2935,
+       -0.0678
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.1166,
       "n_positive": 0,
       "n_negative": 3
@@ -16462,6 +22305,11 @@
       ],
       "mean_diff": -0.0077,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.2061,
+       0.1067
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.9458,
       "n_positive": 2,
       "n_negative": 1
@@ -16490,6 +22338,11 @@
       ],
       "mean_diff": -0.1668,
       "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -0.4002,
+       0.1382
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.4054,
       "n_positive": 1,
       "n_negative": 2
@@ -16522,6 +22375,11 @@
       ],
       "mean_diff": 0.0104,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       0.0038,
+       0.0214
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.2032,
       "n_positive": 3,
       "n_negative": 0
@@ -16549,6 +22407,11 @@
       ],
       "mean_diff": 0.0063,
       "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -0.0032,
+       0.0154
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.3592,
       "n_positive": 2,
       "n_negative": 1
@@ -16577,6 +22440,11 @@
       ],
       "mean_diff": -0.0104,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       -0.0214,
+       -0.0038
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.2032,
       "n_positive": 0,
       "n_negative": 3
@@ -16604,6 +22472,11 @@
       ],
       "mean_diff": -0.004,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.0146,
+       0.0095
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.6283,
       "n_positive": 1,
       "n_negative": 2
@@ -16632,6 +22505,11 @@
       ],
       "mean_diff": -0.0063,
       "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -0.0154,
+       0.0032
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.3592,
       "n_positive": 1,
       "n_negative": 2
@@ -16664,6 +22542,11 @@
       ],
       "mean_diff": -0.0142,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       -0.0232,
+       -0.0096
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.0878,
       "n_positive": 0,
       "n_negative": 3
@@ -16691,6 +22574,11 @@
       ],
       "mean_diff": -0.0153,
       "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -0.0327,
+       0.0053
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.3011,
       "n_positive": 1,
       "n_negative": 2
@@ -16719,6 +22607,11 @@
       ],
       "mean_diff": 0.0142,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       0.0096,
+       0.0232
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.0878,
       "n_positive": 3,
       "n_negative": 0
@@ -16746,6 +22639,11 @@
       ],
       "mean_diff": -0.0011,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0229,
+       0.0149
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.929,
       "n_positive": 2,
       "n_negative": 1
@@ -16774,6 +22672,11 @@
       ],
       "mean_diff": 0.0153,
       "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -0.0053,
+       0.0327
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.3011,
       "n_positive": 2,
       "n_negative": 1
@@ -16806,6 +22709,11 @@
       ],
       "mean_diff": 0.0008,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.0007,
+       0.0025
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.4896,
       "n_positive": 2,
       "n_negative": 1
@@ -16833,6 +22741,11 @@
       ],
       "mean_diff": 0.0072,
       "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -0.0081,
+       0.0192
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.4667,
       "n_positive": 2,
       "n_negative": 1
@@ -16861,6 +22774,11 @@
       ],
       "mean_diff": -0.0008,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.0025,
+       0.0007
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.4896,
       "n_positive": 1,
       "n_negative": 2
@@ -16888,6 +22806,11 @@
       ],
       "mean_diff": 0.0064,
       "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -0.0074,
+       0.0166
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.4676,
       "n_positive": 2,
       "n_negative": 1
@@ -16916,6 +22839,11 @@
       ],
       "mean_diff": -0.0072,
       "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -0.0192,
+       0.0081
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.4667,
       "n_positive": 1,
       "n_negative": 2
@@ -16948,6 +22876,11 @@
       ],
       "mean_diff": -0.0002,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0017,
+       0.0019
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.893,
       "n_positive": 1,
       "n_negative": 2
@@ -16975,6 +22908,11 @@
       ],
       "mean_diff": 0.0003,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0018,
+       0.0031
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.8525,
       "n_positive": 1,
       "n_negative": 2
@@ -17003,6 +22941,11 @@
       ],
       "mean_diff": 0.0002,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0019,
+       0.0017
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.893,
       "n_positive": 2,
       "n_negative": 1
@@ -17030,6 +22973,11 @@
       ],
       "mean_diff": 0.0005,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0023,
+       0.0038
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.8183,
       "n_positive": 1,
       "n_negative": 2
@@ -17058,6 +23006,11 @@
       ],
       "mean_diff": -0.0003,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0031,
+       0.0018
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.8525,
       "n_positive": 2,
       "n_negative": 1
@@ -17090,6 +23043,11 @@
       ],
       "mean_diff": -0.002,
       "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -0.0041,
+       0.001
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.3212,
       "n_positive": 1,
       "n_negative": 2
@@ -17117,6 +23075,11 @@
       ],
       "mean_diff": -0.0021,
       "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -0.0045,
+       0.0003
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.2734,
       "n_positive": 1,
       "n_negative": 2
@@ -17145,6 +23108,11 @@
       ],
       "mean_diff": 0.002,
       "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -0.001,
+       0.0041
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.3212,
       "n_positive": 2,
       "n_negative": 1
@@ -17172,6 +23140,11 @@
       ],
       "mean_diff": -0.0001,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0006,
+       0.0007
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.8069,
       "n_positive": 1,
       "n_negative": 2
@@ -17200,6 +23173,11 @@
       ],
       "mean_diff": 0.0021,
       "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -0.0003,
+       0.0045
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.2734,
       "n_positive": 2,
       "n_negative": 1
@@ -17232,6 +23210,11 @@
       ],
       "mean_diff": -0.0044,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       -0.005,
+       -0.0035
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.0113,
       "n_positive": 0,
       "n_negative": 3
@@ -17259,6 +23242,11 @@
       ],
       "mean_diff": -0.0042,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       -0.0066,
+       -0.0011
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.1236,
       "n_positive": 0,
       "n_negative": 3
@@ -17287,6 +23275,11 @@
       ],
       "mean_diff": 0.0044,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       0.0035,
+       0.005
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.0113,
       "n_positive": 3,
       "n_negative": 0
@@ -17314,6 +23307,11 @@
       ],
       "mean_diff": 0.0002,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0016,
+       0.0037
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.9005,
       "n_positive": 1,
       "n_negative": 2
@@ -17342,6 +23340,11 @@
       ],
       "mean_diff": 0.0042,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       0.0011,
+       0.0066
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.1236,
       "n_positive": 3,
       "n_negative": 0
@@ -17374,6 +23377,11 @@
       ],
       "mean_diff": 0.0008,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.0024,
+       0.0035
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.6803,
       "n_positive": 2,
       "n_negative": 1
@@ -17401,6 +23409,11 @@
       ],
       "mean_diff": -0.0,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0027,
+       0.0028
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.9818,
       "n_positive": 1,
       "n_negative": 2
@@ -17429,6 +23442,11 @@
       ],
       "mean_diff": -0.0008,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.0035,
+       0.0024
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.6803,
       "n_positive": 1,
       "n_negative": 2
@@ -17456,6 +23474,11 @@
       ],
       "mean_diff": -0.0009,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       -0.0016,
+       -0.0003
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.1541,
       "n_positive": 0,
       "n_negative": 3
@@ -17484,6 +23507,11 @@
       ],
       "mean_diff": 0.0,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0028,
+       0.0027
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.9818,
       "n_positive": 2,
       "n_negative": 1
@@ -17516,6 +23544,11 @@
       ],
       "mean_diff": 0.0055,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       0.0028,
+       0.0082
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.0705,
       "n_positive": 3,
       "n_negative": 0
@@ -17543,6 +23576,11 @@
       ],
       "mean_diff": 0.0055,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       0.0028,
+       0.0082
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.0705,
       "n_positive": 3,
       "n_negative": 0
@@ -17571,6 +23609,11 @@
       ],
       "mean_diff": -0.0055,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       -0.0082,
+       -0.0028
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.0705,
       "n_positive": 0,
       "n_negative": 3
@@ -17598,6 +23641,11 @@
       ],
       "mean_diff": 0.0,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       0.0,
+       0.0
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": NaN,
       "n_positive": 0,
       "n_negative": 0
@@ -17626,6 +23674,11 @@
       ],
       "mean_diff": -0.0055,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       -0.0082,
+       -0.0028
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.0705,
       "n_positive": 0,
       "n_negative": 3
@@ -17658,6 +23711,11 @@
       ],
       "mean_diff": -0.0057,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.0247,
+       0.0208
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.7171,
       "n_positive": 1,
       "n_negative": 2
@@ -17685,6 +23743,11 @@
       ],
       "mean_diff": -0.0002,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0165,
+       0.0103
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.985,
       "n_positive": 2,
       "n_negative": 1
@@ -17713,6 +23776,11 @@
       ],
       "mean_diff": 0.0057,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.0208,
+       0.0247
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.7171,
       "n_positive": 2,
       "n_negative": 1
@@ -17740,6 +23808,11 @@
       ],
       "mean_diff": 0.0055,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.0104,
+       0.0188
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.5843,
       "n_positive": 2,
       "n_negative": 1
@@ -17768,6 +23841,11 @@
       ],
       "mean_diff": 0.0002,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0103,
+       0.0165
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.985,
       "n_positive": 1,
       "n_negative": 2
@@ -17800,6 +23878,11 @@
       ],
       "mean_diff": -0.0055,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.0241,
+       0.0201
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.7202,
       "n_positive": 1,
       "n_negative": 2
@@ -17827,6 +23910,11 @@
       ],
       "mean_diff": 0.0004,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0156,
+       0.0117
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.9671,
       "n_positive": 2,
       "n_negative": 1
@@ -17855,6 +23943,11 @@
       ],
       "mean_diff": 0.0055,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.0201,
+       0.0241
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.7202,
       "n_positive": 2,
       "n_negative": 1
@@ -17882,6 +23975,11 @@
       ],
       "mean_diff": 0.0058,
       "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -0.0085,
+       0.0175
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.5233,
       "n_positive": 2,
       "n_negative": 1
@@ -17910,6 +24008,11 @@
       ],
       "mean_diff": -0.0004,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0117,
+       0.0156
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.9671,
       "n_positive": 1,
       "n_negative": 2
@@ -17942,6 +24045,11 @@
       ],
       "mean_diff": -0.0001,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.0046,
+       0.0046
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.9775,
       "n_positive": 1,
       "n_negative": 2
@@ -17969,6 +24077,11 @@
       ],
       "mean_diff": 0.0001,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0018,
+       0.0028
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.9508,
       "n_positive": 1,
       "n_negative": 2
@@ -17997,6 +24110,11 @@
       ],
       "mean_diff": 0.0001,
       "signflip_p": 0.75,
+      "paired_boot_ci": [
+       -0.0046,
+       0.0046
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.9775,
       "n_positive": 2,
       "n_negative": 1
@@ -18024,6 +24142,11 @@
       ],
       "mean_diff": 0.0002,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0064,
+       0.0074
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.968,
       "n_positive": 1,
       "n_negative": 2
@@ -18052,6 +24175,11 @@
       ],
       "mean_diff": -0.0001,
       "signflip_p": 1.0,
+      "paired_boot_ci": [
+       -0.0028,
+       0.0018
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.9508,
       "n_positive": 2,
       "n_negative": 1
@@ -18084,6 +24212,11 @@
       ],
       "mean_diff": 0.6882,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       0.3261,
+       1.0923
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.0903,
       "n_positive": 3,
       "n_negative": 0
@@ -18111,6 +24244,11 @@
       ],
       "mean_diff": 0.4213,
       "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -0.1289,
+       1.0524
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.3447,
       "n_positive": 2,
       "n_negative": 1
@@ -18139,6 +24277,11 @@
       ],
       "mean_diff": -0.6882,
       "signflip_p": 0.25,
+      "paired_boot_ci": [
+       -1.0923,
+       -0.3261
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.0903,
       "n_positive": 0,
       "n_negative": 3
@@ -18166,6 +24309,11 @@
       ],
       "mean_diff": -0.2669,
       "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -0.7751,
+       0.7263
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.6448,
       "n_positive": 1,
       "n_negative": 2
@@ -18194,6 +24342,11 @@
       ],
       "mean_diff": -0.4213,
       "signflip_p": 0.5,
+      "paired_boot_ci": [
+       -1.0524,
+       0.1289
+      ],
+      "n_sign_assignments": 8,
       "paired_t_p": 0.3447,
       "n_positive": 1,
       "n_negative": 2
@@ -20493,46 +26646,46 @@
  },
  "bf16_vs_fp32_agreement": {
   "ctl_disc": {
-   "pearson_r": 0.9786,
-   "mean_abs_diff": 0.0128,
-   "mean_bf": -0.0646,
-   "mean_fp": -0.0628,
-   "n": 64
+   "pearson_r": 0.9708,
+   "mean_abs_diff": 0.0125,
+   "mean_bf": -0.0595,
+   "mean_fp": -0.0581,
+   "n": 63
   },
   "monE_disc": {
-   "pearson_r": 0.6641,
-   "mean_abs_diff": 0.5179,
-   "mean_bf": -0.5311,
-   "mean_fp": -0.642,
-   "n": 64
+   "pearson_r": 0.6599,
+   "mean_abs_diff": 0.526,
+   "mean_bf": -0.5179,
+   "mean_fp": -0.6305,
+   "n": 63
   },
   "AUC": {
-   "pearson_r": 0.886,
-   "mean_abs_diff": 0.016,
-   "mean_bf": 0.6359,
-   "mean_fp": 0.6345,
-   "n": 64
+   "pearson_r": 0.8842,
+   "mean_abs_diff": 0.0161,
+   "mean_bf": 0.6353,
+   "mean_fp": 0.6338,
+   "n": 63
   },
   "ctl_err": {
-   "pearson_r": 0.9402,
-   "mean_abs_diff": 0.0167,
-   "mean_bf": -0.0617,
-   "mean_fp": -0.06,
-   "n": 64
+   "pearson_r": 0.9274,
+   "mean_abs_diff": 0.0163,
+   "mean_bf": -0.0575,
+   "mean_fp": -0.0564,
+   "n": 63
   },
   "probe_auc_L22mlp": {
-   "pearson_r": 0.4678,
-   "mean_abs_diff": 0.0249,
+   "pearson_r": 0.4736,
+   "mean_abs_diff": 0.0251,
    "mean_bf": 0.7864,
-   "mean_fp": 0.8104,
-   "n": 64
+   "mean_fp": 0.8106,
+   "n": 63
   },
   "probe_auc_L24attn": {
-   "pearson_r": 0.6514,
-   "mean_abs_diff": 0.0145,
-   "mean_bf": 0.7932,
-   "mean_fp": 0.8035,
-   "n": 64
+   "pearson_r": 0.6623,
+   "mean_abs_diff": 0.0146,
+   "mean_bf": 0.793,
+   "mean_fp": 0.8037,
+   "n": 63
   }
  },
  "dose_response": {

@@ -209,7 +209,7 @@ def _long_df(src):
     if not fs: return None
     d = pd.concat([pd.read_csv(f) for f in fs], ignore_index=True)
     d['step'] = d.model.str.extract(r'@(\d+)')[0].astype(float)
-    d['arm'] = d.model.str.extract(r'^(general_sft|correction_sft|sham_correction|wrong_repair_sd|wrong_repair)')[0].map({'general_sft': 'A', 'correction_sft': 'B', 'sham_correction': 'C', 'wrong_repair': 'D', 'wrong_repair_sd': 'D2'})
+    d['arm'] = d.model.str.extract(r'^(general_sft|correction_sft|sham_correction|wrong_repair_sd|wrong_repair_fm|wrong_repair)')[0].map({'general_sft': 'A', 'correction_sft': 'B', 'sham_correction': 'C', 'wrong_repair': 'D', 'wrong_repair_sd': 'D2', 'wrong_repair_fm': 'D3'})
     d['seed'] = d.model.str.extract(r'seed(\d+)')[0].astype(float)
     d['monE_frac_gap'] = -d['monE_disc'] / (d['E_err'] - d['E_clean'])
     return d
@@ -246,12 +246,12 @@ def fig_long(name):
         for k, v in dr['per_run'].items():
             arm = k.split('_')[0]; a.scatter(fr[arm], v, color='#555', s=14)
         a.plot(list(fr.values()), [dr['arm_mean'][k] for k in fr], '-o', color='#c0392b')
-        a.set_xlabel('Fraction of correct repairs'); a.set_ylabel('Run slope (L22 effect)'); a.set_title(f"Dose response (slope {dr['slope_vs_fraction']:.3f})"); a.axhline(0, color='k', lw=0.5)
+        a.set_xlabel('Fraction of correct repairs'); a.set_ylabel('Run slope (L22 effect)'); a.set_title(f"Dose response (slope {dr['slope_vs_fraction']:.3f})".replace('-', '−')); a.axhline(0, color='k', lw=0.5)
     a = ax[1, 0]
     if 'bf16_vs_fp32_agreement' in L:
-        fp = pd.read_csv('results/rev1/rescan/fp32_orig.csv'); m = orig.merge(fp, on='model', suffixes=('_bf', '_fp'))
+        fp = pd.read_csv('results/rev1/rescan/fp32_orig.csv'); m = orig.merge(fp, on='model', suffixes=('_bf', '_fp')); m = m[m.model.str.extract(r'@(\d+)')[0].astype(float).fillna(0) > 0]
         a.scatter(m.ctl_disc_bf, m.ctl_disc_fp, s=12, color='#34495e'); lim = [min(m.ctl_disc_bf.min(), m.ctl_disc_fp.min()), max(m.ctl_disc_bf.max(), m.ctl_disc_fp.max())]
-        a.plot(lim, lim, 'k--', lw=0.7); a.set_xlabel('bfloat16'); a.set_ylabel('float32'); a.set_title(f"L22 effect, r = {L['bf16_vs_fp32_agreement']['ctl_disc']['pearson_r']:.2f}")
+        a.plot(lim, lim, 'k--', lw=0.7); a.set_xlabel('bfloat16'); a.set_ylabel('float32'); a.set_title(f"L22 effect, {len(m)} checkpoints, r = {L['bf16_vs_fp32_agreement']['ctl_disc']['pearson_r']:.2f}")
     a = ax[1, 1]; fpD = _long_df('fp32_orig')
     if fpD is not None:
         bb = fpD[fpD.model == 'base@0']

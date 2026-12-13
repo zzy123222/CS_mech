@@ -18,7 +18,7 @@ seeds = sorted({int(m.group(1)) for f in os.listdir(D) for m in [re.match(r'wron
 true_attr_domain = {}
 rows = collections.defaultdict(list)
 for s in seeds:
-    for arm in ('correction_sft', 'sham_correction', 'wrong_repair', 'wrong_repair_sd'):
+    for arm in ('correction_sft', 'sham_correction', 'wrong_repair', 'wrong_repair_sd', 'wrong_repair_fm'):
         if not os.path.exists(f'{D}/{arm}_seed{s}.jsonl'): continue
         for l in open(f'{D}/{arm}_seed{s}.jsonl'):
             r = json.loads(l)
@@ -41,11 +41,23 @@ for arm, L in rows.items():
                 'quote_tokens_mean_sd': [round(float(ql.mean()), 2), round(float(ql.std()), 2)], 'fix_tokens_mean_sd': [round(float(fl.mean()), 2), round(float(fl.std()), 2)],
                 'target_tokens_mean_sd': [round(float(tgt.mean()), 2), round(float(tgt.std()), 2)], 'unique_targets_frac': round(len({p['fix'] for p in L}) / len(L), 3),
                 'replacement_attr_in_corruption_pool_frac': round(float(known), 3), 'replacement_attr_same_domain_frac': round(float(same_dom), 3)}
+    div = []
+    for s_ in sorted({p['seed'] for p in L}):
+        Ls = [p for p in L if p['seed'] == s_]
+        full = collections.Counter((p['k'], p['quote'], p['fix']) for p in Ls); fixes = collections.Counter(p['fix'] for p in Ls)
+        pr = np.array(list(full.values()), float) / len(Ls)
+        div.append((len(fixes), len(full), float(-(pr * np.log2(pr)).sum()), len(Ls) / len(full)))
+    dv = np.array(div)
+    out[arm]['per_seed_diversity'] = {'n_seeds': len(div), 'samples_per_seed': len(L) // len(div), 'unique_repairs_mean': round(float(dv[:, 0].mean()), 1),
+                                      'unique_full_targets_mean': round(float(dv[:, 1].mean()), 1), 'target_entropy_bits_mean': round(float(dv[:, 2].mean()), 2),
+                                      'mean_repeats_per_target': round(float(dv[:, 3].mean()), 2)}
 B, Dw = rows['correction_sft'], rows['wrong_repair']
 out['B_D_same_flagged_statement_frac'] = round(float(np.mean([b['k'] == d['k'] and b['quote'] == d['quote'] for b, d in zip(B, Dw)])), 4)
 out['C_flags_different_statement_frac'] = round(float(np.mean([b['k'] != c['k'] for b, c in zip(B, rows['sham_correction'])])), 4)
 out['C_D_same_replacement_attr_frac'] = round(float(np.mean([c['attr'] == d['attr'] for c, d in zip(rows['sham_correction'], Dw)])), 4)
 Bs = [b for b in B if b['seed'] <= 6]; D2 = rows.get('wrong_repair_sd', [])
 if D2: out['B_D2_same_flagged_statement_frac'] = round(float(np.mean([b['k'] == d['k'] and b['quote'] == d['quote'] for b, d in zip(Bs, D2)])), 4)
+D3 = rows.get('wrong_repair_fm', [])
+if D3: out['B_D3_same_flagged_statement_frac'] = round(float(np.mean([b['k'] == d['k'] and b['quote'] == d['quote'] for b, d in zip(B, D3)])), 4)
 json.dump(out, open('results/rev1/sft_audit/target_matching.json', 'w'), indent=1)
 print(json.dumps(out, indent=1)[:3000])
