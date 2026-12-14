@@ -74,7 +74,7 @@ The analysis scripts write `results/p0/*_results.json` and `*_summary.json`; `ma
 
 Arbitration and post-training experiments use bfloat16; the verification interventions in Section 4.6 use float32.
 
-## Revision (tags `v2.0-revision` to `v2.5-revision`)
+## Revision (tags `v2.0-revision` to `v2.6-revision`)
 
 The revision adds the analyses requested by the reviewers.
 
@@ -86,7 +86,8 @@ The revision adds the analyses requested by the reviewers.
 | `v2.2-revision` | `8d3acbd` | second round: seeds 7–12 for arms A–D, control arm D′, seed-paired statistics, cluster-aware inference, E scale, target-matching statistics, supplementary data |
 | `v2.3-revision` | `feb97fd` | third round: frequency-matched wrong-repair arm D″ (twelve seeds), target-diversity statistics, paired bootstrap intervals |
 | `v2.4-revision` | `51387d5` | fourth round: tokenization-aware probe baseline (`an_token_baseline.py`), corrected figure labels (Fig. 1d, Fig. 11c, Fig. B.4) |
-| `v2.5-revision` | tagged commit | final round: token baseline on the in-range value-matched controls, threshold metrics and implementation record; rank-frequency matching of the correction targets (`an_target_match.py`) |
+| `v2.5-revision` | `535fc80` | fifth round: token baseline on the in-range value-matched controls, threshold metrics and implementation record; rank-frequency matching of the correction targets (`an_target_match.py`) |
+| `v2.6-revision` | tagged commit | final round: graphical abstract labels the two case studies (`make_figures_rev.py`) |
 
 The tagged commit of each version is shown on the GitHub tags page. In the code and in `Supplementary_data.xlsx` source files, arms D′ and D″ are called D2 (`wrong_repair_sd`) and D3 (`wrong_repair_fm`). All new scripts are in `analysis/rev1/`; results are in `results/rev1/` (summaries in `results/rev1/summary/`, figures in `results/rev1/figures/` and `results/rev1/ms_figures/`).
 

@@ -366,18 +366,21 @@ save(fig, 'Fig12')
 
 fig = plt.figure(figsize=(6.64, 3.0))
 ax = fig.add_axes([0.0, 0.0, 1, 1]); ax.axis('off'); ax.set_xlim(0, 1); ax.set_ylim(0, 1)
-ax.text(0.5, 0.955, 'Causal profiling of answer selection and error verification in Qwen3-4B', ha='center', fontsize=8, fontweight='bold')
+ax.text(0.5, 0.962, 'One causal-profiling protocol, two case studies in Qwen3-4B', ha='center', fontsize=8, fontweight='bold')
+for xa, xb, lab_, col_ in ((0.012, 0.658, 'Case study 1: evidence arbitration (layer-24 key-value group 7)', VERM), (0.672, 0.988, 'Case study 2: error verification (L22 MLP, L25 attention)', GREEN)):
+    ax.plot([xa + 0.004, xb - 0.004], [0.893, 0.893], color=col_, lw=0.8)
+    ax.text((xa + xb) / 2, 0.905, lab_, ha='center', fontsize=6.0, color=col_, fontstyle='italic')
 PAN = [(0.012, 'One key-value group selects the answer', VERM), (0.342, 'Pre-existing circuit, engaged by fine-tuning', BLUE), (0.672, 'Verification: criterion + error component', GREEN)]
 for x0, title, col in PAN:
-    ax.add_patch(FancyBboxPatch((x0, 0.035), 0.316, 0.865, boxstyle='round,pad=0.004,rounding_size=0.018', fc='white', ec=col, lw=1.2))
-    ax.text(x0 + 0.158, 0.855, title, ha='center', fontsize=7.0, fontweight='bold', color=col)
+    ax.add_patch(FancyBboxPatch((x0, 0.035), 0.316, 0.835, boxstyle='round,pad=0.004,rounding_size=0.018', fc='white', ec=col, lw=1.2))
+    ax.text(x0 + 0.158, 0.828, title, ha='center', fontsize=7.0, fontweight='bold', color=col)
 x0 = 0.012
 for k, (lab_, c_) in enumerate([('A', '#BBBBBB'), ('B: cue', ORANGE), ('C: rule', VERM), ('D', '#BBBBBB')]):
     y = 0.745 - k * 0.06
     ax.add_patch(Rectangle((x0 + 0.02, y - 0.022), 0.085, 0.044, fc='#F4F4F4', ec='#999999', lw=0.4)); ax.text(x0 + 0.0625, y, 'option ' + lab_[0], fontsize=5.2, ha='center', va='center')
     ax.add_patch(Rectangle((x0 + 0.13, y - 0.018), 0.03, 0.036, fc=c_, lw=0)); ax.text(x0 + 0.145, y, 'K', fontsize=5, ha='center', va='center', color='white' if c_ != '#BBBBBB' else BLACK)
     ax.add_patch(FancyArrowPatch((x0 + 0.107, y), (x0 + 0.128, y), arrowstyle='->', mutation_scale=4, lw=0.5, color='#777777'))
-ax.text(x0 + 0.145, 0.792, 'KV head 7', fontsize=5.2, ha='center', color=VERM)
+ax.text(x0 + 0.145, 0.778, 'KV head 7', fontsize=5.2, ha='center', color=VERM)
 for q in range(4):
     ax.add_patch(Rectangle((x0 + 0.215 + q * 0.016, 0.64), 0.011, 0.07, color=VERM if q != 2 else ORANGE, lw=0))
 ax.text(x0 + 0.238, 0.725, 'heads 28–31', fontsize=5.2, ha='center', color=VERM)
