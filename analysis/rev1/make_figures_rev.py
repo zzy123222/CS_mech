@@ -408,7 +408,7 @@ ax.add_patch(FancyArrowPatch((x0 + 0.19, 0.6), (x0 + 0.19, 0.78), arrowstyle='->
 ax.add_patch(FancyArrowPatch((x0 + 0.27, 0.78), (x0 + 0.27, 0.6), arrowstyle='->', mutation_scale=6, lw=1.0, color=PURPLE)); ax.text(x0 + 0.265, 0.56, 'L25 attn. (−)', fontsize=5.4, color=PURPLE, ha='center')
 ax.text(x0 + 0.02, 0.515, 'two components contribute with\nopposite signs to the error component', fontsize=5.3, color='#444444', va='top')
 BUL = [(0.012, ['ablation removes 68% of the rule margin', 'patching recovers 99% of the block gain', 'used whenever rule evidence decides', '3 datasets in Qwen3-4B; also Qwen3-8B']),
-       (0.342, ['present in the base model (raw format)', 'engaged in chat within 50 LoRA steps', 'in all four tested training arms', 'reliance tracks task competence']),
+       (0.342, ['present in the base model (raw format)', 'engaged in chat within 50 LoRA steps', 'in all four tested training arms', 'reliance co-varies with competence']),
        (0.672, ['probes detect errors beyond surface cues', 'behavioral policy draws on surface cues', 'L22 recruited faster when training', 'targets locate the actual error'])]
 for x0, lines in BUL:
     for i, t in enumerate(lines): ax.text(x0 + 0.018, 0.33 - i * 0.07, ('• ' if not (x0 > 0.6 and i == 3) else '   ') + t, fontsize=6.0)

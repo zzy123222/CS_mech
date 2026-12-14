@@ -74,7 +74,7 @@ The analysis scripts write `results/p0/*_results.json` and `*_summary.json`; `ma
 
 Arbitration and post-training experiments use bfloat16; the verification interventions in Section 4.6 use float32.
 
-## Revision (tags `v2.0-revision` to `v2.6-revision`)
+## Revision (tags `v2.0-revision` to `v2.7-revision`)
 
 The revision adds the analyses requested by the reviewers.
 
@@ -87,7 +87,8 @@ The revision adds the analyses requested by the reviewers.
 | `v2.3-revision` | `feb97fd` | third round: frequency-matched wrong-repair arm D″ (twelve seeds), target-diversity statistics, paired bootstrap intervals |
 | `v2.4-revision` | `51387d5` | fourth round: tokenization-aware probe baseline (`an_token_baseline.py`), corrected figure labels (Fig. 1d, Fig. 11c, Fig. B.4) |
 | `v2.5-revision` | `535fc80` | fifth round: token baseline on the in-range value-matched controls, threshold metrics and implementation record; rank-frequency matching of the correction targets (`an_target_match.py`) |
-| `v2.6-revision` | tagged commit | final round: graphical abstract labels the two case studies (`make_figures_rev.py`) |
+| `v2.6-revision` | `afc7268` | fifth round (continued): graphical abstract labels the two case studies (`make_figures_rev.py`) |
+| `v2.7-revision` | tagged commit | final round: Appendix Fig. B.4 combined on one page (`make_figB4.py`); graphical abstract wording |
 
 The tagged commit of each version is shown on the GitHub tags page. In the code and in `Supplementary_data.xlsx` source files, arms D′ and D″ are called D2 (`wrong_repair_sd`) and D3 (`wrong_repair_fm`). All new scripts are in `analysis/rev1/`; results are in `results/rev1/` (summaries in `results/rev1/summary/`, figures in `results/rev1/figures/` and `results/rev1/ms_figures/`).
 
@@ -103,6 +104,7 @@ The tagged commit of each version is shown on the GitHub tags page. In the code 
 | Frequency-matched wrong-repair arm D″ (third round) | `python analysis/rev1/make_arm_d3.py --seed N`; `bash analysis/rev1/seeds_fm.sh <gpu> wrong_repair_fm:N ...` |
 | Seeds 7–12 (second round) | `python posttraining/data/make_sft_arms.py --seed N`; `bash analysis/rev1/seeds712.sh <gpu> arm:seed ...` (training followed by re-scan) |
 | Tokenization-aware probe baseline (token-ID unigrams and bigrams, Table 5) | `python analysis/rev1/an_token_baseline.py` (output `results/rev1/summary/token_baseline.json`) |
+| Appendix Fig. B.4 (panels a–g on one page) | `python analysis/rev1/make_figB4.py` (after `fig_rev1.py`) |
 | Target-matching statistics, supplementary data | `python analysis/rev1/an_target_match.py`; `python analysis/rev1/make_supp.py Supplementary_data.xlsx` |
 | Checkpoint re-scan (bfloat16 / float32, probes with CIs, scale-free E) | `python analysis/rev1/rev1_rescan.py --runs rev1:wrong_repair_seed1 --dtype bfloat16 --out ...` |
 | Summaries and figures (no GPU) | `an_arb.py`, `an_seeds.py`, `an_scan.py`, `an_match.py`, `an_probe.py`, `an_long.py`, `an_lora_arb.py`, `fig_rev1.py`, `make_figures_rev.py` in `analysis/rev1/` |
