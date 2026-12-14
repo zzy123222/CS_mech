@@ -1,0 +1,32 @@
+{
+ "n_pairs": 600,
+ "features": "bag of token-ID unigrams and bigrams (Qwen3 tokenizer, prompt text) plus token count and number-token count; logistic regression; pair-grouped 5-fold CV",
+ "error_vs_clean": [
+  0.691,
+  0.667,
+  0.715
+ ],
+ "by_type": {
+  "offset": [
+   0.54,
+   0.501,
+   0.576
+  ],
+  "sign": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "carry": [
+   0.534,
+   0.492,
+   0.574
+  ]
+ },
+ "error_vs_value_matched": [
+  0.838,
+  0.819,
+  0.856
+ ],
+ "n_vmatch_pairs": 597
+}

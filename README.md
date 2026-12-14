@@ -84,7 +84,8 @@ The revision adds the analyses requested by the reviewers.
 | `v2.0-revision` | `0512fc2` | first-round revision analyses |
 | `v2.1-revision` | `377b86a` | arbitration tracking in the 24 runs of the first round |
 | `v2.2-revision` | `8d3acbd` | second round: seeds 7–12 for arms A–D, control arm D′, seed-paired statistics, cluster-aware inference, E scale, target-matching statistics, supplementary data |
-| `v2.3-revision` | tagged commit | third round: frequency-matched wrong-repair arm D″ (twelve seeds), target-diversity statistics, paired bootstrap intervals |
+| `v2.3-revision` | `feb97fd` | third round: frequency-matched wrong-repair arm D″ (twelve seeds), target-diversity statistics, paired bootstrap intervals |
+| `v2.4-revision` | tagged commit | final round: tokenization-aware probe baseline (`an_token_baseline.py`), corrected figure labels (Fig. 1d, Fig. 11c, Fig. B.4) |
 
 The tagged commit of each version is shown on the GitHub tags page. In the code and in `Supplementary_data.xlsx` source files, arms D′ and D″ are called D2 (`wrong_repair_sd`) and D3 (`wrong_repair_fm`). All new scripts are in `analysis/rev1/`; results are in `results/rev1/` (summaries in `results/rev1/summary/`, figures in `results/rev1/figures/` and `results/rev1/ms_figures/`).
 

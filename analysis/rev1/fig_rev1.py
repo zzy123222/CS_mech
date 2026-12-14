@@ -246,7 +246,7 @@ def fig_long(name):
         for k, v in dr['per_run'].items():
             arm = k.split('_')[0]; a.scatter(fr[arm], v, color='#555', s=14)
         a.plot(list(fr.values()), [dr['arm_mean'][k] for k in fr], '-o', color='#c0392b')
-        a.set_xlabel('Fraction of correct repairs'); a.set_ylabel('Run slope (L22 effect)'); a.set_title(f"Dose response (slope {dr['slope_vs_fraction']:.3f})".replace('-', '−')); a.axhline(0, color='k', lw=0.5)
+        a.set_xlabel('Fraction of true-repair targets'); a.set_ylabel('Run slope (L22 effect)'); a.set_title(f"Dose response (slope {dr['slope_vs_fraction']:.3f})".replace('-', '−')); a.axhline(0, color='k', lw=0.5)
     a = ax[1, 0]
     if 'bf16_vs_fp32_agreement' in L:
         fp = pd.read_csv('results/rev1/rescan/fp32_orig.csv'); m = orig.merge(fp, on='model', suffixes=('_bf', '_fp')); m = m[m.model.str.extract(r'@(\d+)')[0].astype(float).fillna(0) > 0]
@@ -314,6 +314,6 @@ if __name__ == '__main__':
         fig_cond('inst_chat_s1', 'FigR1_condition_specificity_inst', 'Qwen3-4B, chat format (n = 96 held-out groups)')
         fig_cond('base_raw_s1', 'FigR1b_condition_specificity_base', 'Qwen3-4B-Base, raw format (n = 96 held-out groups)')
         fig_mech('inst_chat_s1', 'FigR2_selection_mechanism_inst', 'Qwen3-4B, chat format')
-        fig_mech('base_raw_s1', 'FigR2b_selection_mechanism_base', 'Qwen3-4B-Base, raw format')
+        fig_mech('base_raw_s1', 'FigR2b_selection_mechanism_base', 'Qwen3-4B-Base, raw format', letters='defg')
         fig_subsets('FigR3_head_interactions')
     print('ok')

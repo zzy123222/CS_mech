@@ -108,7 +108,7 @@ for i, (t, c) in enumerate([('Mean ablation: replace output by a reference mean 
 ax = fig.add_axes([0.52, 0.0, 0.48, 0.50]); ax.axis('off'); ax.set_xlim(0, 1); ax.set_ylim(0, 1); lab(ax, 'd', -0.0, 0.94)
 ax.text(0.04, 0.91, 'Controlled post-training from the base model', fontsize=7.5, fontweight='bold')
 card(ax, 0.04, 0.47, 0.16, 0.22, fc='#FFF4E0', ec=ORANGE); ax.text(0.12, 0.58, 'Qwen3-4B-\nBase', fontsize=6.2, ha='center', va='center')
-for i, (k, t) in enumerate([('general_sft', 'A: general instructions'), ('correction_sft', 'B: + true error→repair'), ('sham_correction', 'C: + sham: wrong claim, wrong fix'), ('wrong_repair', 'D: + same erroneous claim, wrong fix')]):
+for i, (k, t) in enumerate([('general_sft', 'A: general instructions'), ('correction_sft', 'B: + true error→repair'), ('sham_correction', 'C: + correct claim flagged, wrong fix'), ('wrong_repair', 'D: + same erroneous claim, wrong fix')]):
     y = 0.80 - i * 0.125
     c = ARM[k][0]
     ax.add_patch(FancyArrowPatch((0.21, 0.58), (0.30, y), arrowstyle='->', mutation_scale=6, lw=0.6, color=c))
