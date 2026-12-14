@@ -282,5 +282,36 @@
  "C_flags_different_statement_frac": 1.0,
  "C_D_same_replacement_attr_frac": 0.9971,
  "B_D2_same_flagged_statement_frac": 1.0,
- "B_D3_same_flagged_statement_frac": 1.0
+ "B_D3_same_flagged_statement_frac": 1.0,
+ "rank_frequency_vs_B": {
+  "sham_correction": {
+   "n_seeds": 12,
+   "js_divergence_bits_mean": 0.3529,
+   "js_divergence_bits_max": 0.3572,
+   "max_abs_count_diff_max": 7.0,
+   "rank_frequency_pearson_min": 0.2271
+  },
+  "wrong_repair": {
+   "n_seeds": 12,
+   "js_divergence_bits_mean": 0.3516,
+   "js_divergence_bits_max": 0.3573,
+   "max_abs_count_diff_max": 7.0,
+   "rank_frequency_pearson_min": 0.2478
+  },
+  "wrong_repair_sd": {
+   "n_seeds": 6,
+   "js_divergence_bits_mean": 0.2925,
+   "js_divergence_bits_max": 0.2979,
+   "max_abs_count_diff_max": 5.0,
+   "rank_frequency_pearson_min": 0.6576
+  },
+  "wrong_repair_fm": {
+   "n_seeds": 12,
+   "js_divergence_bits_mean": 0.0,
+   "js_divergence_bits_max": 0.0,
+   "max_abs_count_diff_max": 0.0,
+   "rank_frequency_pearson_min": 1.0
+  }
+ },
+ "D3_assignment_unit": "one fixed same-domain wrong attribute per flagged subject (domain, subject); identical across seeds"
 }

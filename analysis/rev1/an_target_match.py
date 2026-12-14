@@ -59,5 +59,30 @@ Bs = [b for b in B if b['seed'] <= 6]; D2 = rows.get('wrong_repair_sd', [])
 if D2: out['B_D2_same_flagged_statement_frac'] = round(float(np.mean([b['k'] == d['k'] and b['quote'] == d['quote'] for b, d in zip(Bs, D2)])), 4)
 D3 = rows.get('wrong_repair_fm', [])
 if D3: out['B_D3_same_flagged_statement_frac'] = round(float(np.mean([b['k'] == d['k'] and b['quote'] == d['quote'] for b, d in zip(B, D3)])), 4)
+
+
+def rank_freq(L, s_):
+    return np.array(sorted(collections.Counter((p['k'], p['quote'], p['fix']) for p in L if p['seed'] == s_).values(), reverse=True), float)
+
+
+def js_bits(p, q):
+    n = max(len(p), len(q)); p = np.pad(p, (0, n - len(p))) / p.sum(); q = np.pad(q, (0, n - len(q))) / q.sum(); m = (p + q) / 2
+    kl = lambda a: float(np.sum(a[a > 0] * np.log2(a[a > 0] / m[a > 0])))
+    return (kl(p) + kl(q)) / 2
+
+
+out['rank_frequency_vs_B'] = {}
+for arm in ('sham_correction', 'wrong_repair', 'wrong_repair_sd', 'wrong_repair_fm'):
+    L = rows.get(arm, [])
+    sh = sorted({p['seed'] for p in L} & {p['seed'] for p in B})
+    if not sh: continue
+    res = []
+    for s_ in sh:
+        fb, fa = rank_freq(B, s_), rank_freq(L, s_); n = max(len(fb), len(fa))
+        res.append((js_bits(fb, fa), float(np.max(np.abs(np.pad(fb, (0, n - len(fb))) - np.pad(fa, (0, n - len(fa)))))), float(np.corrcoef(np.pad(fb, (0, n - len(fb))), np.pad(fa, (0, n - len(fa))))[0, 1])))
+    r = np.array(res)
+    out['rank_frequency_vs_B'][arm] = {'n_seeds': len(sh), 'js_divergence_bits_mean': round(float(r[:, 0].mean()), 4), 'js_divergence_bits_max': round(float(r[:, 0].max()), 4),
+                                       'max_abs_count_diff_max': round(float(r[:, 1].max()), 1), 'rank_frequency_pearson_min': round(float(r[:, 2].min()), 4)}
+if D3: out['D3_assignment_unit'] = 'one fixed same-domain wrong attribute per flagged subject (domain, subject); identical across seeds'
 json.dump(out, open('results/rev1/sft_audit/target_matching.json', 'w'), indent=1)
 print(json.dumps(out, indent=1)[:3000])

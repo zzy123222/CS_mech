@@ -1,6 +1,16 @@
 {
  "n_pairs": 600,
  "features": "bag of token-ID unigrams and bigrams (Qwen3 tokenizer, prompt text) plus token count and number-token count; logistic regression; pair-grouped 5-fold CV",
+ "implementation": {
+  "tokenizer": "Qwen/Qwen3-4B (same tokenizer as the model), add_special_tokens=False",
+  "input": "rendered prompt text only, without chat template; no truncation",
+  "vocabulary": "token-ID unigrams and bigrams fitted on the training folds only (min_df = 2), raw counts (no TF-IDF)",
+  "extra_features": "total token count and number-token count (divided by 100)",
+  "classifier": "L2-regularized logistic regression, C = 1.0, lbfgs, no class weighting (classes balanced by design: one error and one control per pair)",
+  "cv": "GroupKFold(5) by trajectory pair",
+  "ci": "2,000 bootstrap resamples of pairs (percentile)",
+  "threshold_metrics": "decision function > 0 on out-of-fold scores"
+ },
  "error_vs_clean": [
   0.691,
   0.667,
@@ -28,5 +38,38 @@
   0.819,
   0.856
  ],
- "n_vmatch_pairs": 597
+ "n_vmatch_pairs": 597,
+ "n_vmatch_inrange_pairs": 168,
+ "error_vs_value_matched_inrange_trained": [
+  0.552,
+  0.516,
+  0.589
+ ],
+ "error_vs_value_matched_inrange_transfer": [
+  0.502,
+  0.49,
+  0.516
+ ],
+ "threshold_metrics": {
+  "all": {
+   "balanced_accuracy": 0.638,
+   "sensitivity": 0.485,
+   "specificity": 0.792
+  },
+  "offset": {
+   "balanced_accuracy": 0.515,
+   "sensitivity": 0.52,
+   "specificity": 0.51
+  },
+  "sign": {
+   "balanced_accuracy": 1.0,
+   "sensitivity": 1.0,
+   "specificity": 1.0
+  },
+  "carry": {
+   "balanced_accuracy": 0.532,
+   "sensitivity": 0.49,
+   "specificity": 0.575
+  }
+ }
 }
