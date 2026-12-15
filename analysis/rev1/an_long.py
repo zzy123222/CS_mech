@@ -69,7 +69,7 @@ def contrast(sl, a, b, n=4000, seed=0):
     tot = len(idx); cnt = int((np.abs(ma - mb) >= abs(obs) - 1e-12).sum())
     pval = cnt / tot if method == 'exact' else (cnt + 1) / (tot + 1)
     res = {'diff': round(float(obs), 4), 'boot_ci': [round(float(np.percentile(bs, 2.5)), 4), round(float(np.percentile(bs, 97.5)), 4)],
-           'perm_p_two_sided': round(pval, 4), 'n_perm': tot, 'perm_method': method, 'welch_p': round(float(stats.ttest_ind(va, vb, equal_var=False).pvalue), 4), 'n': [len(va), len(vb)]}
+           'perm_p_two_sided': (round(pval, 4) if pval >= 1e-4 else float(f'{pval:.3g}')), 'n_perm': tot, 'perm_count': cnt, 'perm_method': method, 'welch_p': round(float(stats.ttest_ind(va, vb, equal_var=False).pvalue), 4), 'n': [len(va), len(vb)]}
     common = sorted(set(xa) & set(xb))
     if len(common) >= 3:
         dd = np.array([xa[s] - xb[s] for s in common])

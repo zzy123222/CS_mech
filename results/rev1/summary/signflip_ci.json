@@ -1,0 +1,105 @@
+{
+ "method": "inversion of the exact two-sided seed-paired sign-flip test (all 2^n sign assignments); interval = {delta : p(delta) > 0.05}",
+ "contrasts": {
+  "B-C": {
+   "n_pairs": 12,
+   "mean_diff": -0.0161,
+   "signflip_ci": [
+    -0.0276,
+    -0.0044
+   ],
+   "signflip_p": 0.0088,
+   "ci_contains_zero": false
+  },
+  "B-D": {
+   "n_pairs": 12,
+   "mean_diff": 0.0024,
+   "signflip_ci": [
+    -0.0105,
+    0.0151
+   ],
+   "signflip_p": 0.6611,
+   "ci_contains_zero": true
+  },
+  "D-C": {
+   "n_pairs": 12,
+   "mean_diff": -0.0185,
+   "signflip_ci": [
+    -0.0298,
+    -0.0082
+   ],
+   "signflip_p": 0.001,
+   "ci_contains_zero": false
+  },
+  "B-A": {
+   "n_pairs": 12,
+   "mean_diff": -0.0234,
+   "signflip_ci": [
+    -0.0363,
+    -0.0101
+   ],
+   "signflip_p": 0.002,
+   "ci_contains_zero": false
+  },
+  "C-A": {
+   "n_pairs": 12,
+   "mean_diff": -0.0072,
+   "signflip_ci": [
+    -0.0144,
+    -0.0004
+   ],
+   "signflip_p": 0.0371,
+   "ci_contains_zero": false
+  },
+  "D-A": {
+   "n_pairs": 12,
+   "mean_diff": -0.0258,
+   "signflip_ci": [
+    -0.0366,
+    -0.0152
+   ],
+   "signflip_p": 0.001,
+   "ci_contains_zero": false
+  },
+  "B-D2": {
+   "n_pairs": 6,
+   "mean_diff": 0.0072,
+   "signflip_ci": [
+    -0.0117,
+    0.0314
+   ],
+   "signflip_p": 0.3438,
+   "ci_contains_zero": true
+  },
+  "D2-C": {
+   "n_pairs": 6,
+   "mean_diff": -0.0287,
+   "signflip_ci": [
+    -0.0521,
+    0.0057
+   ],
+   "signflip_p": 0.0625,
+   "ci_contains_zero": true
+  },
+  "B-D3": {
+   "n_pairs": 12,
+   "mean_diff": 0.0138,
+   "signflip_ci": [
+    -0.0003,
+    0.0285
+   ],
+   "signflip_p": 0.0527,
+   "ci_contains_zero": true
+  },
+  "D3-C": {
+   "n_pairs": 12,
+   "mean_diff": -0.0299,
+   "signflip_ci": [
+    -0.0427,
+    -0.0168
+   ],
+   "signflip_p": 0.0015,
+   "ci_contains_zero": false
+  }
+ }
+}
