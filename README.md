@@ -4,7 +4,7 @@ Code, data and result tables for the paper
 
 **Competing evidence converges on a single grouped-query attention key–value group that mediates answer selection in a language model** (revised manuscript, Neurocomputing NEUCOM-D-26-26296)
 
-The current revision code is tagged `v2.11-revision`; the analyses added in the revision are in `analysis/rev1/` and their commands are listed in the section *Revision* below. The original submission (working title *A grouped-query attention circuit for evidence arbitration in a language model*) is tagged `v1.0-submission`; its figures (Figs. 1–9) are drawn by `analysis/make_figures.py`.
+The current revision code is tagged `v2.12-revision`; the analyses added in the revision are in `analysis/rev1/` and their commands are listed in the section *Revision* below. The original submission (working title *A grouped-query attention circuit for evidence arbitration in a language model*) is tagged `v1.0-submission`; its figures (Figs. 1–9) are drawn by `analysis/make_figures.py`.
 
 The repository contains the task generators, causal-intervention library, experiment runners, controlled post-training pipeline, the analysis scripts that produce every number in the manuscript, and the script that draws all figures from the stored results.
 
@@ -77,7 +77,7 @@ The analysis scripts write `results/p0/*_results.json` and `*_summary.json`; `ma
 
 Arbitration and post-training experiments use bfloat16; the verification interventions in Section 4.6 use float32.
 
-## Revision (tags `v2.0-revision` to `v2.11-revision`)
+## Revision (tags `v2.0-revision` to `v2.12-revision`)
 
 The revision adds the analyses requested by the reviewers.
 
@@ -95,7 +95,8 @@ The revision adds the analyses requested by the reviewers.
 | `v2.8-revision` | `9a23d83` | seventh round: Monte Carlo permutation p values kept at full precision (`an_long.py`); sign-flip test-inversion intervals (`an_signflip_ci.py`); per-dataset head-interaction and condition-specificity sheets in `Supplementary_data.xlsx` (`make_supp.py`); graphical abstract wording |
 | `v2.9-revision` | `aae8bdf` | eighth round: damage of all 15 head subsets and pairwise interactions, model revisions and competence-sensitivity sheets in `Supplementary_data.xlsx` (`make_supp.py`); sensitivity of the competence–reliance association (`an_lora_split.py`); Fig. 11e legend and Fig. 12 column label |
 | `v2.10-revision` | `f47d52b` | ninth round: exact (unrounded) sign-flip p values and Holm adjustment (`an_long.py`, `an_signflip_ci.py`); slope sensitivity analyses and CHECK rates (`an_slope_sens.py`); behavioral margin by error type (`an_behav_type.py`); Qwen3-8B side-by-side, slope-sensitivity, CHECK-rate and behavior-by-type sheets (`make_supp.py`); Fig. 9c label, Fig. 12 cells, graphical-abstract title, Fig. B.1 legend |
-| `v2.11-revision` | tagged commit | final round: same-sample behavioral AUC on the 168 in-range value-matched pairs (`an_behav_type.py`); signed Shapley values in Fig. B.1 (`fig_rev1.py`); graphical-abstract and Fig. 12 wording (`make_figures_rev.py`); workbook notes (`make_supp.py`) |
+| `v2.11-revision` | `84cce10` | tenth round: same-sample behavioral AUC on the 168 in-range value-matched pairs (`an_behav_type.py`); signed Shapley values in Fig. B.1 (`fig_rev1.py`); graphical-abstract and Fig. 12 wording (`make_figures_rev.py`); workbook notes (`make_supp.py`) |
+| `v2.12-revision` | tagged commit | final round: figure labels only (Fig. B.3b title, Fig. B.4 without a repeated panel title, graphical-abstract behavior bullet) and workbook notes; no change to any analysis or reported number |
 
 The tagged commit of each version is shown on the GitHub tags page. In the code and in `Supplementary_data.xlsx` source files, arms D′ and D″ are called D2 (`wrong_repair_sd`) and D3 (`wrong_repair_fm`). All new scripts are in `analysis/rev1/`; results are in `results/rev1/` (summaries in `results/rev1/summary/`, figures in `results/rev1/figures/` and `results/rev1/ms_figures/`).
 

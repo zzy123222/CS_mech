@@ -409,7 +409,7 @@ ax.add_patch(FancyArrowPatch((x0 + 0.27, 0.78), (x0 + 0.27, 0.6), arrowstyle='->
 ax.text(x0 + 0.02, 0.515, 'two components contribute with\nopposite signs to the error component', fontsize=5.3, color='#444444', va='top')
 BUL = [(0.012, ['ablation removes 68% of the rule-only margin', 'patch: 99% of block gain, 59% of full gap', 'used whenever rule evidence decides', '3 datasets in Qwen3-4B; also Qwen3-8B']),
        (0.342, ['present in the base model (raw format)', 'engaged in chat by step 50 (first checkpoint)', 'in all four tested training arms', 'reliance co-varies with competence']),
-       (0.672, ['probes detect offset/carry errors', '  beyond surface and token cues', 'behavioral policy draws on surface cues', 'L22 recruited faster when training', '  targets locate the actual error'])]
+       (0.672, ['probes detect offset/carry errors', '  beyond surface and token cues', 'behavior discriminates sign errors best', 'L22 recruited faster when training', '  targets locate the actual error'])]
 for x0, lines in BUL:
     step = 0.07 if len(lines) <= 4 else 0.063
     for i, t in enumerate(lines): ax.text(x0 + 0.018, 0.33 - i * step, ('   ' + t.strip()) if t.startswith('  ') else ('• ' + t), fontsize=6.0)

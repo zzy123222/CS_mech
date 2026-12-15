@@ -297,7 +297,7 @@ def fig_probe(name):
         v = [P[m][k] for m, _ in mods]
         ax[1].bar(np.arange(4) + (j - 1.5) * 0.2, [x[0] for x in v], 0.2, label=lab, yerr=np.array([[x[0] - x[1] for x in v], [x[2] - x[0] for x in v]]), capsize=1.5, error_kw={'lw': 0.6})
     bc = P['behavior_C_auc']
-    ax[1].set_xticks(range(4)); ax[1].set_xticklabels([m[1] for m in mods]); ax[1].set_ylim(0.4, 1.0); ax[1].axhline(0.5, color='k', lw=0.5); ax[1].set_ylabel('AUC'); ax[1].set_title(f"Controls (behaviour: {bc['error_vs_clean'][0]:.2f} vs {bc['error_vs_vmatch_inrange'][0]:.2f})"); ax[1].legend(fontsize=6, frameon=False)
+    ax[1].set_xticks(range(4)); ax[1].set_xticklabels([m[1] for m in mods]); ax[1].set_ylim(0.4, 1.0); ax[1].axhline(0.5, color='k', lw=0.5); ax[1].set_ylabel('AUC'); ax[1].set_title('Probe controls'); ax[1].legend(fontsize=6, frameon=False)
     ks = [('orig_error_vs_clean', 'Original'), ('template_transfer_T1', 'T1'), ('template_transfer_T2', 'T2'), ('template_transfer_T3', 'T3')]
     for j, (k, lab) in enumerate(ks):
         v = [P[m][k] for m, _ in mods]
@@ -319,6 +319,6 @@ if __name__ == '__main__':
         fig_cond('inst_chat_s1', 'FigR1_condition_specificity_inst', 'Qwen3-4B, chat format (n = 96 held-out groups)')
         fig_cond('base_raw_s1', 'FigR1b_condition_specificity_base', 'Qwen3-4B-Base, raw format (n = 96 held-out groups)')
         fig_mech('inst_chat_s1', 'FigR2_selection_mechanism_inst', 'Qwen3-4B, chat format')
-        fig_mech('base_raw_s1', 'FigR2b_selection_mechanism_base', 'Qwen3-4B-Base, raw format', letters='defg')
+        fig_mech('base_raw_s1', 'FigR2b_selection_mechanism_base', '', letters='defg')
         fig_subsets('FigR3_head_interactions')
     print('ok')
