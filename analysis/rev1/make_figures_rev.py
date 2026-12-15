@@ -347,11 +347,11 @@ LEV = {'S': ('#2B8C5A', 'Supported'), 'P': ('#A8D5B5', 'Partial'), 'N': ('#E9B3A
 rows = ['L24 attn., key-value\ngroup 7 (heads 28–31)', 'L24 attn.,\nother 28 heads', 'L22 MLP', 'L25 attention', 'L20 residual']
 cols = ['Decodable', 'Sufficient', 'Necessary', 'Condition-\nspecific', 'Shared across\ntasks', 'Changed by\nfine-tuning']
 cells9 = [
-    [('P', 'contrast readable\nafter L24 (logit\nlens on residual)'), ('S', 'group patch: 99%\nof block gain;\nkey patch 79–87%'), ('S', 'group: 65–70%\nof margin;\nkeys: 66–69%'), ('N', 'not conflict-\nspecific: R-only\ndamage = conflict'), ('S', 'retrieval; also\nQwen3-8B'), ('P', 'engaged in chat\nwithin 50 steps\nin all four arms')],
+    [('P', 'contrast readable\nafter L24 (logit\nlens on residual)'), ('S', 'group patch: 99%\nof block gain\n(59% of full gap)'), ('S', 'group: 65–70%\nof margin;\nkeys: 66–69%'), ('N', 'not conflict-\nspecific: R-only\ndamage = conflict'), ('S', 'retrieval; also\nQwen3-8B'), ('P', 'engaged in chat\nby step 50 in\nall four arms')],
     [('U', '–'), ('N', '2% of whole-\nblock patch'), ('N', '−1% of\nrule margin'), ('U', '–'), ('N', 'no retrieval\ndamage'), ('U', '–')],
     [('P', f'probe AUC {ref["probe_lr_auc_L22mlp"]:.2f}\n(base {base0["probe_lr_auc_L22mlp"]:.2f}); partly\nsurface cues'), ('P', 'moves 28–49%\nof error gap'), ('P', 'error − clean\n−0.44 nats'), ('S', 'clean effect\n≈ 0'), ('U', '–'), ('S', 'steeper in B, D\nthan in C (targets\nlocate the error)')],
     [('P', f'probe AUC {ref["probe_lr_auc_L25attn"]:.2f}'), ('P', 'moves 38–50% of\ngap (opposite sign)'), ('P', 'error − clean\n+0.60 nats'), ('X', 'ablation: specific\nsteering: mostly\ncriterion'), ('U', '–'), ('N', 'steering effect\nunchanged')],
-    [('P', f'probe AUC {ref["probe_lr_auc_L20"]:.2f}'), ('N', 'patch moves\n≤ 14% of gap'), ('X', 'ablation: no effect\non C; projection\nremoval: small'), ('P', 'specific on E,\nsmall relative\nto E gap'), ('U', '–'), ('N', 'small; precision-\nsensitive')]]
+    [('P', f'probe AUC {ref["probe_lr_auc_L20"]:.2f}'), ('N', 'patch moves\n≤ 14% of gap'), ('X', 'ablation: ≈ 0\non C; projection\nremoval: small'), ('P', 'specific on E,\nsmall relative\nto E gap'), ('U', '–'), ('N', 'small; precision-\nsensitive')]]
 fig, ax = plt.subplots(figsize=(W, 2.9))
 for i, row in enumerate(cells9):
     for j, (lv, txt) in enumerate(row):
@@ -387,7 +387,7 @@ ax.text(x0 + 0.238, 0.725, 'heads 28–31', fontsize=5.2, ha='center', color=VER
 for k, w in zip(range(4), (0.3, 0.9, 1.6, 0.3)):
     ax.add_patch(FancyArrowPatch((x0 + 0.212, 0.675), (x0 + 0.163, 0.745 - k * 0.06), arrowstyle='-', lw=w, color=VERM if k == 2 else (ORANGE if k == 1 else '#BBBBBB')))
 ax.add_patch(FancyArrowPatch((x0 + 0.25, 0.635), (x0 + 0.25, 0.57), arrowstyle='->', mutation_scale=5, lw=0.7, color=BLACK)); ax.text(x0 + 0.25, 0.545, 'answer', fontsize=5.4, ha='center')
-ax.text(x0 + 0.02, 0.515, 'rule and cue evidence mark option keys;\nthe heads select among marked options', fontsize=5.3, color='#444444', va='top')
+ax.text(x0 + 0.02, 0.515, 'evidence marks option and later keys;\nthe heads contribute to selection', fontsize=5.3, color='#444444', va='top')
 LORA_T = pd.read_csv('results/rev1/summary/lora_arb_table.csv')
 ch = LORA_T[(LORA_T.fmt == 'chat')]
 sub = fig.add_axes([0.342 + 0.05, 0.50, 0.235, 0.30])
@@ -407,8 +407,8 @@ ax.add_patch(Rectangle((x0 + 0.03, 0.76), 0.06, 0.05, fc=GREEN, lw=0)); ax.text(
 ax.add_patch(FancyArrowPatch((x0 + 0.19, 0.6), (x0 + 0.19, 0.78), arrowstyle='->', mutation_scale=6, lw=1.0, color=GREEN)); ax.text(x0 + 0.205, 0.69, 'L22 MLP (+)', fontsize=5.4, color=GREEN, va='center')
 ax.add_patch(FancyArrowPatch((x0 + 0.27, 0.78), (x0 + 0.27, 0.6), arrowstyle='->', mutation_scale=6, lw=1.0, color=PURPLE)); ax.text(x0 + 0.265, 0.56, 'L25 attn. (−)', fontsize=5.4, color=PURPLE, ha='center')
 ax.text(x0 + 0.02, 0.515, 'two components contribute with\nopposite signs to the error component', fontsize=5.3, color='#444444', va='top')
-BUL = [(0.012, ['ablation removes 68% of the rule margin', 'patching recovers 99% of the block gain', 'used whenever rule evidence decides', '3 datasets in Qwen3-4B; also Qwen3-8B']),
-       (0.342, ['present in the base model (raw format)', 'engaged in chat within 50 LoRA steps', 'in all four tested training arms', 'reliance co-varies with competence']),
+BUL = [(0.012, ['ablation removes 68% of the rule-only margin', 'patch: 99% of block gain, 59% of full gap', 'used whenever rule evidence decides', '3 datasets in Qwen3-4B; also Qwen3-8B']),
+       (0.342, ['present in the base model (raw format)', 'engaged in chat by step 50 (first checkpoint)', 'in all four tested training arms', 'reliance co-varies with competence']),
        (0.672, ['probes detect offset/carry errors', '  beyond surface and token cues', 'behavioral policy draws on surface cues', 'L22 recruited faster when training', '  targets locate the actual error'])]
 for x0, lines in BUL:
     step = 0.07 if len(lines) <= 4 else 0.063

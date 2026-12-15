@@ -112,12 +112,17 @@ def fig_subsets(name):
         ax[i].bar(x - w, [sub[k]['sum_singles'] for k in keys], w, color='#bdc3c7', label='Sum of single-head damages')
         ax[i].bar(x, [sub[k]['full_group'] for k in keys], w, color='#34495e', label='Joint ablation of H28–H31',
                   yerr=np.array([[sub[k]['full_group'] - sub[k]['full_group_ci'][1] for k in keys], [sub[k]['full_group_ci'][2] - sub[k]['full_group'] for k in keys]]), capsize=2, error_kw={'lw': 0.6})
-        bottom = np.zeros(len(keys))
+        pos_b, neg_b, net = np.zeros(len(keys)), np.zeros(len(keys)), np.zeros(len(keys))
         hc = {'29': '#7b241c', '31': '#cb4335', '28': '#f1948a', '30': '#fadbd8'}
         for h in ('29', '31', '28', '30'):
-            v = np.array([sub[k]['shapley'][h] for k in keys]); ax[i].bar(x + w, v, w, bottom=bottom, color=hc[h], label=f'Shapley H{h}' if i == 0 else None); bottom += v
+            v = np.array([sub[k]['shapley'][h] for k in keys]); vp, vn = np.clip(v, 0, None), np.clip(v, None, 0)
+            ax[i].bar(x + w, vp, w, bottom=pos_b, color=hc[h], edgecolor='white', linewidth=0.3, label=f'Shapley H{h}' if i == 0 else None)
+            ax[i].bar(x + w, vn, w, bottom=neg_b, color=hc[h], edgecolor='white', linewidth=0.3)
+            pos_b += vp; neg_b += vn; net += v
+        ax[i].scatter(x + w, net, marker='_', s=90, linewidths=1.6, color='k', zorder=5, label='Net Shapley sum (= joint)' if i == 0 else None)
+        ax[i].axhline(0, color='k', lw=0.6)
         ax[i].set_xticks(x); ax[i].set_xticklabels(lab, rotation=15); ax[i].set_ylabel('Damage / mean R-only margin'); ax[i].set_title(ttl)
-    _h, _l = ax[0].get_legend_handles_labels(); fig.legend(_h, _l, fontsize=6.5, frameon=False, loc='upper center', ncol=6, bbox_to_anchor=(0.5, 1.0))
+    _h, _l = ax[0].get_legend_handles_labels(); fig.legend(_h, _l, fontsize=6.5, frameon=False, loc='upper center', ncol=7, bbox_to_anchor=(0.5, 1.0))
     for i, l in enumerate('ab'): tag_(ax[i], l)
     fig.tight_layout(rect=[0, 0, 1, 0.9]); save(fig, name)
 

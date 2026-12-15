@@ -30,5 +30,29 @@
    0.644,
    0.723
   ]
+ },
+ "inrange_same_sample": {
+  "n_pairs": 168,
+  "n_by_type": {
+   "offset": 105,
+   "carry": 61,
+   "sign": 2
+  },
+  "auc_error_vs_original_clean": [
+   0.576,
+   0.538,
+   0.616
+  ],
+  "auc_error_vs_value_matched": [
+   0.579,
+   0.549,
+   0.611
+  ],
+  "difference": [
+   -0.003,
+   -0.039,
+   0.033
+  ],
+  "bootstrap": "5,000 joint resamples of the 168 pair IDs (same indices for both AUCs); ties count 0.5"
  }
 }
