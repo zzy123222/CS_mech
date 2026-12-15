@@ -75,7 +75,7 @@ def contrast(sl, a, b, n=4000, seed=0):
         dd = np.array([xa[s] - xb[s] for s in common])
         flips = [np.mean(dd * np.array(sg)) for sg in itertools.product([1, -1], repeat=len(dd))]
         pb = [dd[r.integers(0, len(dd), len(dd))].mean() for _ in range(n)]
-        res['paired'] = {'seeds': common, 'mean_diff': round(float(dd.mean()), 4), 'signflip_p': round(float(np.mean(np.abs(flips) >= abs(dd.mean()) - 1e-12)), 4),
+        res['paired'] = {'seeds': common, 'mean_diff': round(float(dd.mean()), 4), 'signflip_p': float(np.mean(np.abs(flips) >= abs(dd.mean()) - 1e-12)),
                          'paired_boot_ci': [round(float(np.percentile(pb, 2.5)), 4), round(float(np.percentile(pb, 97.5)), 4)], 'n_sign_assignments': 2 ** len(dd),
                          'paired_t_p': round(float(stats.ttest_1samp(dd, 0).pvalue), 4), 'n_positive': int((dd > 0).sum()), 'n_negative': int((dd < 0).sum())}
     return res

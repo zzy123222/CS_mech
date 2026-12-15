@@ -4989,7 +4989,7 @@
        12
       ],
       "mean_diff": 0.0234,
-      "signflip_p": 0.002,
+      "signflip_p": 0.001953125,
       "paired_boot_ci": [
        0.0126,
        0.0341
@@ -5031,7 +5031,7 @@
        12
       ],
       "mean_diff": 0.0073,
-      "signflip_p": 0.0371,
+      "signflip_p": 0.037109375,
       "paired_boot_ci": [
        0.0015,
        0.0134
@@ -5073,7 +5073,7 @@
        12
       ],
       "mean_diff": 0.0258,
-      "signflip_p": 0.001,
+      "signflip_p": 0.0009765625,
       "paired_boot_ci": [
        0.0166,
        0.0356
@@ -5109,7 +5109,7 @@
        6
       ],
       "mean_diff": 0.0394,
-      "signflip_p": 0.0312,
+      "signflip_p": 0.03125,
       "paired_boot_ci": [
        0.0246,
        0.0578
@@ -5151,7 +5151,7 @@
        12
       ],
       "mean_diff": 0.0372,
-      "signflip_p": 0.001,
+      "signflip_p": 0.0009765625,
       "paired_boot_ci": [
        0.0242,
        0.0501
@@ -5193,7 +5193,7 @@
        12
       ],
       "mean_diff": -0.0234,
-      "signflip_p": 0.002,
+      "signflip_p": 0.001953125,
       "paired_boot_ci": [
        -0.0341,
        -0.0126
@@ -5235,7 +5235,7 @@
        12
       ],
       "mean_diff": -0.0161,
-      "signflip_p": 0.0088,
+      "signflip_p": 0.0087890625,
       "paired_boot_ci": [
        -0.026,
        -0.0067
@@ -5277,7 +5277,7 @@
        12
       ],
       "mean_diff": 0.0024,
-      "signflip_p": 0.6611,
+      "signflip_p": 0.6611328125,
       "paired_boot_ci": [
        -0.0085,
        0.0133
@@ -5313,7 +5313,7 @@
        6
       ],
       "mean_diff": 0.0072,
-      "signflip_p": 0.3438,
+      "signflip_p": 0.34375,
       "paired_boot_ci": [
        -0.0037,
        0.0192
@@ -5355,7 +5355,7 @@
        12
       ],
       "mean_diff": 0.0138,
-      "signflip_p": 0.0527,
+      "signflip_p": 0.052734375,
       "paired_boot_ci": [
        0.0019,
        0.0269
@@ -5397,7 +5397,7 @@
        12
       ],
       "mean_diff": -0.0073,
-      "signflip_p": 0.0371,
+      "signflip_p": 0.037109375,
       "paired_boot_ci": [
        -0.0134,
        -0.0015
@@ -5439,7 +5439,7 @@
        12
       ],
       "mean_diff": 0.0185,
-      "signflip_p": 0.001,
+      "signflip_p": 0.0009765625,
       "paired_boot_ci": [
        0.0103,
        0.0283
@@ -5517,7 +5517,7 @@
        12
       ],
       "mean_diff": 0.0299,
-      "signflip_p": 0.0015,
+      "signflip_p": 0.00146484375,
       "paired_boot_ci": [
        0.0191,
        0.0409
@@ -5559,7 +5559,7 @@
        12
       ],
       "mean_diff": -0.0258,
-      "signflip_p": 0.001,
+      "signflip_p": 0.0009765625,
       "paired_boot_ci": [
        -0.0356,
        -0.0166
@@ -5601,7 +5601,7 @@
        12
       ],
       "mean_diff": -0.0185,
-      "signflip_p": 0.001,
+      "signflip_p": 0.0009765625,
       "paired_boot_ci": [
        -0.0283,
        -0.0103
@@ -5637,7 +5637,7 @@
        6
       ],
       "mean_diff": 0.0112,
-      "signflip_p": 0.3438,
+      "signflip_p": 0.34375,
       "paired_boot_ci": [
        -0.008,
        0.029
@@ -5679,7 +5679,7 @@
        12
       ],
       "mean_diff": 0.0114,
-      "signflip_p": 0.0972,
+      "signflip_p": 0.09716796875,
       "paired_boot_ci": [
        0.0006,
        0.0226
@@ -5715,7 +5715,7 @@
        6
       ],
       "mean_diff": -0.0394,
-      "signflip_p": 0.0312,
+      "signflip_p": 0.03125,
       "paired_boot_ci": [
        -0.0578,
        -0.0246
@@ -5829,7 +5829,7 @@
        12
       ],
       "mean_diff": -0.0372,
-      "signflip_p": 0.001,
+      "signflip_p": 0.0009765625,
       "paired_boot_ci": [
        -0.0501,
        -0.0242
@@ -5871,7 +5871,7 @@
        12
       ],
       "mean_diff": -0.0299,
-      "signflip_p": 0.0015,
+      "signflip_p": 0.00146484375,
       "paired_boot_ci": [
        -0.0409,
        -0.0191
@@ -5915,7 +5915,7 @@
        12
       ],
       "mean_diff": 0.3358,
-      "signflip_p": 0.0005,
+      "signflip_p": 0.00048828125,
       "paired_boot_ci": [
        0.21,
        0.4926
@@ -5957,7 +5957,7 @@
        12
       ],
       "mean_diff": 0.219,
-      "signflip_p": 0.0034,
+      "signflip_p": 0.00341796875,
       "paired_boot_ci": [
        0.1017,
        0.3438
@@ -5999,7 +5999,7 @@
        12
       ],
       "mean_diff": 0.3704,
-      "signflip_p": 0.0049,
+      "signflip_p": 0.0048828125,
       "paired_boot_ci": [
        0.1728,
        0.5864
@@ -6077,7 +6077,7 @@
        12
       ],
       "mean_diff": 0.4092,
-      "signflip_p": 0.0005,
+      "signflip_p": 0.00048828125,
       "paired_boot_ci": [
        0.2541,
        0.596
@@ -6119,7 +6119,7 @@
        12
       ],
       "mean_diff": -0.3358,
-      "signflip_p": 0.0005,
+      "signflip_p": 0.00048828125,
       "paired_boot_ci": [
        -0.4926,
        -0.21
@@ -6161,7 +6161,7 @@
        12
       ],
       "mean_diff": -0.1168,
-      "signflip_p": 0.0669,
+      "signflip_p": 0.06689453125,
       "paired_boot_ci": [
        -0.2247,
        -0.0123
@@ -6203,7 +6203,7 @@
        12
       ],
       "mean_diff": 0.0346,
-      "signflip_p": 0.7188,
+      "signflip_p": 0.71875,
       "paired_boot_ci": [
        -0.1331,
        0.2102
@@ -6239,7 +6239,7 @@
        6
       ],
       "mean_diff": -0.1851,
-      "signflip_p": 0.2188,
+      "signflip_p": 0.21875,
       "paired_boot_ci": [
        -0.3954,
        0.03
@@ -6281,7 +6281,7 @@
        12
       ],
       "mean_diff": 0.0734,
-      "signflip_p": 0.5146,
+      "signflip_p": 0.5146484375,
       "paired_boot_ci": [
        -0.1377,
        0.2812
@@ -6323,7 +6323,7 @@
        12
       ],
       "mean_diff": -0.219,
-      "signflip_p": 0.0034,
+      "signflip_p": 0.00341796875,
       "paired_boot_ci": [
        -0.3438,
        -0.1017
@@ -6365,7 +6365,7 @@
        12
       ],
       "mean_diff": 0.1514,
-      "signflip_p": 0.1812,
+      "signflip_p": 0.18115234375,
       "paired_boot_ci": [
        -0.0343,
        0.3522
@@ -6401,7 +6401,7 @@
        6
       ],
       "mean_diff": 0.0505,
-      "signflip_p": 0.7188,
+      "signflip_p": 0.71875,
       "paired_boot_ci": [
        -0.0972,
        0.2318
@@ -6443,7 +6443,7 @@
        12
       ],
       "mean_diff": 0.1902,
-      "signflip_p": 0.0889,
+      "signflip_p": 0.0888671875,
       "paired_boot_ci": [
        0.0064,
        0.3964
@@ -6485,7 +6485,7 @@
        12
       ],
       "mean_diff": -0.3704,
-      "signflip_p": 0.0049,
+      "signflip_p": 0.0048828125,
       "paired_boot_ci": [
        -0.5864,
        -0.1728
@@ -6527,7 +6527,7 @@
        12
       ],
       "mean_diff": -0.1514,
-      "signflip_p": 0.1812,
+      "signflip_p": 0.18115234375,
       "paired_boot_ci": [
        -0.3522,
        0.0343
@@ -6563,7 +6563,7 @@
        6
       ],
       "mean_diff": -0.1832,
-      "signflip_p": 0.3438,
+      "signflip_p": 0.34375,
       "paired_boot_ci": [
        -0.511,
        0.0657
@@ -6605,7 +6605,7 @@
        12
       ],
       "mean_diff": 0.0388,
-      "signflip_p": 0.707,
+      "signflip_p": 0.70703125,
       "paired_boot_ci": [
        -0.1507,
        0.2296
@@ -6677,7 +6677,7 @@
        6
       ],
       "mean_diff": -0.0505,
-      "signflip_p": 0.7188,
+      "signflip_p": 0.71875,
       "paired_boot_ci": [
        -0.2318,
        0.0972
@@ -6755,7 +6755,7 @@
        12
       ],
       "mean_diff": -0.4092,
-      "signflip_p": 0.0005,
+      "signflip_p": 0.00048828125,
       "paired_boot_ci": [
        -0.596,
        -0.2541
@@ -6797,7 +6797,7 @@
        12
       ],
       "mean_diff": -0.1902,
-      "signflip_p": 0.0889,
+      "signflip_p": 0.0888671875,
       "paired_boot_ci": [
        -0.3964,
        -0.0064
@@ -6866,7 +6866,7 @@
        12
       ],
       "mean_diff": -0.0362,
-      "signflip_p": 0.001,
+      "signflip_p": 0.0009765625,
       "paired_boot_ci": [
        -0.0497,
        -0.0237
@@ -6908,7 +6908,7 @@
        12
       ],
       "mean_diff": -0.0317,
-      "signflip_p": 0.002,
+      "signflip_p": 0.001953125,
       "paired_boot_ci": [
        -0.0478,
        -0.0164
@@ -6950,7 +6950,7 @@
        12
       ],
       "mean_diff": -0.0286,
-      "signflip_p": 0.0034,
+      "signflip_p": 0.00341796875,
       "paired_boot_ci": [
        -0.0431,
        -0.0144
@@ -6986,7 +6986,7 @@
        6
       ],
       "mean_diff": -0.0163,
-      "signflip_p": 0.1562,
+      "signflip_p": 0.15625,
       "paired_boot_ci": [
        -0.0304,
        -0.0023
@@ -7028,7 +7028,7 @@
        12
       ],
       "mean_diff": -0.0311,
-      "signflip_p": 0.0005,
+      "signflip_p": 0.00048828125,
       "paired_boot_ci": [
        -0.0416,
        -0.0212
@@ -7070,7 +7070,7 @@
        12
       ],
       "mean_diff": 0.0362,
-      "signflip_p": 0.001,
+      "signflip_p": 0.0009765625,
       "paired_boot_ci": [
        0.0237,
        0.0497
@@ -7112,7 +7112,7 @@
        12
       ],
       "mean_diff": 0.0045,
-      "signflip_p": 0.3892,
+      "signflip_p": 0.38916015625,
       "paired_boot_ci": [
        -0.0055,
        0.0128
@@ -7154,7 +7154,7 @@
        12
       ],
       "mean_diff": 0.0075,
-      "signflip_p": 0.1958,
+      "signflip_p": 0.19580078125,
       "paired_boot_ci": [
        -0.0027,
        0.0173
@@ -7232,7 +7232,7 @@
        12
       ],
       "mean_diff": 0.0051,
-      "signflip_p": 0.4287,
+      "signflip_p": 0.4287109375,
       "paired_boot_ci": [
        -0.0063,
        0.0167
@@ -7274,7 +7274,7 @@
        12
       ],
       "mean_diff": 0.0317,
-      "signflip_p": 0.002,
+      "signflip_p": 0.001953125,
       "paired_boot_ci": [
        0.0164,
        0.0478
@@ -7316,7 +7316,7 @@
        12
       ],
       "mean_diff": 0.0031,
-      "signflip_p": 0.6973,
+      "signflip_p": 0.697265625,
       "paired_boot_ci": [
        -0.0101,
        0.017
@@ -7352,7 +7352,7 @@
        6
       ],
       "mean_diff": 0.0082,
-      "signflip_p": 0.0938,
+      "signflip_p": 0.09375,
       "paired_boot_ci": [
        0.0005,
        0.014
@@ -7394,7 +7394,7 @@
        12
       ],
       "mean_diff": 0.0007,
-      "signflip_p": 0.9336,
+      "signflip_p": 0.93359375,
       "paired_boot_ci": [
        -0.0137,
        0.0149
@@ -7436,7 +7436,7 @@
        12
       ],
       "mean_diff": 0.0286,
-      "signflip_p": 0.0034,
+      "signflip_p": 0.00341796875,
       "paired_boot_ci": [
        0.0144,
        0.0431
@@ -7478,7 +7478,7 @@
        12
       ],
       "mean_diff": -0.0031,
-      "signflip_p": 0.6973,
+      "signflip_p": 0.697265625,
       "paired_boot_ci": [
        -0.017,
        0.0101
@@ -7514,7 +7514,7 @@
        6
       ],
       "mean_diff": 0.0086,
-      "signflip_p": 0.5312,
+      "signflip_p": 0.53125,
       "paired_boot_ci": [
        -0.0055,
        0.0285
@@ -7556,7 +7556,7 @@
        12
       ],
       "mean_diff": -0.0024,
-      "signflip_p": 0.7266,
+      "signflip_p": 0.7265625,
       "paired_boot_ci": [
        -0.015,
        0.0103
@@ -7592,7 +7592,7 @@
        6
       ],
       "mean_diff": 0.0163,
-      "signflip_p": 0.1562,
+      "signflip_p": 0.15625,
       "paired_boot_ci": [
        0.0023,
        0.0304
@@ -7628,7 +7628,7 @@
        6
       ],
       "mean_diff": -0.0082,
-      "signflip_p": 0.0938,
+      "signflip_p": 0.09375,
       "paired_boot_ci": [
        -0.014,
        -0.0005
@@ -7664,7 +7664,7 @@
        6
       ],
       "mean_diff": -0.0089,
-      "signflip_p": 0.4688,
+      "signflip_p": 0.46875,
       "paired_boot_ci": [
        -0.0291,
        0.0102
@@ -7706,7 +7706,7 @@
        12
       ],
       "mean_diff": 0.0311,
-      "signflip_p": 0.0005,
+      "signflip_p": 0.00048828125,
       "paired_boot_ci": [
        0.0212,
        0.0416
@@ -7748,7 +7748,7 @@
        12
       ],
       "mean_diff": -0.0007,
-      "signflip_p": 0.9336,
+      "signflip_p": 0.93359375,
       "paired_boot_ci": [
        -0.0149,
        0.0137
@@ -7792,7 +7792,7 @@
        12
       ],
       "mean_diff": -0.0003,
-      "signflip_p": 0.9189,
+      "signflip_p": 0.9189453125,
       "paired_boot_ci": [
        -0.0052,
        0.0045
@@ -7834,7 +7834,7 @@
        12
       ],
       "mean_diff": 0.0009,
-      "signflip_p": 0.7695,
+      "signflip_p": 0.76953125,
       "paired_boot_ci": [
        -0.0045,
        0.0065
@@ -7876,7 +7876,7 @@
        12
       ],
       "mean_diff": -0.0043,
-      "signflip_p": 0.1382,
+      "signflip_p": 0.13818359375,
       "paired_boot_ci": [
        -0.0092,
        0.001
@@ -7912,7 +7912,7 @@
        6
       ],
       "mean_diff": -0.0045,
-      "signflip_p": 0.2812,
+      "signflip_p": 0.28125,
       "paired_boot_ci": [
        -0.0101,
        0.0009
@@ -7954,7 +7954,7 @@
        12
       ],
       "mean_diff": -0.0028,
-      "signflip_p": 0.2974,
+      "signflip_p": 0.29736328125,
       "paired_boot_ci": [
        -0.0078,
        0.0022
@@ -7996,7 +7996,7 @@
        12
       ],
       "mean_diff": 0.0003,
-      "signflip_p": 0.9189,
+      "signflip_p": 0.9189453125,
       "paired_boot_ci": [
        -0.0045,
        0.0052
@@ -8038,7 +8038,7 @@
        12
       ],
       "mean_diff": 0.0011,
-      "signflip_p": 0.7417,
+      "signflip_p": 0.74169921875,
       "paired_boot_ci": [
        -0.0054,
        0.0075
@@ -8080,7 +8080,7 @@
        12
       ],
       "mean_diff": -0.004,
-      "signflip_p": 0.2383,
+      "signflip_p": 0.23828125,
       "paired_boot_ci": [
        -0.0103,
        0.0017
@@ -8116,7 +8116,7 @@
        6
       ],
       "mean_diff": 0.0019,
-      "signflip_p": 0.2188,
+      "signflip_p": 0.21875,
       "paired_boot_ci": [
        -0.0006,
        0.0041
@@ -8158,7 +8158,7 @@
        12
       ],
       "mean_diff": -0.0026,
-      "signflip_p": 0.4907,
+      "signflip_p": 0.49072265625,
       "paired_boot_ci": [
        -0.0101,
        0.0035
@@ -8200,7 +8200,7 @@
        12
       ],
       "mean_diff": -0.0009,
-      "signflip_p": 0.7695,
+      "signflip_p": 0.76953125,
       "paired_boot_ci": [
        -0.0065,
        0.0045
@@ -8242,7 +8242,7 @@
        12
       ],
       "mean_diff": -0.0051,
-      "signflip_p": 0.0933,
+      "signflip_p": 0.09326171875,
       "paired_boot_ci": [
        -0.0105,
        0.0001
@@ -8278,7 +8278,7 @@
        6
       ],
       "mean_diff": -0.0047,
-      "signflip_p": 0.1562,
+      "signflip_p": 0.15625,
       "paired_boot_ci": [
        -0.0092,
        -0.0003
@@ -8320,7 +8320,7 @@
        12
       ],
       "mean_diff": -0.0037,
-      "signflip_p": 0.1216,
+      "signflip_p": 0.12158203125,
       "paired_boot_ci": [
        -0.0078,
        0.0004
@@ -8362,7 +8362,7 @@
        12
       ],
       "mean_diff": 0.0043,
-      "signflip_p": 0.1382,
+      "signflip_p": 0.13818359375,
       "paired_boot_ci": [
        -0.001,
        0.0092
@@ -8404,7 +8404,7 @@
        12
       ],
       "mean_diff": 0.0051,
-      "signflip_p": 0.0933,
+      "signflip_p": 0.09326171875,
       "paired_boot_ci": [
        -0.0001,
        0.0105
@@ -8482,7 +8482,7 @@
        12
       ],
       "mean_diff": 0.0014,
-      "signflip_p": 0.5142,
+      "signflip_p": 0.51416015625,
       "paired_boot_ci": [
        -0.0023,
        0.0056
@@ -8518,7 +8518,7 @@
        6
       ],
       "mean_diff": 0.0045,
-      "signflip_p": 0.2812,
+      "signflip_p": 0.28125,
       "paired_boot_ci": [
        -0.0009,
        0.0101
@@ -8554,7 +8554,7 @@
        6
       ],
       "mean_diff": 0.0047,
-      "signflip_p": 0.1562,
+      "signflip_p": 0.15625,
       "paired_boot_ci": [
        0.0003,
        0.0092
@@ -8632,7 +8632,7 @@
        12
       ],
       "mean_diff": 0.0028,
-      "signflip_p": 0.2974,
+      "signflip_p": 0.29736328125,
       "paired_boot_ci": [
        -0.0022,
        0.0078
@@ -8674,7 +8674,7 @@
        12
       ],
       "mean_diff": 0.0037,
-      "signflip_p": 0.1216,
+      "signflip_p": 0.12158203125,
       "paired_boot_ci": [
        -0.0004,
        0.0078
@@ -8718,7 +8718,7 @@
        12
       ],
       "mean_diff": -0.0031,
-      "signflip_p": 0.0122,
+      "signflip_p": 0.01220703125,
       "paired_boot_ci": [
        -0.0049,
        -0.0013
@@ -8760,7 +8760,7 @@
        12
       ],
       "mean_diff": -0.0015,
-      "signflip_p": 0.2041,
+      "signflip_p": 0.2041015625,
       "paired_boot_ci": [
        -0.0035,
        0.0007
@@ -8802,7 +8802,7 @@
        12
       ],
       "mean_diff": -0.0024,
-      "signflip_p": 0.0488,
+      "signflip_p": 0.048828125,
       "paired_boot_ci": [
        -0.0045,
        -0.0004
@@ -8880,7 +8880,7 @@
        12
       ],
       "mean_diff": -0.0035,
-      "signflip_p": 0.0151,
+      "signflip_p": 0.01513671875,
       "paired_boot_ci": [
        -0.0058,
        -0.0015
@@ -8922,7 +8922,7 @@
        12
       ],
       "mean_diff": 0.0031,
-      "signflip_p": 0.0122,
+      "signflip_p": 0.01220703125,
       "paired_boot_ci": [
        0.0013,
        0.0049
@@ -8964,7 +8964,7 @@
        12
       ],
       "mean_diff": 0.0016,
-      "signflip_p": 0.1426,
+      "signflip_p": 0.142578125,
       "paired_boot_ci": [
        -0.0004,
        0.0034
@@ -9006,7 +9006,7 @@
        12
       ],
       "mean_diff": 0.0007,
-      "signflip_p": 0.5078,
+      "signflip_p": 0.5078125,
       "paired_boot_ci": [
        -0.0012,
        0.0028
@@ -9042,7 +9042,7 @@
        6
       ],
       "mean_diff": -0.0005,
-      "signflip_p": 0.2812,
+      "signflip_p": 0.28125,
       "paired_boot_ci": [
        -0.0012,
        0.0004
@@ -9084,7 +9084,7 @@
        12
       ],
       "mean_diff": -0.0004,
-      "signflip_p": 0.6758,
+      "signflip_p": 0.67578125,
       "paired_boot_ci": [
        -0.0021,
        0.0015
@@ -9126,7 +9126,7 @@
        12
       ],
       "mean_diff": 0.0015,
-      "signflip_p": 0.2041,
+      "signflip_p": 0.2041015625,
       "paired_boot_ci": [
        -0.0007,
        0.0035
@@ -9168,7 +9168,7 @@
        12
       ],
       "mean_diff": -0.0009,
-      "signflip_p": 0.3877,
+      "signflip_p": 0.3876953125,
       "paired_boot_ci": [
        -0.0027,
        0.0011
@@ -9204,7 +9204,7 @@
        6
       ],
       "mean_diff": -0.0008,
-      "signflip_p": 0.5938,
+      "signflip_p": 0.59375,
       "paired_boot_ci": [
        -0.003,
        0.0021
@@ -9246,7 +9246,7 @@
        12
       ],
       "mean_diff": -0.002,
-      "signflip_p": 0.1328,
+      "signflip_p": 0.1328125,
       "paired_boot_ci": [
        -0.0044,
        0.0005
@@ -9288,7 +9288,7 @@
        12
       ],
       "mean_diff": 0.0024,
-      "signflip_p": 0.0488,
+      "signflip_p": 0.048828125,
       "paired_boot_ci": [
        0.0004,
        0.0045
@@ -9330,7 +9330,7 @@
        12
       ],
       "mean_diff": 0.0009,
-      "signflip_p": 0.3877,
+      "signflip_p": 0.3876953125,
       "paired_boot_ci": [
        -0.0011,
        0.0027
@@ -9366,7 +9366,7 @@
        6
       ],
       "mean_diff": -0.001,
-      "signflip_p": 0.5312,
+      "signflip_p": 0.53125,
       "paired_boot_ci": [
        -0.0034,
        0.0013
@@ -9408,7 +9408,7 @@
        12
       ],
       "mean_diff": -0.0011,
-      "signflip_p": 0.3867,
+      "signflip_p": 0.38671875,
       "paired_boot_ci": [
        -0.0034,
        0.0013
@@ -9480,7 +9480,7 @@
        6
       ],
       "mean_diff": 0.0008,
-      "signflip_p": 0.5938,
+      "signflip_p": 0.59375,
       "paired_boot_ci": [
        -0.0021,
        0.003
@@ -9558,7 +9558,7 @@
        12
       ],
       "mean_diff": 0.0035,
-      "signflip_p": 0.0151,
+      "signflip_p": 0.01513671875,
       "paired_boot_ci": [
        0.0015,
        0.0058
@@ -9600,7 +9600,7 @@
        12
       ],
       "mean_diff": 0.002,
-      "signflip_p": 0.1328,
+      "signflip_p": 0.1328125,
       "paired_boot_ci": [
        -0.0005,
        0.0044
@@ -9644,7 +9644,7 @@
        12
       ],
       "mean_diff": -0.0017,
-      "signflip_p": 0.1943,
+      "signflip_p": 0.1943359375,
       "paired_boot_ci": [
        -0.0041,
        0.0005
@@ -9686,7 +9686,7 @@
        12
       ],
       "mean_diff": -0.0021,
-      "signflip_p": 0.1797,
+      "signflip_p": 0.1796875,
       "paired_boot_ci": [
        -0.0049,
        0.0005
@@ -9728,7 +9728,7 @@
        12
       ],
       "mean_diff": -0.0031,
-      "signflip_p": 0.0117,
+      "signflip_p": 0.01171875,
       "paired_boot_ci": [
        -0.0052,
        -0.0013
@@ -9764,7 +9764,7 @@
        6
       ],
       "mean_diff": -0.0001,
-      "signflip_p": 0.9688,
+      "signflip_p": 0.96875,
       "paired_boot_ci": [
        -0.0038,
        0.0031
@@ -9806,7 +9806,7 @@
        12
       ],
       "mean_diff": -0.003,
-      "signflip_p": 0.0713,
+      "signflip_p": 0.0712890625,
       "paired_boot_ci": [
        -0.0058,
        -0.0004
@@ -9848,7 +9848,7 @@
        12
       ],
       "mean_diff": 0.0017,
-      "signflip_p": 0.1943,
+      "signflip_p": 0.1943359375,
       "paired_boot_ci": [
        -0.0005,
        0.0041
@@ -9890,7 +9890,7 @@
        12
       ],
       "mean_diff": -0.0004,
-      "signflip_p": 0.7104,
+      "signflip_p": 0.71044921875,
       "paired_boot_ci": [
        -0.0025,
        0.0017
@@ -9932,7 +9932,7 @@
        12
       ],
       "mean_diff": -0.0014,
-      "signflip_p": 0.0674,
+      "signflip_p": 0.0673828125,
       "paired_boot_ci": [
        -0.0029,
        -0.0002
@@ -9968,7 +9968,7 @@
        6
       ],
       "mean_diff": -0.0003,
-      "signflip_p": 0.8438,
+      "signflip_p": 0.84375,
       "paired_boot_ci": [
        -0.0022,
        0.0026
@@ -10010,7 +10010,7 @@
        12
       ],
       "mean_diff": -0.0013,
-      "signflip_p": 0.1855,
+      "signflip_p": 0.185546875,
       "paired_boot_ci": [
        -0.003,
        0.0004
@@ -10052,7 +10052,7 @@
        12
       ],
       "mean_diff": 0.0021,
-      "signflip_p": 0.1797,
+      "signflip_p": 0.1796875,
       "paired_boot_ci": [
        -0.0005,
        0.0049
@@ -10094,7 +10094,7 @@
        12
       ],
       "mean_diff": -0.001,
-      "signflip_p": 0.3096,
+      "signflip_p": 0.3095703125,
       "paired_boot_ci": [
        -0.0027,
        0.0008
@@ -10130,7 +10130,7 @@
        6
       ],
       "mean_diff": 0.0017,
-      "signflip_p": 0.2188,
+      "signflip_p": 0.21875,
       "paired_boot_ci": [
        -0.0006,
        0.0031
@@ -10172,7 +10172,7 @@
        12
       ],
       "mean_diff": -0.0009,
-      "signflip_p": 0.2803,
+      "signflip_p": 0.2802734375,
       "paired_boot_ci": [
        -0.0024,
        0.0005
@@ -10214,7 +10214,7 @@
        12
       ],
       "mean_diff": 0.0031,
-      "signflip_p": 0.0117,
+      "signflip_p": 0.01171875,
       "paired_boot_ci": [
        0.0013,
        0.0052
@@ -10256,7 +10256,7 @@
        12
       ],
       "mean_diff": 0.001,
-      "signflip_p": 0.3096,
+      "signflip_p": 0.3095703125,
       "paired_boot_ci": [
        -0.0008,
        0.0027
@@ -10334,7 +10334,7 @@
        12
       ],
       "mean_diff": 0.0001,
-      "signflip_p": 0.8877,
+      "signflip_p": 0.8876953125,
       "paired_boot_ci": [
        -0.0016,
        0.0018
@@ -10370,7 +10370,7 @@
        6
       ],
       "mean_diff": 0.0001,
-      "signflip_p": 0.9688,
+      "signflip_p": 0.96875,
       "paired_boot_ci": [
        -0.0031,
        0.0038
@@ -10406,7 +10406,7 @@
        6
       ],
       "mean_diff": -0.0017,
-      "signflip_p": 0.2188,
+      "signflip_p": 0.21875,
       "paired_boot_ci": [
        -0.0031,
        0.0006
@@ -10484,7 +10484,7 @@
        12
       ],
       "mean_diff": 0.003,
-      "signflip_p": 0.0713,
+      "signflip_p": 0.0712890625,
       "paired_boot_ci": [
        0.0004,
        0.0058
@@ -10526,7 +10526,7 @@
        12
       ],
       "mean_diff": 0.0009,
-      "signflip_p": 0.2803,
+      "signflip_p": 0.2802734375,
       "paired_boot_ci": [
        -0.0005,
        0.0024
@@ -10570,7 +10570,7 @@
        12
       ],
       "mean_diff": -0.0058,
-      "signflip_p": 0.0171,
+      "signflip_p": 0.01708984375,
       "paired_boot_ci": [
        -0.0103,
        -0.0018
@@ -10612,7 +10612,7 @@
        12
       ],
       "mean_diff": -0.0057,
-      "signflip_p": 0.0122,
+      "signflip_p": 0.01220703125,
       "paired_boot_ci": [
        -0.0088,
        -0.0023
@@ -10654,7 +10654,7 @@
        12
       ],
       "mean_diff": -0.0063,
-      "signflip_p": 0.0103,
+      "signflip_p": 0.01025390625,
       "paired_boot_ci": [
        -0.0098,
        -0.0026
@@ -10690,7 +10690,7 @@
        6
       ],
       "mean_diff": -0.0069,
-      "signflip_p": 0.0312,
+      "signflip_p": 0.03125,
       "paired_boot_ci": [
        -0.0108,
        -0.0038
@@ -10732,7 +10732,7 @@
        12
       ],
       "mean_diff": -0.0095,
-      "signflip_p": 0.0005,
+      "signflip_p": 0.00048828125,
       "paired_boot_ci": [
        -0.0132,
        -0.0061
@@ -10774,7 +10774,7 @@
        12
       ],
       "mean_diff": 0.0058,
-      "signflip_p": 0.0171,
+      "signflip_p": 0.01708984375,
       "paired_boot_ci": [
        0.0018,
        0.0103
@@ -10816,7 +10816,7 @@
        12
       ],
       "mean_diff": 0.0002,
-      "signflip_p": 0.9043,
+      "signflip_p": 0.904296875,
       "paired_boot_ci": [
        -0.0026,
        0.0033
@@ -10858,7 +10858,7 @@
        12
       ],
       "mean_diff": -0.0005,
-      "signflip_p": 0.7485,
+      "signflip_p": 0.74853515625,
       "paired_boot_ci": [
        -0.0028,
        0.0023
@@ -10894,7 +10894,7 @@
        6
       ],
       "mean_diff": 0.0015,
-      "signflip_p": 0.4688,
+      "signflip_p": 0.46875,
       "paired_boot_ci": [
        -0.0014,
        0.0049
@@ -10936,7 +10936,7 @@
        12
       ],
       "mean_diff": -0.0037,
-      "signflip_p": 0.0322,
+      "signflip_p": 0.0322265625,
       "paired_boot_ci": [
        -0.0065,
        -0.001
@@ -10978,7 +10978,7 @@
        12
       ],
       "mean_diff": 0.0057,
-      "signflip_p": 0.0122,
+      "signflip_p": 0.01220703125,
       "paired_boot_ci": [
        0.0023,
        0.0088
@@ -11020,7 +11020,7 @@
        12
       ],
       "mean_diff": -0.0007,
-      "signflip_p": 0.6357,
+      "signflip_p": 0.6357421875,
       "paired_boot_ci": [
        -0.0033,
        0.0018
@@ -11056,7 +11056,7 @@
        6
       ],
       "mean_diff": 0.0004,
-      "signflip_p": 0.7812,
+      "signflip_p": 0.78125,
       "paired_boot_ci": [
        -0.0018,
        0.0028
@@ -11098,7 +11098,7 @@
        12
       ],
       "mean_diff": -0.0039,
-      "signflip_p": 0.0142,
+      "signflip_p": 0.01416015625,
       "paired_boot_ci": [
        -0.0065,
        -0.0014
@@ -11140,7 +11140,7 @@
        12
       ],
       "mean_diff": 0.0063,
-      "signflip_p": 0.0103,
+      "signflip_p": 0.01025390625,
       "paired_boot_ci": [
        0.0026,
        0.0098
@@ -11182,7 +11182,7 @@
        12
       ],
       "mean_diff": 0.0007,
-      "signflip_p": 0.6357,
+      "signflip_p": 0.6357421875,
       "paired_boot_ci": [
        -0.0018,
        0.0033
@@ -11260,7 +11260,7 @@
        12
       ],
       "mean_diff": -0.0032,
-      "signflip_p": 0.0127,
+      "signflip_p": 0.0126953125,
       "paired_boot_ci": [
        -0.005,
        -0.0013
@@ -11296,7 +11296,7 @@
        6
       ],
       "mean_diff": 0.0069,
-      "signflip_p": 0.0312,
+      "signflip_p": 0.03125,
       "paired_boot_ci": [
        0.0038,
        0.0108
@@ -11332,7 +11332,7 @@
        6
       ],
       "mean_diff": -0.0004,
-      "signflip_p": 0.7812,
+      "signflip_p": 0.78125,
       "paired_boot_ci": [
        -0.0028,
        0.0018
@@ -11368,7 +11368,7 @@
        6
       ],
       "mean_diff": -0.0016,
-      "signflip_p": 0.3438,
+      "signflip_p": 0.34375,
       "paired_boot_ci": [
        -0.0044,
        0.001
@@ -11410,7 +11410,7 @@
        12
       ],
       "mean_diff": 0.0095,
-      "signflip_p": 0.0005,
+      "signflip_p": 0.00048828125,
       "paired_boot_ci": [
        0.0061,
        0.0132
@@ -11452,7 +11452,7 @@
        12
       ],
       "mean_diff": 0.0039,
-      "signflip_p": 0.0142,
+      "signflip_p": 0.01416015625,
       "paired_boot_ci": [
        0.0014,
        0.0065
@@ -11496,7 +11496,7 @@
        12
       ],
       "mean_diff": -0.0017,
-      "signflip_p": 0.1353,
+      "signflip_p": 0.13525390625,
       "paired_boot_ci": [
        -0.0035,
        0.0003
@@ -11580,7 +11580,7 @@
        12
       ],
       "mean_diff": -0.0013,
-      "signflip_p": 0.2832,
+      "signflip_p": 0.283203125,
       "paired_boot_ci": [
        -0.0035,
        0.0009
@@ -11616,7 +11616,7 @@
        6
       ],
       "mean_diff": -0.0012,
-      "signflip_p": 0.4062,
+      "signflip_p": 0.40625,
       "paired_boot_ci": [
        -0.0037,
        0.0015
@@ -11658,7 +11658,7 @@
        12
       ],
       "mean_diff": -0.0022,
-      "signflip_p": 0.0596,
+      "signflip_p": 0.0595703125,
       "paired_boot_ci": [
        -0.0041,
        -0.0004
@@ -11700,7 +11700,7 @@
        12
       ],
       "mean_diff": 0.0017,
-      "signflip_p": 0.1353,
+      "signflip_p": 0.13525390625,
       "paired_boot_ci": [
        -0.0003,
        0.0035
@@ -11742,7 +11742,7 @@
        12
       ],
       "mean_diff": 0.0017,
-      "signflip_p": 0.1436,
+      "signflip_p": 0.1435546875,
       "paired_boot_ci": [
        -0.0003,
        0.0039
@@ -11784,7 +11784,7 @@
        12
       ],
       "mean_diff": 0.0004,
-      "signflip_p": 0.7402,
+      "signflip_p": 0.740234375,
       "paired_boot_ci": [
        -0.0016,
        0.0024
@@ -11820,7 +11820,7 @@
        6
       ],
       "mean_diff": -0.0009,
-      "signflip_p": 0.6562,
+      "signflip_p": 0.65625,
       "paired_boot_ci": [
        -0.0038,
        0.0023
@@ -11862,7 +11862,7 @@
        12
       ],
       "mean_diff": -0.0005,
-      "signflip_p": 0.6777,
+      "signflip_p": 0.677734375,
       "paired_boot_ci": [
        -0.003,
        0.0019
@@ -11946,7 +11946,7 @@
        12
       ],
       "mean_diff": -0.0014,
-      "signflip_p": 0.2417,
+      "signflip_p": 0.24169921875,
       "paired_boot_ci": [
        -0.0033,
        0.0008
@@ -11982,7 +11982,7 @@
        6
       ],
       "mean_diff": -0.0016,
-      "signflip_p": 0.0938,
+      "signflip_p": 0.09375,
       "paired_boot_ci": [
        -0.003,
        -0.0002
@@ -12024,7 +12024,7 @@
        12
       ],
       "mean_diff": -0.0023,
-      "signflip_p": 0.0786,
+      "signflip_p": 0.07861328125,
       "paired_boot_ci": [
        -0.0045,
        -0.0001
@@ -12066,7 +12066,7 @@
        12
       ],
       "mean_diff": 0.0013,
-      "signflip_p": 0.2832,
+      "signflip_p": 0.283203125,
       "paired_boot_ci": [
        -0.0009,
        0.0035
@@ -12108,7 +12108,7 @@
        12
       ],
       "mean_diff": 0.0014,
-      "signflip_p": 0.2417,
+      "signflip_p": 0.24169921875,
       "paired_boot_ci": [
        -0.0008,
        0.0033
@@ -12144,7 +12144,7 @@
        6
       ],
       "mean_diff": -0.0017,
-      "signflip_p": 0.2812,
+      "signflip_p": 0.28125,
       "paired_boot_ci": [
        -0.0044,
        0.001
@@ -12186,7 +12186,7 @@
        12
       ],
       "mean_diff": -0.0009,
-      "signflip_p": 0.4526,
+      "signflip_p": 0.45263671875,
       "paired_boot_ci": [
        -0.0031,
        0.0012
@@ -12222,7 +12222,7 @@
        6
       ],
       "mean_diff": 0.0012,
-      "signflip_p": 0.4062,
+      "signflip_p": 0.40625,
       "paired_boot_ci": [
        -0.0015,
        0.0037
@@ -12258,7 +12258,7 @@
        6
       ],
       "mean_diff": 0.0016,
-      "signflip_p": 0.0938,
+      "signflip_p": 0.09375,
       "paired_boot_ci": [
        0.0002,
        0.003
@@ -12294,7 +12294,7 @@
        6
       ],
       "mean_diff": 0.0002,
-      "signflip_p": 0.9062,
+      "signflip_p": 0.90625,
       "paired_boot_ci": [
        -0.0028,
        0.0024
@@ -12336,7 +12336,7 @@
        12
       ],
       "mean_diff": 0.0022,
-      "signflip_p": 0.0596,
+      "signflip_p": 0.0595703125,
       "paired_boot_ci": [
        0.0004,
        0.0041
@@ -12378,7 +12378,7 @@
        12
       ],
       "mean_diff": 0.0023,
-      "signflip_p": 0.0786,
+      "signflip_p": 0.07861328125,
       "paired_boot_ci": [
        0.0001,
        0.0045
@@ -12422,7 +12422,7 @@
        12
       ],
       "mean_diff": 0.004,
-      "signflip_p": 0.0039,
+      "signflip_p": 0.00390625,
       "paired_boot_ci": [
        0.002,
        0.006
@@ -12464,7 +12464,7 @@
        12
       ],
       "mean_diff": 0.0035,
-      "signflip_p": 0.0215,
+      "signflip_p": 0.021484375,
       "paired_boot_ci": [
        0.0009,
        0.0059
@@ -12506,7 +12506,7 @@
        12
       ],
       "mean_diff": 0.0034,
-      "signflip_p": 0.0059,
+      "signflip_p": 0.005859375,
       "paired_boot_ci": [
        0.0014,
        0.0054
@@ -12584,7 +12584,7 @@
        12
       ],
       "mean_diff": 0.004,
-      "signflip_p": 0.0039,
+      "signflip_p": 0.00390625,
       "paired_boot_ci": [
        0.002,
        0.006
@@ -12626,7 +12626,7 @@
        12
       ],
       "mean_diff": -0.004,
-      "signflip_p": 0.0039,
+      "signflip_p": 0.00390625,
       "paired_boot_ci": [
        -0.006,
        -0.002
@@ -12830,7 +12830,7 @@
        12
       ],
       "mean_diff": -0.0035,
-      "signflip_p": 0.0215,
+      "signflip_p": 0.021484375,
       "paired_boot_ci": [
        -0.0059,
        -0.0009
@@ -12992,7 +12992,7 @@
        12
       ],
       "mean_diff": -0.0034,
-      "signflip_p": 0.0059,
+      "signflip_p": 0.005859375,
       "paired_boot_ci": [
        -0.0054,
        -0.0014
@@ -13262,7 +13262,7 @@
        12
       ],
       "mean_diff": -0.004,
-      "signflip_p": 0.0039,
+      "signflip_p": 0.00390625,
       "paired_boot_ci": [
        -0.006,
        -0.002
@@ -13348,7 +13348,7 @@
        12
       ],
       "mean_diff": -0.0089,
-      "signflip_p": 0.0303,
+      "signflip_p": 0.0302734375,
       "paired_boot_ci": [
        -0.0151,
        -0.0021
@@ -13390,7 +13390,7 @@
        12
       ],
       "mean_diff": -0.0039,
-      "signflip_p": 0.2163,
+      "signflip_p": 0.21630859375,
       "paired_boot_ci": [
        -0.0095,
        0.0014
@@ -13432,7 +13432,7 @@
        12
       ],
       "mean_diff": -0.0062,
-      "signflip_p": 0.1401,
+      "signflip_p": 0.14013671875,
       "paired_boot_ci": [
        -0.0133,
        0.0011
@@ -13510,7 +13510,7 @@
        12
       ],
       "mean_diff": -0.0078,
-      "signflip_p": 0.0688,
+      "signflip_p": 0.06884765625,
       "paired_boot_ci": [
        -0.0146,
        -0.001
@@ -13552,7 +13552,7 @@
        12
       ],
       "mean_diff": 0.0089,
-      "signflip_p": 0.0303,
+      "signflip_p": 0.0302734375,
       "paired_boot_ci": [
        0.0021,
        0.0151
@@ -13594,7 +13594,7 @@
        12
       ],
       "mean_diff": 0.005,
-      "signflip_p": 0.105,
+      "signflip_p": 0.10498046875,
       "paired_boot_ci": [
        -0.0003,
        0.0101
@@ -13636,7 +13636,7 @@
        12
       ],
       "mean_diff": 0.0027,
-      "signflip_p": 0.3706,
+      "signflip_p": 0.37060546875,
       "paired_boot_ci": [
        -0.0017,
        0.008
@@ -13672,7 +13672,7 @@
        6
       ],
       "mean_diff": 0.0075,
-      "signflip_p": 0.1562,
+      "signflip_p": 0.15625,
       "paired_boot_ci": [
        -0.0003,
        0.015
@@ -13714,7 +13714,7 @@
        12
       ],
       "mean_diff": 0.0011,
-      "signflip_p": 0.7681,
+      "signflip_p": 0.76806640625,
       "paired_boot_ci": [
        -0.0056,
        0.0082
@@ -13756,7 +13756,7 @@
        12
       ],
       "mean_diff": 0.0039,
-      "signflip_p": 0.2163,
+      "signflip_p": 0.21630859375,
       "paired_boot_ci": [
        -0.0014,
        0.0095
@@ -13798,7 +13798,7 @@
        12
       ],
       "mean_diff": -0.0024,
-      "signflip_p": 0.5044,
+      "signflip_p": 0.50439453125,
       "paired_boot_ci": [
        -0.0089,
        0.0038
@@ -13876,7 +13876,7 @@
        12
       ],
       "mean_diff": -0.0039,
-      "signflip_p": 0.252,
+      "signflip_p": 0.251953125,
       "paired_boot_ci": [
        -0.0099,
        0.0019
@@ -13918,7 +13918,7 @@
        12
       ],
       "mean_diff": 0.0062,
-      "signflip_p": 0.1401,
+      "signflip_p": 0.14013671875,
       "paired_boot_ci": [
        -0.0011,
        0.0133
@@ -13960,7 +13960,7 @@
        12
       ],
       "mean_diff": 0.0024,
-      "signflip_p": 0.5044,
+      "signflip_p": 0.50439453125,
       "paired_boot_ci": [
        -0.0038,
        0.0089
@@ -14038,7 +14038,7 @@
        12
       ],
       "mean_diff": -0.0016,
-      "signflip_p": 0.6777,
+      "signflip_p": 0.677734375,
       "paired_boot_ci": [
        -0.0088,
        0.005
@@ -14188,7 +14188,7 @@
        12
       ],
       "mean_diff": 0.0078,
-      "signflip_p": 0.0688,
+      "signflip_p": 0.06884765625,
       "paired_boot_ci": [
        0.001,
        0.0146
@@ -14230,7 +14230,7 @@
        12
       ],
       "mean_diff": 0.0039,
-      "signflip_p": 0.252,
+      "signflip_p": 0.251953125,
       "paired_boot_ci": [
        -0.0019,
        0.0099
@@ -14274,7 +14274,7 @@
        12
       ],
       "mean_diff": -0.0091,
-      "signflip_p": 0.0249,
+      "signflip_p": 0.02490234375,
       "paired_boot_ci": [
        -0.0153,
        -0.0025
@@ -14316,7 +14316,7 @@
        12
       ],
       "mean_diff": -0.0044,
-      "signflip_p": 0.1392,
+      "signflip_p": 0.13916015625,
       "paired_boot_ci": [
        -0.0099,
        0.0007
@@ -14358,7 +14358,7 @@
        12
       ],
       "mean_diff": -0.0074,
-      "signflip_p": 0.0981,
+      "signflip_p": 0.09814453125,
       "paired_boot_ci": [
        -0.0146,
        0.0001
@@ -14394,7 +14394,7 @@
        6
       ],
       "mean_diff": -0.0044,
-      "signflip_p": 0.5312,
+      "signflip_p": 0.53125,
       "paired_boot_ci": [
        -0.0159,
        0.0081
@@ -14436,7 +14436,7 @@
        12
       ],
       "mean_diff": -0.0079,
-      "signflip_p": 0.062,
+      "signflip_p": 0.06201171875,
       "paired_boot_ci": [
        -0.0148,
        -0.0011
@@ -14478,7 +14478,7 @@
        12
       ],
       "mean_diff": 0.0091,
-      "signflip_p": 0.0249,
+      "signflip_p": 0.02490234375,
       "paired_boot_ci": [
        0.0025,
        0.0153
@@ -14520,7 +14520,7 @@
        12
       ],
       "mean_diff": 0.0047,
-      "signflip_p": 0.1245,
+      "signflip_p": 0.12451171875,
       "paired_boot_ci": [
        -0.0006,
        0.0098
@@ -14562,7 +14562,7 @@
        12
       ],
       "mean_diff": 0.0017,
-      "signflip_p": 0.5586,
+      "signflip_p": 0.55859375,
       "paired_boot_ci": [
        -0.003,
        0.0074
@@ -14598,7 +14598,7 @@
        6
       ],
       "mean_diff": 0.006,
-      "signflip_p": 0.2188,
+      "signflip_p": 0.21875,
       "paired_boot_ci": [
        -0.0022,
        0.014
@@ -14640,7 +14640,7 @@
        12
       ],
       "mean_diff": 0.0012,
-      "signflip_p": 0.7632,
+      "signflip_p": 0.76318359375,
       "paired_boot_ci": [
        -0.0058,
        0.0086
@@ -14682,7 +14682,7 @@
        12
       ],
       "mean_diff": 0.0044,
-      "signflip_p": 0.1392,
+      "signflip_p": 0.13916015625,
       "paired_boot_ci": [
        -0.0007,
        0.0099
@@ -14724,7 +14724,7 @@
        12
       ],
       "mean_diff": -0.0029,
-      "signflip_p": 0.3975,
+      "signflip_p": 0.3974609375,
       "paired_boot_ci": [
        -0.0092,
        0.0031
@@ -14802,7 +14802,7 @@
        12
       ],
       "mean_diff": -0.0035,
-      "signflip_p": 0.2988,
+      "signflip_p": 0.298828125,
       "paired_boot_ci": [
        -0.0093,
        0.0023
@@ -14844,7 +14844,7 @@
        12
       ],
       "mean_diff": 0.0074,
-      "signflip_p": 0.0981,
+      "signflip_p": 0.09814453125,
       "paired_boot_ci": [
        -0.0001,
        0.0146
@@ -14886,7 +14886,7 @@
        12
       ],
       "mean_diff": 0.0029,
-      "signflip_p": 0.3975,
+      "signflip_p": 0.3974609375,
       "paired_boot_ci": [
        -0.0031,
        0.0092
@@ -14964,7 +14964,7 @@
        12
       ],
       "mean_diff": -0.0005,
-      "signflip_p": 0.8701,
+      "signflip_p": 0.8701171875,
       "paired_boot_ci": [
        -0.0079,
        0.0064
@@ -15000,7 +15000,7 @@
        6
       ],
       "mean_diff": 0.0044,
-      "signflip_p": 0.5312,
+      "signflip_p": 0.53125,
       "paired_boot_ci": [
        -0.0081,
        0.0159
@@ -15072,7 +15072,7 @@
        6
       ],
       "mean_diff": -0.0008,
-      "signflip_p": 0.7188,
+      "signflip_p": 0.71875,
       "paired_boot_ci": [
        -0.0046,
        0.0027
@@ -15114,7 +15114,7 @@
        12
       ],
       "mean_diff": 0.0079,
-      "signflip_p": 0.062,
+      "signflip_p": 0.06201171875,
       "paired_boot_ci": [
        0.0011,
        0.0148
@@ -15156,7 +15156,7 @@
        12
       ],
       "mean_diff": 0.0035,
-      "signflip_p": 0.2988,
+      "signflip_p": 0.298828125,
       "paired_boot_ci": [
        -0.0023,
        0.0093
@@ -15200,7 +15200,7 @@
        12
       ],
       "mean_diff": 0.0027,
-      "signflip_p": 0.2412,
+      "signflip_p": 0.2412109375,
       "paired_boot_ci": [
        -0.001,
        0.0068
@@ -15242,7 +15242,7 @@
        12
       ],
       "mean_diff": 0.0012,
-      "signflip_p": 0.2739,
+      "signflip_p": 0.27392578125,
       "paired_boot_ci": [
        -0.0007,
        0.0031
@@ -15284,7 +15284,7 @@
        12
       ],
       "mean_diff": 0.0015,
-      "signflip_p": 0.2627,
+      "signflip_p": 0.2626953125,
       "paired_boot_ci": [
        -0.0009,
        0.004
@@ -15320,7 +15320,7 @@
        6
       ],
       "mean_diff": 0.0024,
-      "signflip_p": 0.1562,
+      "signflip_p": 0.15625,
       "paired_boot_ci": [
        0.0002,
        0.0048
@@ -15362,7 +15362,7 @@
        12
       ],
       "mean_diff": 0.0036,
-      "signflip_p": 0.1162,
+      "signflip_p": 0.1162109375,
       "paired_boot_ci": [
        -0.0001,
        0.0076
@@ -15404,7 +15404,7 @@
        12
       ],
       "mean_diff": -0.0027,
-      "signflip_p": 0.2412,
+      "signflip_p": 0.2412109375,
       "paired_boot_ci": [
        -0.0068,
        0.001
@@ -15446,7 +15446,7 @@
        12
       ],
       "mean_diff": -0.0015,
-      "signflip_p": 0.5542,
+      "signflip_p": 0.55419921875,
       "paired_boot_ci": [
        -0.0063,
        0.0027
@@ -15488,7 +15488,7 @@
        12
       ],
       "mean_diff": -0.0012,
-      "signflip_p": 0.6177,
+      "signflip_p": 0.61767578125,
       "paired_boot_ci": [
        -0.0056,
        0.0029
@@ -15566,7 +15566,7 @@
        12
       ],
       "mean_diff": 0.0009,
-      "signflip_p": 0.73,
+      "signflip_p": 0.72998046875,
       "paired_boot_ci": [
        -0.0034,
        0.0055
@@ -15608,7 +15608,7 @@
        12
       ],
       "mean_diff": -0.0012,
-      "signflip_p": 0.2739,
+      "signflip_p": 0.27392578125,
       "paired_boot_ci": [
        -0.0031,
        0.0007
@@ -15650,7 +15650,7 @@
        12
       ],
       "mean_diff": 0.0003,
-      "signflip_p": 0.8242,
+      "signflip_p": 0.82421875,
       "paired_boot_ci": [
        -0.0025,
        0.003
@@ -15728,7 +15728,7 @@
        12
       ],
       "mean_diff": 0.0024,
-      "signflip_p": 0.3066,
+      "signflip_p": 0.306640625,
       "paired_boot_ci": [
        -0.0015,
        0.0066
@@ -15770,7 +15770,7 @@
        12
       ],
       "mean_diff": -0.0015,
-      "signflip_p": 0.2627,
+      "signflip_p": 0.2626953125,
       "paired_boot_ci": [
        -0.004,
        0.0009
@@ -15812,7 +15812,7 @@
        12
       ],
       "mean_diff": -0.0003,
-      "signflip_p": 0.8242,
+      "signflip_p": 0.82421875,
       "paired_boot_ci": [
        -0.003,
        0.0025
@@ -15890,7 +15890,7 @@
        12
       ],
       "mean_diff": 0.0021,
-      "signflip_p": 0.4409,
+      "signflip_p": 0.44091796875,
       "paired_boot_ci": [
        -0.0025,
        0.0067
@@ -15926,7 +15926,7 @@
        6
       ],
       "mean_diff": -0.0024,
-      "signflip_p": 0.1562,
+      "signflip_p": 0.15625,
       "paired_boot_ci": [
        -0.0048,
        -0.0002
@@ -16040,7 +16040,7 @@
        12
       ],
       "mean_diff": -0.0036,
-      "signflip_p": 0.1162,
+      "signflip_p": 0.1162109375,
       "paired_boot_ci": [
        -0.0076,
        0.0001
@@ -16082,7 +16082,7 @@
        12
       ],
       "mean_diff": -0.0024,
-      "signflip_p": 0.3066,
+      "signflip_p": 0.306640625,
       "paired_boot_ci": [
        -0.0066,
        0.0015

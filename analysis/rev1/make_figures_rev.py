@@ -260,7 +260,7 @@ bins = np.linspace(8, 18, 26)
 ax.hist(b['clean'], bins=bins, color=CLN, alpha=0.35, lw=0); ax.hist(b['clean'], bins=bins, color=CLN, histtype='step', lw=1.0, label='Clean')
 ax.hist(b['error'], bins=bins, color=ERR, alpha=0.30, lw=0); ax.hist(b['error'], bins=bins, color=ERR, histtype='step', lw=1.0, label='Error')
 ax.yaxis.set_major_locator(matplotlib.ticker.MaxNLocator(integer=True))
-ax.set_xlabel('C (nats), Qwen3-4B (n = 128 pairs)'); ax.set_ylabel('Trajectories'); ax.legend(loc='upper left', fontsize=5.6); lab(ax, 'c', -0.3)
+ax.set_xlabel('C (nats), Qwen3-4B\n(n = 128 pairs)'); ax.set_ylabel('Trajectories'); ax.legend(loc='upper left', fontsize=5.6); lab(ax, 'c', -0.3)
 save(fig, 'Fig9')
 
 fig, axs = plt.subplots(1, 4, figsize=(W, 2.0), gridspec_kw={'width_ratios': [1.1, 1.0, 1.15, 1.1], 'wspace': 0.68})
@@ -347,9 +347,9 @@ LEV = {'S': ('#2B8C5A', 'Supported'), 'P': ('#A8D5B5', 'Partial'), 'N': ('#E9B3A
 rows = ['L24 attn., key-value\ngroup 7 (heads 28–31)', 'L24 attn.,\nother 28 heads', 'L22 MLP', 'L25 attention', 'L20 residual']
 cols = ['Decodable', 'Sufficient', 'Necessary', 'Condition-\nspecific', 'Shared across\ntasks', 'Changed by\nfine-tuning']
 cells9 = [
-    [('P', 'contrast readable\nfrom L24\n(logit lens)'), ('S', 'group patch: 99%\nof block gain;\nkey patch 79–87%'), ('S', 'group: 65–70%\nof margin;\nkeys: 66–69%'), ('N', 'not conflict-\nspecific: R-only\ndamage = conflict'), ('S', 'retrieval; also\nQwen3-8B'), ('P', 'engaged in chat\nwithin 50 steps\nin all four arms')],
+    [('P', 'contrast readable\nafter L24 (logit\nlens on residual)'), ('S', 'group patch: 99%\nof block gain;\nkey patch 79–87%'), ('S', 'group: 65–70%\nof margin;\nkeys: 66–69%'), ('N', 'not conflict-\nspecific: R-only\ndamage = conflict'), ('S', 'retrieval; also\nQwen3-8B'), ('P', 'engaged in chat\nwithin 50 steps\nin all four arms')],
     [('U', '–'), ('N', '2% of whole-\nblock patch'), ('N', '−1% of\nrule margin'), ('U', '–'), ('N', 'no retrieval\ndamage'), ('U', '–')],
-    [('P', f'probe AUC {ref["probe_lr_auc_L22mlp"]:.2f}\n(base {base0["probe_lr_auc_L22mlp"]:.2f}); partly\nsurface cues'), ('P', 'moves 28–49%\nof error gap'), ('P', 'error − clean\n−0.44 nats'), ('S', 'clean effect\n≈ 0'), ('U', '–'), ('S', 'recruited when\ntargets identify\nthe real error')],
+    [('P', f'probe AUC {ref["probe_lr_auc_L22mlp"]:.2f}\n(base {base0["probe_lr_auc_L22mlp"]:.2f}); partly\nsurface cues'), ('P', 'moves 28–49%\nof error gap'), ('P', 'error − clean\n−0.44 nats'), ('S', 'clean effect\n≈ 0'), ('U', '–'), ('S', 'steeper in B, D\nthan in C (targets\nlocate the error)')],
     [('P', f'probe AUC {ref["probe_lr_auc_L25attn"]:.2f}'), ('P', 'moves 38–50% of\ngap (opposite sign)'), ('P', 'error − clean\n+0.60 nats'), ('X', 'ablation: specific\nsteering: mostly\ncriterion'), ('U', '–'), ('N', 'steering effect\nunchanged')],
     [('P', f'probe AUC {ref["probe_lr_auc_L20"]:.2f}'), ('N', 'patch moves\n≤ 14% of gap'), ('X', 'ablation: no effect\non C; projection\nremoval: small'), ('P', 'specific on E,\nsmall relative\nto E gap'), ('U', '–'), ('N', 'small; precision-\nsensitive')]]
 fig, ax = plt.subplots(figsize=(W, 2.9))
@@ -370,7 +370,7 @@ ax.text(0.5, 0.962, 'One causal-profiling protocol, two case studies in Qwen3-4B
 for xa, xb, lab_, col_ in ((0.012, 0.658, 'Case study 1: evidence arbitration (layer-24 key-value group 7)', VERM), (0.672, 0.988, 'Case study 2: error verification (L22 MLP, L25 attention)', GREEN)):
     ax.plot([xa + 0.004, xb - 0.004], [0.893, 0.893], color=col_, lw=0.8)
     ax.text((xa + xb) / 2, 0.905, lab_, ha='center', fontsize=6.0, color=col_, fontstyle='italic')
-PAN = [(0.012, 'One key-value group selects the answer', VERM), (0.342, 'Pre-existing circuit, engaged by fine-tuning', BLUE), (0.672, 'Verification: criterion + error component', GREEN)]
+PAN = [(0.012, 'One KV group mediates answer selection', VERM), (0.342, 'Pre-existing circuit, engaged by fine-tuning', BLUE), (0.672, 'Verification: criterion + error component', GREEN)]
 for x0, title, col in PAN:
     ax.add_patch(FancyBboxPatch((x0, 0.035), 0.316, 0.835, boxstyle='round,pad=0.004,rounding_size=0.018', fc='white', ec=col, lw=1.2))
     ax.text(x0 + 0.158, 0.828, title, ha='center', fontsize=7.0, fontweight='bold', color=col)

@@ -8,7 +8,7 @@
     -0.0276,
     -0.0044
    ],
-   "signflip_p": 0.0088,
+   "signflip_p": 0.0087890625,
    "ci_contains_zero": false
   },
   "B-D": {
@@ -18,7 +18,7 @@
     -0.0105,
     0.0151
    ],
-   "signflip_p": 0.6611,
+   "signflip_p": 0.6611328125,
    "ci_contains_zero": true
   },
   "D-C": {
@@ -28,7 +28,7 @@
     -0.0298,
     -0.0082
    ],
-   "signflip_p": 0.001,
+   "signflip_p": 0.0009765625,
    "ci_contains_zero": false
   },
   "B-A": {
@@ -38,7 +38,7 @@
     -0.0363,
     -0.0101
    ],
-   "signflip_p": 0.002,
+   "signflip_p": 0.001953125,
    "ci_contains_zero": false
   },
   "C-A": {
@@ -48,7 +48,7 @@
     -0.0144,
     -0.0004
    ],
-   "signflip_p": 0.0371,
+   "signflip_p": 0.037109375,
    "ci_contains_zero": false
   },
   "D-A": {
@@ -58,7 +58,7 @@
     -0.0366,
     -0.0152
    ],
-   "signflip_p": 0.001,
+   "signflip_p": 0.0009765625,
    "ci_contains_zero": false
   },
   "B-D2": {
@@ -68,7 +68,7 @@
     -0.0117,
     0.0314
    ],
-   "signflip_p": 0.3438,
+   "signflip_p": 0.34375,
    "ci_contains_zero": true
   },
   "D2-C": {
@@ -88,7 +88,7 @@
     -0.0003,
     0.0285
    ],
-   "signflip_p": 0.0527,
+   "signflip_p": 0.052734375,
    "ci_contains_zero": true
   },
   "D3-C": {
@@ -98,7 +98,7 @@
     -0.0427,
     -0.0168
    ],
-   "signflip_p": 0.0015,
+   "signflip_p": 0.00146484375,
    "ci_contains_zero": false
   }
  }

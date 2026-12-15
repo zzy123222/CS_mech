@@ -48,6 +48,6 @@ for k in KEYS:
     if len(common) < 3: continue
     d = np.array([xa[s] - xb[s] for s in common])
     lo, hi, p0, contains0 = invert(d)
-    out['contrasts'][k] = {'n_pairs': len(common), 'mean_diff': round(float(d.mean()), 4), 'signflip_ci': [round(lo, 4), round(hi, 4)], 'signflip_p': round(p0, 4), 'ci_contains_zero': lo <= 0 <= hi}
+    out['contrasts'][k] = {'n_pairs': len(common), 'mean_diff': round(float(d.mean()), 4), 'signflip_ci': [round(lo, 4), round(hi, 4)], 'signflip_p': p0, 'ci_contains_zero': lo <= 0 <= hi}
 json.dump(out, open(f'{S}/signflip_ci.json', 'w'), indent=1)
 for k, v in out['contrasts'].items(): print(k, v)

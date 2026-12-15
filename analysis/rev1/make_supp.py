@@ -79,6 +79,39 @@ hs = pd.DataFrame(hs)
 MODEL_REVS = [('Qwen/Qwen3-4B', '1cfa9a7208912126459214e8b04321603b3df60c', 'primary post-trained model'), ('Qwen/Qwen3-4B-Base', '906bfd4b4dc7f14ee4320094d8b41684abff8539', 'pretrained base model; LoRA base'),
               ('Qwen/Qwen3-0.6B', 'c1899de289a04d12100db370d81485cdf75e47ca', 'cross-model comparison (verification)'), ('Qwen/Qwen3-8B', 'b968826d9c46dd6066d109eabc6255188de91218', 'cross-model comparison'),
               ('mistralai/Mistral-7B-Instruct-v0.3', 'c170c708c41dac9275d15a8fff4eca08d52bab71', 'cross-model comparison')]
+_ss = json.load(open(f'{S}/slope_sensitivity.json'))
+_lab2 = lambda k: k.replace('D2', 'D′').replace('D3', 'D″')
+ssens = []
+for k, v in _ss['contrasts'].items():
+    for nm in ('reference', 'post_training_steps_only', 'seeds_4_12', 'error_side_ctl_err', 'clean_side_ctl_clean'):
+        if nm in v: ssens.append({'contrast': _lab2(k), 'analysis': nm, **v[nm]})
+    ssens.append({'contrast': _lab2(k), 'analysis': 'leave_one_seed_out', 'signflip_p_min': v['leave_one_seed_out_p_range'][0], 'signflip_p_max': v['leave_one_seed_out_p_range'][1]})
+    ssens.append({'contrast': _lab2(k), 'analysis': 'endpoint_step_1000 (nats)', 'n_pairs': v['endpoint_1000']['n_pairs'], 'mean_diff': v['endpoint_1000']['mean_diff_nats'], 'signflip_p': v['endpoint_1000']['signflip_p']})
+    ssens.append({'contrast': _lab2(k), 'analysis': 'Holm, nine secondary contrasts (as in Table 7)', 'signflip_p': _ss['holm_nine_secondary'].get(k)})
+    ssens.append({'contrast': _lab2(k), 'analysis': 'Holm, all ten contrasts including B–C (sensitivity)', 'signflip_p': _ss['holm_all_ten_sensitivity'].get(k)})
+ssens = pd.DataFrame(ssens)
+_cr = _ss['check_rates']
+chk = pd.DataFrame([{'arm': o_['arm'], 'seed': o_['seed'], 'step': o_['step'], 'CHECK_rate_error': o_['check_err'], 'CHECK_rate_clean': o_['check_clean'], 'balanced_acc': o_['balanced_acc']} for o_ in _cr['others']]
+                   + [{'arm': f"B, C, D: {_cr['n_all_check']} of {_cr['n_checkpoints_BCD']} post-training checkpoints", 'CHECK_rate_error': 1.0, 'CHECK_rate_clean': 1.0, 'balanced_acc': 0.5},
+                      {'arm': 'base model (step 0)', 'step': 0, 'CHECK_rate_error': _cr['base_check_err'], 'CHECK_rate_clean': _cr['base_check_clean']},
+                      {'arm': 'A, mean over 12 runs', 'step': 1000, 'CHECK_rate_error': _cr['A_step1000_check_err_mean'], 'CHECK_rate_clean': _cr['A_step1000_check_clean_mean']}])
+_A = json.load(open(f'{S}/arb_summary.json'))
+q8 = []
+for mname, tag in (('Qwen3-4B', 'inst_chat_s1'), ('Qwen3-8B', 'q8b_chat_s1_detail')):
+    a_ = _A[tag]; L_ = a_['lens']['R-only']; dc = a_['cond']['damage_comparison']['grp_ko']; kp_ = a_['keypos']['key_patch_conflict_from_consistent']
+    rows_ = [('logit lens, rule−shortcut letter logit after layer 23 (R-only)', L_['23']), ('logit lens, after layer 24 (R-only)', L_['24']),
+             ('group-7 damage, conflict − R-only (nats)', dc['conflict_minus_Ronly']), ('group-7 damage, conflict − consistent (nats)', dc['conflict_minus_consistent']),
+             ('attention difference rule − cued option vs conflict margin (Spearman)', a_['attn']['conflict_corr_rule_minus_short_attn_vs_margin'][:1]),
+             ('retrieval conflict: joint ablation of four heads', [a_['subsets']['retrieval|R+S-conflict']['full_group']]), ('retrieval conflict: sum of single-head damages', [a_['subsets']['retrieval|R+S-conflict']['sum_singles']]),
+             ('graph conflict: joint ablation of four heads', [a_['subsets']['graph|R+S-conflict']['full_group']]), ('graph conflict: sum of single-head damages', [a_['subsets']['graph|R+S-conflict']['sum_singles']])]
+    rows_ += [(f'key patch at {k_}, fraction of all-position effect', kp_[k_]['frac_of_allpos_key_patch']) for k_ in ('cue_letter', 'after_cue_letter', 'opt_short', 'opt_rule', 'options', 'suffix')]
+    rows_ += [('group-7 output patch R-only → conflict, fraction of gap restored', a_['reverse']['fwd_grp_recovered_fraction_of_gap']), ('reverse patch conflict → R-only, fraction of gap induced', a_['reverse']['rev_grp_induced_fraction_of_gap'])]
+    for lab_, v_ in rows_:
+        v_ = v_ if isinstance(v_, list) else [v_]
+        q8.append({'model': mname, 'measure': lab_, 'value': v_[0], 'ci_lo': v_[1] if len(v_) > 2 else None, 'ci_hi': v_[2] if len(v_) > 2 else None})
+q8 = pd.DataFrame(q8)
+_bt = json.load(open(f'{S}/behavior_C_bytype.json'))
+bty = pd.DataFrame([{'error_type': k, 'n_pairs': v['n_pairs'], 'auc': v['auc'][0], 'ci_lo': v['auc'][1], 'ci_hi': v['auc'][2]} for k, v in _bt.items()])
 mrev = pd.DataFrame([{'model': m, 'hf_revision': r, 'use': u, 'tokenizer_and_chat_template': 'loaded from the same repository and revision'} for m, r, u in MODEL_REVS])
 _ls = json.load(open(f'{S}/lora_split_sensitivity.json'))
 lsens = pd.DataFrame([{'analysis': lab, 'x': xa, 'y': ya, **{k: (json.dumps(v) if isinstance(v, list) else v) for k, v in _ls[key].items()}}
@@ -116,7 +149,7 @@ tbr += [{'comparison': 'error vs value-matched clean, in-range, trained directly
         {'comparison': 'error vs value-matched clean, in-range, transfer from error-vs-clean training', 'n_pairs': tb['n_vmatch_inrange_pairs'], 'auc': tb['error_vs_value_matched_inrange_transfer'][0], 'ci_lo': tb['error_vs_value_matched_inrange_transfer'][1], 'ci_hi': tb['error_vs_value_matched_inrange_transfer'][2]},
         {'comparison': 'error vs value-matched clean, all constructible pairs incl. out-of-range operands, trained directly', 'n_pairs': tb['n_vmatch_pairs'], 'auc': tb['error_vs_value_matched'][0], 'ci_lo': tb['error_vs_value_matched'][1], 'ci_hi': tb['error_vs_value_matched'][2]}]
 tbr = pd.DataFrame(tbr); tbi = pd.DataFrame([{'setting': k, 'value': v} for k, v in tb['implementation'].items()])
-readme = pd.DataFrame({'sheet': ['arm labels','run_slopes_L22', 'run_slopes_all', 'arm_contrasts', 'checkpoints', 'E_scale', 'lora_arbitration', 'lora_cluster_inference', 'target_matching', 'target_rank_frequency', 'token_baseline', 'token_baseline_settings', 'head_interactions', 'condition_specificity', 'head_subset_damage', 'lora_competence_sensitivity', 'model_revisions'],
+readme = pd.DataFrame({'sheet': ['arm labels','run_slopes_L22', 'run_slopes_all', 'arm_contrasts', 'checkpoints', 'E_scale', 'lora_arbitration', 'lora_cluster_inference', 'target_matching', 'target_rank_frequency', 'token_baseline', 'token_baseline_settings', 'head_interactions', 'condition_specificity', 'head_subset_damage', 'lora_competence_sensitivity', 'model_revisions', 'slope_sensitivity', 'check_rates', 'qwen3_8b_replication', 'behavior_by_error_type'],
                        'content': ["Arms: A general instructions; B true repair; C sham repair; D wrong repair (same erroneous claim, incorrect repair); D′ wrong repair with same-domain attribute (seeds 1–6); D″ wrong repair with one fixed same-domain attribute per subject, matched to B in target frequency (seeds 1–12). In the code these arms are called D2 and D3.",'Per-seed slope of the condition-specific L22 MLP ablation effect against log(1 + step), by arm (bfloat16 checkpoint protocol; Fig. 11b, Table 7).',
                                    'Per-seed slopes for all longitudinal metrics.',
                                    'All arm contrasts: difference in mean slope, run-bootstrap 95% CI, run-label permutation p, seed-paired mean difference with paired bootstrap 95% CI, exact seed-paired sign-flip p, paired t-test p, role and Holm-adjusted p. For the L22 effect (metric ctl_disc), B–C is the primary comparison and the other arm contrasts form one Holm family (as in Table 7); contrasts of other metrics are secondary and not adjusted. signflip_ci_lo/hi: 95% interval obtained by inverting the exact seed-paired sign-flip test (the interval dual to signflip_p; the paired bootstrap interval is a different procedure). Run-label permutation p values are exact when perm_method = exact; otherwise they are Monte Carlo estimates from perm_n = 200,000 random relabelings using the add-one estimate (perm_count + 1)/(perm_n + 1), so they are never zero.',
@@ -132,7 +165,11 @@ readme = pd.DataFrame({'sheet': ['arm labels','run_slopes_L22', 'run_slopes_all'
                                    'Condition specificity of group-7 ablation damage per dataset (Qwen3-4B: datasets 1–3; Qwen3-4B-Base: dataset 1): differences in damage between conditions (nats) and damage relative to the R-only margin, with 95% CIs over groups.',
                                    'Damage of each of the 15 non-empty subsets of heads H28–H31 for both models, all three datasets, both tasks and both conditions (mean over held-out groups of the margin reduction, normalized by the mean R-only margin, with 95% bootstrap CIs over groups). These are the inputs of the Shapley values and pairwise interactions in head_interactions.',
                                    'Sensitivity of the association between task competence and group-7 reliance across the 144 tracked LoRA checkpoints (Section 4.6): accuracy measured on held-out groups disjoint from the ablation groups, and absolute instead of relative damage; same cluster-aware statistics as lora_cluster_inference.',
-                                   'Hugging Face repository and immutable commit hash of every model used (tokenizers and chat templates come from the same revision).']})
+                                   'Hugging Face repository and immutable commit hash of every model used (tokenizers and chat templates come from the same revision).',
+                                   'Sensitivity of the run-slope contrasts of the L22 effect: reference fit (shared base-model point at step 0 and the seven post-training steps, as in Table 7), post-training steps only, revision seeds 4–12 only, leave-one-seed-out range of exact sign-flip p, endpoint difference at step 1,000 (nats), error-side (ctl_err) and clean-side (ctl_clean) components, and Holm adjustment over the nine secondary contrasts and, as a sensitivity analysis, over all ten contrasts. All p values are exact two-sided seed-paired sign-flip tests, computed from unrounded slopes.',
+                                   'CHECK rates of the bfloat16 checkpoints (64 error and 64 clean trajectories per checkpoint): checkpoints of arms B–D that did not choose CHECK on every trajectory, with the base model and arm A at step 1,000 for reference.',
+                                   'Qwen3-4B and Qwen3-8B side by side (chat format, dataset 1): logit lens, condition comparison of group-7 damage, attention–margin correlation, head interactions, position-specific key patching and group-7 output patching (95% CIs where available).',
+                                   'Error-versus-clean AUC of the behavioral margin C by error type (600 pairs; Table 5).']})
 with pd.ExcelWriter(OUT) as w:
     readme.to_excel(w, sheet_name='README', index=False)
     main.reset_index().to_excel(w, sheet_name='run_slopes_L22', index=False)
@@ -151,4 +188,8 @@ with pd.ExcelWriter(OUT) as w:
     hs.to_excel(w, sheet_name='head_subset_damage', index=False)
     lsens.to_excel(w, sheet_name='lora_competence_sensitivity', index=False)
     mrev.to_excel(w, sheet_name='model_revisions', index=False)
+    ssens.to_excel(w, sheet_name='slope_sensitivity', index=False)
+    chk.to_excel(w, sheet_name='check_rates', index=False)
+    q8.to_excel(w, sheet_name='qwen3_8b_replication', index=False)
+    bty.to_excel(w, sheet_name='behavior_by_error_type', index=False)
 print('saved', OUT, main.shape, ct.shape, ck.shape)

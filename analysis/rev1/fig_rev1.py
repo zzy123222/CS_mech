@@ -117,9 +117,9 @@ def fig_subsets(name):
         for h in ('29', '31', '28', '30'):
             v = np.array([sub[k]['shapley'][h] for k in keys]); ax[i].bar(x + w, v, w, bottom=bottom, color=hc[h], label=f'Shapley H{h}' if i == 0 else None); bottom += v
         ax[i].set_xticks(x); ax[i].set_xticklabels(lab, rotation=15); ax[i].set_ylabel('Damage / mean R-only margin'); ax[i].set_title(ttl)
-    ax[0].legend(fontsize=6.5, frameon=False, loc='upper left')
+    _h, _l = ax[0].get_legend_handles_labels(); fig.legend(_h, _l, fontsize=6.5, frameon=False, loc='upper center', ncol=6, bbox_to_anchor=(0.5, 1.0))
     for i, l in enumerate('ab'): tag_(ax[i], l)
-    fig.tight_layout(); save(fig, name)
+    fig.tight_layout(rect=[0, 0, 1, 0.9]); save(fig, name)
 
 
 def fig_crossmodel(name):
