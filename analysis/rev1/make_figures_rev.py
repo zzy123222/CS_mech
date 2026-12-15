@@ -345,7 +345,7 @@ save(fig, 'Fig8_old')
 
 LEV = {'S': ('#2B8C5A', 'Supported'), 'P': ('#A8D5B5', 'Partial'), 'N': ('#E9B3A8', 'Tested, not supported'), 'U': ('#E8E8E8', 'Not tested'), 'X': ('#F3D48A', 'Depends on intervention')}
 rows = ['L24 attn., key-value\ngroup 7 (heads 28–31)', 'L24 attn.,\nother 28 heads', 'L22 MLP', 'L25 attention', 'L20 residual']
-cols = ['Decodable', 'Sufficient', 'Necessary', 'Condition-\nspecific', 'Reused across\ntasks', 'Changed by\nfine-tuning']
+cols = ['Decodable', 'Sufficient', 'Necessary', 'Condition-\nspecific', 'Shared across\ntasks', 'Changed by\nfine-tuning']
 cells9 = [
     [('P', 'contrast readable\nfrom L24\n(logit lens)'), ('S', 'group patch: 99%\nof block gain;\nkey patch 79–87%'), ('S', 'group: 65–70%\nof margin;\nkeys: 66–69%'), ('N', 'not conflict-\nspecific: R-only\ndamage = conflict'), ('S', 'retrieval; also\nQwen3-8B'), ('P', 'engaged in chat\nwithin 50 steps\nin all four arms')],
     [('U', '–'), ('N', '2% of whole-\nblock patch'), ('N', '−1% of\nrule margin'), ('U', '–'), ('N', 'no retrieval\ndamage'), ('U', '–')],

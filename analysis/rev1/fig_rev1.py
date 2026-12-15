@@ -265,7 +265,7 @@ def fig_long(name):
             x = fpD[(fpD.arm == arm) & (fpD.step > 0)]; gm = x.groupby('step').ctl_disc.mean(); st = [0] + list(gm.index)
             a2.plot(np.log1p(st), [float(bb.ctl_disc.iloc[0]) if len(bb) else np.nan] + list(gm), ':', color=ARMC[arm])
         a2.set_ylabel('L22 ablation effect (dotted, nats)')
-        a.set_xticks(np.log1p([0, 10, 50, 200, 1000])); a.set_xticklabels([0, 10, 50, 200, 1000]); a.set_xlabel('Step'); a.set_ylabel('L22 MLP probe AUC (solid; band 95% CI)'); a.set_title('L22 decodability vs. causal effect (fp32)'); a.legend(fontsize=6, frameon=False, loc='lower right')
+        a.set_xticks(np.log1p([0, 10, 50, 200, 1000])); a.set_xticklabels([0, 10, 50, 200, 1000]); a.set_xlabel('Step'); a.set_ylabel('L22 MLP probe AUC (solid; band 95% CI)'); a.set_title('L22 decodability vs. causal effect (fp32)'); _h, _l = a.get_legend_handles_labels(); a2.legend(_h, _l, fontsize=6.5, frameon=True, framealpha=0.9, edgecolor='none', loc='lower left')
         a = ax[1, 2]
         for arm in ('A', 'B', 'C'):
             x = fpD[(fpD.arm == arm) & (fpD.step > 0)]; gm = x.groupby('step').monE_frac_gap.agg(['mean', 'min', 'max']); st = [0] + list(gm.index); xs = np.log1p(st)
